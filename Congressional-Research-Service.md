@@ -1,11 +1,16 @@
 
 # Introduction
-The following materials pertain to questions around the public availability of Congressional Research Service Reports. Some information on CRS is available at the [Congressional Research Service website](http://www.loc.gov/crsinfo/). Here's the shortlink to this page: [http://bit.ly/CRSReports](http://bit.ly/CRSReports)
+The following materials pertain to questions around the public availability of Congressional Research Service Reports. Some information on CRS is available at the [Congressional Research Service website](http://www.loc.gov/crsinfo/). 
 
 
 # Background Articles/ Papers
 
-## Sunlight Foundation
+### CREW and R Street
+* "Public Access to CRS Reports" One Pager -- Daniel Schuman, CREW ([link] (http://www.citizensforethics.org/page/-/PDFs/Policy/CREW_One-Pager_Congressional_Research_Service_Reports.pdf?nocdn=1)]
+* "Why I Quit the Congressional Research Service" - Kevin Kosar, R Street  ([January 2015] (http://www.washingtonmonthly.com/magazine/januaryfebruary_2015/features/why_i_quit_the_congressional_r053467.php?page=all)]
+
+
+### Sunlight Foundation
 
 * "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([3/7/2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
 * "New Bill would Open CRS Reports to Public" - Daniel Schuman ([7/10/2012](http://sunlightfoundation.com/blog/2012/07/10/new-bill-would-open-crs-reports-to-public/))
@@ -14,8 +19,6 @@ The following materials pertain to questions around the public availability of C
 * The Open House Project Recommendations Report: Congressional Research Service ([5/8/2007](http://www.theopenhouseproject.com/the-open-house-project-report/6-congressional-research-service/))
 * "Across the Hill: The congressional research service and providing research for congress-A retrospective on origins," Harold C Relyea, Government Information Quarterly, Volume 26, Issue 3, Pages 414-422 ([2009](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6W4G-4WFJCDN-3&_user=10&_coverDate=07%2F31%2F2009&_rdoc=3&_fmt=high&_orig=browse&_origin=browse&_zone=rslt_list_item&_srch=doc-info%28%23toc%236542%232009%23999739996%231155076%23FLA%23display%23Volume%29&_cdi=6542&_sort=d&_docanchor=&_ct=20&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=927e9e1c5acda77cb9bfef2a370140ee&searchtype=a) ($))
 
-
-## Other Organizations
 
 ### Project on Government Oversight
 
@@ -43,20 +46,15 @@ The following materials pertain to questions around the public availability of C
 
 ## Other
 
-* 
-Federal News Radio: Interview - Daniel Schuman - ([1/23/2012](http://www.federalnewsradio.com/108/2956207/Federal-Drive-interviews----July-23))  
+* Federal News Radio: Interview - Daniel Schuman - ([1/23/2012](http://www.federalnewsradio.com/108/2956207/Federal-Drive-interviews----July-23))  
+
+* Huffington Post: "Congressional Research Service Public Database Pushed in House Measure" - Nate Willis ([7/11/2012](http://www.huffingtonpost.com/2012/07/11/congressional-research-service-reports_n_1664680.html))  
 
 
-* 
-Huffington Post: "Congressional Research Service Public Database Pushed in House Measure" - Nate Willis ([7/11/2012](http://www.huffingtonpost.com/2012/07/11/congressional-research-service-reports_n_1664680.html))  
+* Fierce Government IT: "House Proposal would make CRS reports available online" - David Perera ([7/11/2012](http://www.fiercegovernmentit.com/story/house-proposal-would-make-crs-reports-available-online/2012-07-11))  
 
 
-* 
-Fierce Government IT: "House Proposal would make CRS reports available online" - David Perera ([7/11/2012](http://www.fiercegovernmentit.com/story/house-proposal-would-make-crs-reports-available-online/2012-07-11))  
-
-
-* 
-Quigley, Lance Push to Grant Public Access to Congressional Research - Rep. Quigley website ([7/10/2012](http://quigley.house.gov/index.php?option=com_content&task=view&id=692&Itemid=76))  
+* Quigley, Lance Push to Grant Public Access to Congressional Research - Rep. Quigley website ([7/10/2012](http://quigley.house.gov/index.php?option=com_content&task=view&id=692&Itemid=76))  
 
 
 * Roll Call: "Advocates Push for Transparency at CRS" - Jonathan Easley ([8/19/2011](http://www.rollcall.com/news/advocates_push_for_transparency_at_crs-208239-1.html?zkPrintable=true))
@@ -169,9 +167,16 @@ Here are some sample editions:
 
 ## Legislation Requiring CRS Reports Be Made Publicly Available
 
+### 114th Congress
+
+* [H. Res. 34](https://www.congress.gov/bill/114th-congress/house-resolution/34): Public Access to Congressional Research Service Reports Resolution of 2015
+
+
 ### 113th Congress
 
 * [H.Res 110](http://beta.congress.gov/bill/113th-congress/house-resolution/110): Congressional Research Service Electronic Accessibility Resolution of 2013.  
+
+* [H. R. 4245](https://www.govtrack.us/congress/bills/113/hr4245/text/ih#link=III&nearest=H6AD6D7698D72486DA287FB66C1E16EA8): Transparency in Government Act of 2014: Title III
 
 
 ### 112th Congress
