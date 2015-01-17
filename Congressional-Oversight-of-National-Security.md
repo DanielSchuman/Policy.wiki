@@ -23,5 +23,12 @@
 ## News Stories
 * "Congress Members Who Have Seen Classified Evidence About Syria Say It Fails to Prove Anything" -- Washington Post (September 7, 2013) ([link](http://www.washingtonsblog.com/2013/09/classified-intelligence-doesnt-prove-anything.html))
 * "Senate Staffers Told To Pretend Top Secret Documents Are Not Widely Available On Web" -- Kashmir Hill, Forbes (June 14, 2013) ([link](http://www.forbes.com/sites/kashmirhill/2013/06/14/senate-staffers-told-to-pretend-top-secret-documents-are-not-widely-available-on-web/))
+* "House panel withheld document on NSA surveillance program from members" -- Peter Wallsten, Washington Post (August 16, 2013) ([link](http://www.washingtonpost.com/politics/house-panel-withheld-document-on-nsa-surveillance-program-from-members/2013/08/16/944e728e-0672-11e3-9259-e2aafe5a5f84_story.html))
+* "Members of Congress denied access to basic information about NSA" -- Glenn Greenwald, The Guardian (August 4, 2013) ([link](http://www.theguardian.com/commentisfree/2013/aug/04/congress-nsa-denied-access))
+* "What Did Congress Really Know About NSA Tracking?" -- Alisa Chang, National Public Radio (June 11, 2013) ([link](http://www.npr.org/blogs/itsallpolitics/2013/06/11/190742087/what-did-congress-really-know-about-nsa-tracking))
+* "Can Congress Oversee the NSA? -- Zoe Carpenter, the Nation (January 30, 2014) ([link](http://www.thenation.com/blog/178168/can-congress-oversee-nsa#))
+* "How a Court Secretly Evolved, Extending U.S. Spies’ Reach" -- Charlie Savage and Laura Poitras, New York Times (March 11, 2014) ([link](http://www.nytimes.com/2014/03/12/us/how-a-courts-secret-evolution-extended-spies-reach.html?_r=0))
+* "The prism: privacy in an age of publicity" -- Jill Lapore, the New Yorker (June 24, 2013) ([link](http://www.newyorker.com/magazine/2013/06/24/the-prism))
+* "With hackers running rampant, why would we poke holes in data security?" -- Ron Wyden, LA Times (December 14, 2014) ([link](http://www.latimes.com/opinion/op-ed/la-oe-1215-wyden-backdoor-for-cell-phones-20141215-story.html))
 
 ## Legislation
