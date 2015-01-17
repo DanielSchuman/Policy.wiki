@@ -1,5 +1,5 @@
 # Introduction
-For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. Only recently have the House statements been made available online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. The following provides background and resources regarding these publications.
+For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. In 2009 the House started publishing statements online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. The following provides background and resources regarding these publications. Neither takes advantage of spreadsheets, instead publishing the tables as a large PDF file.
 
 
 # House Statement of Disbursements
