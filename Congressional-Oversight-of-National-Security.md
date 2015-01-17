@@ -6,6 +6,7 @@
 
 ## Institutional Efforts
 * Amy Zegert at Hoover Institution
+* Brennan Center "[Rethinking Intelligence: Reforms for a Failing System](http://www.brennancenter.org/rethinking-intelligence-enterprise)"
 
 ## Academic Articles
 
