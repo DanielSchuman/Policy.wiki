@@ -230,6 +230,7 @@ Here are some sample editions:
 
 ### CRS Annual Reports
 
+* CRS annual Report Fiscal Year 2012 ([PDF](http://www.loc.gov/crsinfo/about/crs12_annrpt.pdf)) (published March 2013)
 * CRS Annual Report Fiscal Year 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS%202011%20Annual%20Report.pdf))
 * CRS Annual Report Fiscal Year 2010 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/crs10_annrpt.pdf))
 * CRS Annual Report Fiscal Year 2009 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/crs09_annrpt.pdf))
@@ -245,30 +246,34 @@ Here are some sample editions:
 
 ### Library of Congress Annual Reports
 
-* FY 2000- FY2008 ([link](http://www.loc.gov/about/reports/annualreports/index.html)) (contains sections on CRS) (from LOC)
+* FY 2000- FY2013 ([link](http://www.loc.gov/about/reports/annualreports/index.html)) (contains sections on CRS) (from LOC)
 * FY 1866-2007 (not inclusive) ([link](http://catalog.hathitrust.org/Record/000072049))
 
 
 ### Library of Congress Financial Statements
 
-* FY 1996-2009 ([link](http://www.loc.gov/about/reports/financials/loc.html))
+* FY 1996-2013 ([link](http://www.loc.gov/about/reports/financials/loc.html))
 
 
 ### Congressional Budget Justifications
 These justifications are submitted to the Appropriations Subcommittee for the Legislative Branch
 
 
-* FY 2007-2011 ([link](http://www.loc.gov/about/reports/budget/index.html))
+* FY 2007-2015 ([link](http://www.loc.gov/about/reports-and-budgets/congressional-budget-justifications/))
 * FY 2006 ([link](http://www.loc.gov/about/reports/budget/fy2006.pdf))
 * FY 2005 ([link](http://www.loc.gov/about/reports/budget/fy2005.pdf))
 
 
 ### Appropriations
 
+#### FY 2012
+* Omnibus Appropriations H.R. 2055: Division G ([link](https://www.congress.gov/bill/112th-congress/house-bill/2055)]
+* House Report 112-148 ([link](https://www.congress.gov/congressional-report/112th-congress/house-report/148/))
+* Senate Report 112-80 ([link](https://www.congress.gov/congressional-report/112th-congress/senate-report/80))
+
 #### FY 2011
-
-* None yet.
-
+* Note: there were eight [continuing resolutions](http://thomas.loc.gov/home/approp/app11.html)
+* Senate Report 111-294 ([link](http://thomas.loc.gov/cgi-bin/cpquery/R?cp111:FLD010:@1(sr294))]
 
 #### FY 2010
 
