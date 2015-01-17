@@ -1,0 +1,411 @@
+
+# Introduction
+The following materials pertain to questions around the public availability of Congressional Research Service Reports. Some information on CRS is available at the [Congressional Research Service website](http://www.loc.gov/crsinfo/). Here's the shortlink to this page: [http://bit.ly/CRSReports](http://bit.ly/CRSReports)
+
+
+# Background Articles/ Papers
+
+## Sunlight Foundation
+
+* "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([3/7/2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
+* "New Bill would Open CRS Reports to Public" - Daniel Schuman ([7/10/2012](http://sunlightfoundation.com/blog/2012/07/10/new-bill-would-open-crs-reports-to-public/))
+* “CRS Reports Should Be Publicly Available” - Daniel Schuman ([5/6/2009](http://www.theopenhouseproject.com/2009/05/06/crs-reports-should-be-publicly-available/))
+* “S. Res. 118 – Free CRS Reports” - Ellen Miller ([4/20/2009](http://blog.sunlightfoundation.com/2009/04/30/s-res-118-free-crs-reports/))
+* The Open House Project Recommendations Report: Congressional Research Service ([5/8/2007](http://www.theopenhouseproject.com/the-open-house-project-report/6-congressional-research-service/))
+* "Across the Hill: The congressional research service and providing research for congress-A retrospective on origins," Harold C Relyea, Government Information Quarterly, Volume 26, Issue 3, Pages 414-422 ([2009](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6W4G-4WFJCDN-3&_user=10&_coverDate=07%2F31%2F2009&_rdoc=3&_fmt=high&_orig=browse&_origin=browse&_zone=rslt_list_item&_srch=doc-info%28%23toc%236542%232009%23999739996%231155076%23FLA%23display%23Volume%29&_cdi=6542&_sort=d&_docanchor=&_ct=20&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=927e9e1c5acda77cb9bfef2a370140ee&searchtype=a) ($))
+
+
+## Other Organizations
+
+### Project on Government Oversight
+
+* “Hopefully Coming Soon: CRS Access For All, and Other Opengov Initiatives from Congress” - Lauren Perry ([4/6/2010](http://pogoblog.typepad.com/pogo/2010/04/hopefully-coming-soon-crs-access-for-all-and-other-opengov-initiatives-from-congress-1.html))
+* Press Release: “POGO joins coaliton calling for Senators to allow public access of CRS reports” [5/4/2009](http://www.pogo.org/pogo-files/letters/government-secrecy/gs-ia-20090514.html)
+* Report: “Congressional Research Service Products: Taxpayers Should Have Easy Access” ([2/10/2003](http://www.pogo.org/pogo-files/reports/government-secrecy/congressional-research-service/gs-ia-20030210.html))
+
+
+### Center for Democracy and Technology
+
+* [http://www.cdt.org/issue/congressional-research-service](http://www.cdt.org/issue/congressional-research-service)
+* Note that [OpenCRS](http://opencrs.com/) is a project of CDT
+
+
+## Members of Congress and Organizational Letters
+
+* Coalition of organizations letter to Reps. Issa and Cummings on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Issa%20and%20Cummings%20on%20CRS%20Reports%202011-04-05.pdf))
+* Coalition of organizations letter to Sens. Lieberman and Collins on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20letter%20to%20Lieberman%20and%20Collins%20on%20CRS%20report%202011-04-05CRS-res-reintroduction-Senate.pdf))
+* Coalition of organizations letter to Legislative Branch Appropriations Subcommittee Members on Library of Congress Appropriations, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Legislative%20Branch%20Appropriations%20Subcommittee%20Members%20on%20LOC%20Approps%202011-04-05.pdf))
+* Coalition of organization letter to Librarian of Congress regarding the selection of the next CRS Director, February 25, 2010 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Billington%20on%20next%20CRS%20Director%202011-02-25.pdf))
+* Sen. Lieberman Urges Better Public Access to CRS Reports In Letter to Sen. Schumer, Chairman, Committee on Rules and Administration ([4/9/2009](http://hsgac.senate.gov/public/index.cfm?FuseAction=Press.MajorityNews&ContentRecord_id=cbdfc96c-7e9c-9af9-7c13-0ce278ccec79&Region_id=&Issue_id=baeab989-7f6a-4e7a-83b9-f18fa0a065c9))
+* Sen. Lieberman Calls for Wider, Easier, Timely Access to CRS Reports in Letter to Sen. Feinstein, Chairman, Committee on Rules and Administration ([2/27/2008](http://hsgac.senate.gov/public/index.cfm?FuseAction=Press.MajorityNews&ContentRecord_id=eda98fcd-97c7-46d6-8230-dd32731e9ea6&Region_id=&Issue_id=baeab989-7f6a-4e7a-83b9-f18fa0a065c9))
+* Congressional Accountability Project letter advocating that CRS reports should be placed online ([8/6/1997](http://www.congressproject.org/infopolicy/crslet.html))
+
+
+## Other
+
+* 
+Federal News Radio: Interview - Daniel Schuman - ([1/23/2012](http://www.federalnewsradio.com/108/2956207/Federal-Drive-interviews----July-23))  
+
+
+* 
+Huffington Post: "Congressional Research Service Public Database Pushed in House Measure" - Nate Willis ([7/11/2012](http://www.huffingtonpost.com/2012/07/11/congressional-research-service-reports_n_1664680.html))  
+
+
+* 
+Fierce Government IT: "House Proposal would make CRS reports available online" - David Perera ([7/11/2012](http://www.fiercegovernmentit.com/story/house-proposal-would-make-crs-reports-available-online/2012-07-11))  
+
+
+* 
+Quigley, Lance Push to Grant Public Access to Congressional Research - Rep. Quigley website ([7/10/2012](http://quigley.house.gov/index.php?option=com_content&task=view&id=692&Itemid=76))  
+
+
+* Roll Call: "Advocates Push for Transparency at CRS" - Jonathan Easley ([8/19/2011](http://www.rollcall.com/news/advocates_push_for_transparency_at_crs-208239-1.html?zkPrintable=true))
+* The New York Times: “Group Seeks Public Access to Congressional Research” - Stephanie Strom ([5/4/2009](http://www.nytimes.com/2009/05/05/us/05research.html))
+* Accuracy in Media: “CRS Reports Should Be Available to the Public” - Paul Weyrich ([3/6/2007](http://www.aim.org/guest-column/crs-reports-should-be-available-to-the-public/))
+* “Guide to CRS Reports on the Web” - Stephen Young ([9/17/2006](http://www.llrx.com/features/crsreports.htm))
+* "How to Establish a Parliamentary Research Service" ([66th IFLA Council and General Conference](http://archive.ifla.org/IV/ifla66/papers/079-098e.htm))
+* Federal Judicial Citation of CRS 1973-2010 ([XLS file](http://assets.sunlightfoundation.com/policy/papers/Federal%20Judicial%20Citation%20of%20CRS%201973-2010.xls))
+
+
+# Publication Policy Issues
+
+## "Speech or Debate Clause" and other legal considerations
+
+* Legal Issues Presented by Proposals for the General Release of CRS Products to the Public ([2000-12-14](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/Legal%20Issues%20Presented%20by%20Proposals%20for%20the%20General%20Release%20of%20CRS%20Products%20to%20the%20Public%202000-12-14.pdf)) (PDF) 
+* Former House of Representatives General Counsel Stanley Brand Letter arguing that making CRS reports publicly available raises no legal issues (responding to CRS' internal memo dated 1/2/1998) ([1/27/1998](http://pogoarchives.org/m/gp/gp-Brand-1998-2001.pdf)) (PDF)
+* CRS's discussion of the legal issues surrounding public release of its reports ([1/2/1998](http://pogoarchives.org/m/gp/gp-CRS-CongressionalPolicy.pdf)) (PDF) 
+
+
+## CRS Policy Statement on Distribution of Reports to Non-Congressional Staff
+
+* CRS Memo: "Discussion of the implicatations of direct public access to all crs reports" ([2009-05-28](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/Discussion%20of%20the%20implicatations%20of%20direct%20public%20access%20to%20all%20crs%20reports%202009-05-28.pdf)) (PDF)
+* CRS Memo: “Distribution of CRS Products to Non-Congressionals” ([3/20/2007](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/crs032007.pdf))(PDF)
+* CRS internal memo on on publication of CRS products ([2003](http://www.fas.org/sgp/news/2003/12/crs.html))
+* Letter from James H. Billington, Librarian of Congress, to Mr. Ari Schwartz and Mr. Rick Blum ([10/3/1999](http://pogoarchives.org/m/gp/gp-Billington990903.pdf))
+
+
+# Public Sources for CRS Reports
+
+## Nonprofit websites (free to use)
+
+* [Open CRS](http://opencrs.com/)
+* [National Library for the Environment](http://www.ncseonline.org/nle/crs/)
+* [National Agricultural Law Center](http://www.nationalaglawcenter.org/crs/)
+* [Federation of American Scientists](http://www.fas.org/sgp/crs/index.html)
+* [Thurgood Marshall Law Library](http://www.law.umaryland.edu/marshall/crsreports/index.html)
+* [Franklin Pierce Law Center](http://www.ipmall.info/hosted_resources/crs_reports.asp)
+* [First Amendment Center](http://archive.firstamendmentcenter.org/about.aspx?item=crs_reports)
+* [GlobalSecurity.org](http://www.globalsecurity.org/military/library/report/crs/)
+* [Information Warfare Site](http://www.iwar.org.uk/news-archive/crs/)
+* [University of North Texas CRS Archive](http://www.library.unt.edu/govinfo/digital-collections/crs-archive/)
+* [Archive-it CRS Report Archive](http://www.archive-it.org/public/collection.html?id=1078)
+
+  
+
+
+
+## Government Websites
+
+* [U.S. Department of State](http://fpc.state.gov/c18185.htm)
+* [U.S. Department of Justice](http://www.it.ojp.gov/default.aspx?area=privacy&page=1264)
+* [Senate Committee on Rules & Administration](http://rules.senate.gov/public/index.cfm?p=CRSReports)
+* [House Committee on Rules](http://rules.house.gov/crs_reports.htm)
+* [United States Air Force Academy](http://www.au.af.mil/au/awc/awcgate/crs/)
+* [US Embassy in Italy](http://www.usembassy.it/policy/crs/)
+* Occassionally reports and memos are in the congressional record (e.g. from [Mitch McConnell](http://www.gpo.gov/fdsys/pkg/CREC-2012-08-02/pdf/CREC-2012-08-02-pt1-PgS5954.pdf#page=1))
+
+
+## For-profit websites
+
+* [Penny Hill Press](http://www.pennyhill.com/) ($)
+* [Lexis Nexis Congressional](http://www.lexisnexis.com/help/CU/TP/CRS_Reports.htm) ($)
+* [BNA](http://www.bnaplus.com/DocumentListCRS.aspx) ($)
+* [CQ/Roll Call](http://corporate.cqrollcall.com/wmspage.cfm?parm1=400) (formerly Gallery Watch) ($)
+* [Westlaw](http://directory.westlaw.com/scope/default.asp?db=FTX-CRS&RS=W&VR=2.0) ($)
+
+
+# Examples of other countries who make CRS-like reports publicly available
+According to the [World e-Parliament Report 2010](http://www.ictparliament.org/wepr2010), page 110:
+
+47% of parliaments make research and analyses from subject matter experts available to the public on the parliament or library website.
+
+![legislative_research_agency_reports.png](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/legislative_research_agency_reports.png)
+
+  
+
+
+
+* UK: [The House of Commons Library Research Papers](http://www.parliament.uk/business/publications/research/research-papers/)
+* Australia: [Parliament of Australia Parliamentary Library](http://www.aph.gov.au/library/pubs/rp/index.htm)
+* Canada: [Library of Parliament Research Publications](http://www2.parl.gc.ca/Sites/LOP/VirtualLibrary/ResearchPublications-e.asp)
+* Victoria, Australia: [Library Research Service](http://www.parliament.vic.gov.au/publications/research-papers/707-the-china-boom-two-way-trade-between-victoria-and-the-peoples-republic-of-china/download)
+* New South Wales, Australia: [Research Papers](http://www.parliament.nsw.gov.au/prod/parlment/publications.nsf/V3ListRPSubject)
+* Indian: [Parliamentary Research Service](http://www.prsindia.org/index.php) (privately funded)
+* See also: [Conference of Directors of National Libraries](http://www.cdnl.info/)
+* See also: IFLA [National Libraries Section](http://www.ifla.org/en/national-libraries)
+* See also: [Global Centre for ICT in Parliament letter](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Summary%20of%20G-20%20responses%20on%20research%20available%20to%20the%20public.docx) regarding the number of G-20 countries that make CRS-like reports public. Notable figures include:
+
+                                        > 85% of the G-20 members whose chambers have subject matter experts (11 out of 13) make those reports available to the public.
+                                        > > Of all the countries that have subject matter experts on public policy issues who provide research and analysis for members and committees, nearly half (47%) make the results of that research and analysis available to the public.
+
+
+
+# CRS Review
+In the 1980s and early 1990s, CRS published the "CRS Review," which analyzed issues before Congress and was distributed to congressional staff and members of the public. Here are a few examples of the CRS Reviews. Here is how CRS described the document:
+
+The CRS _Review_ is a digest of selected policy research and analysis for the United States Congress and its legislative staff. It is issued periodically and comprised of analytical articles summarizing and highlighting CRS products on substantive policy issues. The _Review_ is distributed to Members of Congress, their staffs, congressional committees, and other offices of the legislative branch. It is also available through Government Printing Office stores. CRS products cited in the CRS _Review_ are available only to congressional offices.
+
+Here are some sample editions:
+
+
+* Congressional Research Service Review: 1983 Space Activities and a Look Forward, Volume 5 No. 3 ([March 1984](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/CRS%20Review/CRS%20Review%20March%201984.pdf))  
+* Congressional Research Service Review: United States Withdrawal from World Court Jurisdiction, Volume 6 No. 4 ([April 1985](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/CRS%20Review/CRS%20Review%20April%201985.pdf))
+* Congressional Research Service Review: Major Issue Forum: Arms Control, Volume 8 No. 6 ([June 1987](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/CRS%20Review/CRS%20Review%20June%201987.pdf))
+* CRS Review: Major Issue Forum: Japan-U.S. Relations, Volume 10 No. 6 ([July 1989](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/CRS%20Review/CRS%20Review%20July%201989.pdf))
+* CRS Review: Major ISsues: Second Session, Volume 13 No. 1 ([January 1992](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/CRS%20Review/CRS%20Review%20January%201992.pdf))
+
+
+# Legislation Pertaining to CRS
+
+## Legislation Requiring CRS Reports Be Made Publicly Available
+
+### 113th Congress
+
+* [H.Res 110](http://beta.congress.gov/bill/113th-congress/house-resolution/110): Congressional Research Service Electronic Accessibility Resolution of 2013.  
+
+
+### 112th Congress
+
+* [H. Res 727](http://hdl.loc.gov/loc.uscongress/legislation.112hres727): Congressional Research Service Electronic Accessibility Resolution of 2012
+
+
+### 111th Congress
+
+* [H.R.4983](http://hdl.loc.gov/loc.uscongress/legislation.111hr4983): Transparency in Government Act of 2010 (introduced 3/25/2010) Sponsors: Reps. Quigley, Speier.
+* [H.R.3762](http://hdl.loc.gov/loc.uscongress/legislation.111hr3762): Congressional Research Service Electronic Accessibility Act of 2009 (introduced 10/8/2009) Sponsors: Kratovil, Lance, Polis.
+* [S.Res.118](http://hdl.loc.gov/loc.uscongress/legislation.111sres118): A resolution to provide Internet access to certain Congressional Research Service publications. (introduced 4/29/2009) Sponsors: Sens. Lieberman, Collins, Feingold, Harkin, Leahy, Lugar, McCain.
+
+
+### 110th Congress
+
+* [S.Res401](http://hdl.loc.gov/loc.uscongress/legislation.110sres401): A resolution to provide Internet access to certain Congressional Research Service publications. (introduced 12/11/2007). Sponsors: Sens. Lieberman, Collins, Cornyn, Feingold, Harkin, Leahy, Lugar, McCain, McCaskill.
+* [H.R.2545](http://hdl.loc.gov/loc.uscongress/legislation.110hr2545): Congressional Research Accessibility Act (introduced 5/24/2007). Sponsors: Reps. Shays, Inslee, Price.
+
+
+### 109th Congress
+
+* None found.
+
+
+### 108th Congress
+
+* [H.R.3630](http://hdl.loc.gov/loc.uscongress/legislation.108hr3630): Congressional Research Accessibility Act (introduced 11/21/2003). Sponsors: Reps. Shays, Green, Inslee, Price.
+* [S.Res.54](http://hdl.loc.gov/loc.uscongress/legislation.108sres54): A resolution to provide Internet access to certain Congressional documents, including certain Congressional Research Service publications, certain Senate gift reports, and Senate and Joint Committee documents. (introduced 2/11/2003). Sponsors: Sens. McCain, Cornyn, Corzine, Feingold, Harkin, Leahy, Lieberman.
+
+
+### 107th Congress
+
+* [S.Res.21](http://hdl.loc.gov/loc.uscongress/legislation.107sres21): A resolution directing the Sergeant-at-Arms to provide Internet access to certain Congressional documents, including certain Congressional Research Service publications, Senate lobbying and gift report filings, and Senate and Joint Committee documents. (introduced 2/14/2001). Sponsors: Sens. McCain, Harkin, Leahy, Lieberman, Lott.
+
+
+### 106th Congress
+
+* [H.R.4582](http://hdl.loc.gov/loc.uscongress/legislation.106hr4582): Citizen Legislature Empowerment through Access to Resources (CLEAR) Act (introduced 6/6/2000). Sponsors: Reps. DeMint, Canady, Chenoweth-Hage, Coburn, English, Green, Hill, Metcalf, Salmon, Sanford, Schaffer, Shays, Tancredo, Toomey.
+* [S.393](http://hdl.loc.gov/loc.uscongress/legislation.106s393): Congressional Openness Act (introduced 2/9/1999). Sponsors: Sens. McCain, Abraham, Ashcroft, Enzi, Feingold, Leahy, Lincoln, Lott, Robb, Sessions.
+* [H.R.654](http://hdl.loc.gov/loc.uscongress/legislation.106hr654): Congressional Research Accessibility Act (introduced 2/9/1999). Sponsors: Says, Baldwin, Boehlert, Brown, Campbell, DeMint, Dreier, Green, Hobson, Horn, Inslee, Luther, Nussle, Pallone, Price, Salmon, Shows, Slaughter, Stark, Towns, Udall, Upton.
+
+
+### 105th Congress
+
+* [S.1578](http://hdl.loc.gov/loc.uscongress/legislation.105s1578): A bill to make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Sens. McCain, Abraham, Ashcroft, Coats, Enzi, Faircloth, Feingold, Kerrey, Leahy, Lott, Robb, Wyden.
+* [H.R.3131](http://hdl.loc.gov/loc.uscongress/legislation.105hr3131): To make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Reps. Shays, Barrett, Berman, Boehlert, Boucher, Campbell, Clyburn, Conyers, Davis, DeFazio, Dooley, Doyle, Dreier, English, Frost, Furse, Greenwood, Hefner, Hobson, Hulshof, Lantos, Lowey, McHale, Meehan, Morella, Pallone, Price, Salmon, Stark, Torres, Towns, Underwood, White, Woolsey.
+
+
+## Legislative Resources On CRS Appropriations
+
+### CRS Annual Reports
+
+* CRS Annual Report Fiscal Year 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS%202011%20Annual%20Report.pdf))
+* CRS Annual Report Fiscal Year 2010 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/crs10_annrpt.pdf))
+* CRS Annual Report Fiscal Year 2009 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/crs09_annrpt.pdf))
+* CRS Annual Report Fiscal Year 2008 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/crs08_annrpt.pdf))
+* CRS Annual Report Fiscal Year 2007 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS07_AnnRpt.pdf))
+* CRS Annual Report Fiscal Year 2006 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS06_AnnRpt.pdf))
+* CRS Annual Report Fiscal Year 2005 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS05_AnnRpt.pdf))
+* CRS Annual Report Fiscal Year 2004 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS04_AnnRpt.pdf))
+* CRS Annual Report Fiscal Year 2003 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/CRS%20AR%202003%20text%20only%20office.pdf))
+* CRS Annual Report Fiscal Year 2002 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/2002%20CRS%20AR%20text%20only%20for%20web.pdf))
+* CRS Annual Report Fiscal Year 2001 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/CRS%20AR%202001%20text%20only%20Jan%2030.pdf))
+
+
+### Library of Congress Annual Reports
+
+* FY 2000- FY2008 ([link](http://www.loc.gov/about/reports/annualreports/index.html)) (contains sections on CRS) (from LOC)
+* FY 1866-2007 (not inclusive) ([link](http://catalog.hathitrust.org/Record/000072049))
+
+
+### Library of Congress Financial Statements
+
+* FY 1996-2009 ([link](http://www.loc.gov/about/reports/financials/loc.html))
+
+
+### Congressional Budget Justifications
+These justifications are submitted to the Appropriations Subcommittee for the Legislative Branch
+
+
+* FY 2007-2011 ([link](http://www.loc.gov/about/reports/budget/index.html))
+* FY 2006 ([link](http://www.loc.gov/about/reports/budget/fy2006.pdf))
+* FY 2005 ([link](http://www.loc.gov/about/reports/budget/fy2005.pdf))
+
+
+### Appropriations
+
+#### FY 2011
+
+* None yet.
+
+
+#### FY 2010
+
+* Legislative Branch Appropriations Act, FY 2010 ([link](http://hdl.loc.gov/loc.uscongress/legislation.111hr2918))
+* House Report 111-160 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp111&sid=cp111susc7&refer=&r_n=hr160.111&item=&sel=TOC_87346&))
+* Conference Report aka House Report 111-265 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp111&sid=cp111h4jSS&refer=&r_n=hr265.111&item=&sel=TOC_40231&))
+
+
+#### FY 2009
+
+* Omnibus Appropriations Act, FY 2009 ([[1]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=111_cong_house_committee_prints&docid=f:47494g.wais))
+* Joint Explanatory Statement -- from House Rules website ([link](http://docs.house.gov/rules/omni/text/divgtext_111_hromni2009_jes.pdf))
+
+
+#### FY 2008
+
+* Consolidated Appropriations Act, FY 2008 ([link](http://thomas.loc.gov/cgi-bin/query/z?c110:hr2764.enr:))
+* House Report 110-198 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp110&sid=cp110MkEXs&refer=&r_n=hr198.110&item=&sel=TOC_97295&))
+* Senate Report 110-089 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp110&sid=cp1102VH7B&refer=&r_n=sr089.110&item=&sel=TOC_137502&)) -- criticizes CRS for holding expensive offsite management retreats; castigates CRS for acting as an independent agency from LOC
+
+
+#### FY 2007
+
+* Revised Continuing Appropriations Resolution, 2007 ([link](http://hdl.loc.gov/loc.uscongress/legislation.110hjres20))
+* House Report 109-485 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109t64JM&refer=&r_n=hr485.109&item=&sel=TOC_105251&))
+* Senate Report 109-267 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109YK8s0&refer=&r_n=sr267.109&item=&sel=TOC_147699&))
+
+
+#### FY 2006
+
+* Legislative Branch Appropriations Act, FY 2006 ([[2]](http://thomas.loc.gov/cgi-bin/query/z?c109:H.R.2985.enr:))
+* House Report 109-139 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp1095Qhx2&refer=&r_n=hr139.109&item=&sel=TOC_81481&)) - extra money for research materials
+* Senate Report 109-89 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109cQzYA&refer=&r_n=sr089.109&item=&sel=TOC_130108&)) - additional requirements for a study on resources drained by assisting other parliaments; to conduct a study of staff salaries
+* Conference Report: House Report 108-189 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109ktMSq&refer=&r_n=hr189.109&item=&sel=TOC_48780&))
+
+
+#### FY 2005
+
+* Consolidated Appropriations Act, FY 2005 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:h4818.enr:))
+* House Report 108-577 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108SIui1&refer=&r_n=hr577.108&item=&sel=TOC_87956&)) - requires report on duplications of services between CRS and LOC on issues including technology
+* Senate Report 108-307 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108lxkwK&refer=&r_n=sr307.108&item=&sel=TOC_134492&)) - funding for add'l security and XML capabilities
+
+
+#### FY 2004
+
+* Legislative Branch Appropriations Act, 2004 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:h2657.enr:))
+* House Report 108-186 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108OaGul&refer=&r_n=hr186.108&item=&sel=TOC_85261&))
+* Senate Report 108-88 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108SaYVO&refer=&r_n=sr088.108&item=&sel=TOC_139960&)) - tells CRS to hire its allocated full time employees and reduce use of contractors
+* Conference Report: House Report 108-279 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108BRzkB&refer=&r_n=hr279.108&item=&sel=TOC_72702&))
+
+
+#### FY 2003
+
+* Consolidated Appropriations Resolution, FY 2003 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:hj2.enr:))
+* House Report 107-576 ([[3]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp1073baZ9&refer=&r_n=hr576.107&item=&sel=TOC_80101&)) - denies request for FTEs b/c work can be done by contractors
+* Senate Report 107-209 ([[4]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp10723vD4&refer=&r_n=sr209.107&item=&sel=TOC_140315&))
+* Conference Committee (for Omnibus): House Report 108-10 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108M3rLF&refer=&r_n=hr010.108&item=&sel=TOC_1209861&))
+
+
+* Emergency Wartime Supplemental Appropriation Act, FY 2003 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:h1559.enr:)) -- adds another 1.8m
+* House Report 108-55 ([[5]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108MdQpb&refer=&r_n=hr055.108&item=&sel=TOC_118919&)) -- recommends creation of alternate computing facility
+* Senate Report 108-33 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108UljC9&refer=&r_n=sr033.108&item=&sel=TOC_75879&)) -- for mirroring online critical information
+* Conference Report: House Report 108-76 ([[6]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108araTe&refer=&r_n=hr076.108&item=&sel=TOC_82696&)) - $1.8m for salaries
+
+
+#### FY 2002
+
+* Legislative Branch Appropriations Act, FY 2002 ([[7]](http://thomas.loc.gov/cgi-bin/query/z?c107:H.R.2647.ENR:))
+* House Report 107-169 ([[8]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp107jBk3J&refer=&r_n=hr169.107&item=&sel=TOC_83863&)) - funds mass transit benefit program
+* Senate Report 107-03 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp107S6pOz&refer=&r_n=sr037.107&item=&sel=TOC_108244&)) - more money to acquire technical staff and tools
+* Conference Report: House Report 107-259 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp1077qtxm&refer=&r_n=hr259.107&item=&sel=TOC_75450&))
+
+
+#### FY 2001
+
+* Original legislation was vetoed. There was a House ([link to House Report 106-635](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106w4uPz&refer=&r_n=sr304.106&item=&sel=TOC_106785&)), Senate([link to Senate Report 106-304](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106rZaDq&refer=&r_n=sr304.106&item=&sel=TOC_106785&)), and Conference ([link to Conference Report](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106gfHwo&refer=&r_n=hr796.106&item=&sel=TOC_51200&)) Report.
+
+
+* Consolidated Appropriations Act, FY 2001 ([link](http://hdl.loc.gov/loc.uscongress/legislation.106hr4577))
+* Conference Report: House Report 106-1033 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp1064MJzX&refer=&r_n=hr156.106&item=&sel=TOC_77296&))
+
+
+#### FY 2000
+
+* Legislative Branch Appropriations Act, FY 2000 ([link](http://hdl.loc.gov/loc.uscongress/legislation.106hr1905))
+* House Report 106-156 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106313am&refer=&r_n=hr156.106&item=&sel=TOC_77296&))
+* Senate Report 106-75 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106h8NYK&refer=&r_n=sr075.106&item=&sel=TOC_104463&))
+
+
+#### FY 1999
+
+* Legislative Branch Appropriations Act, FY 1999 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105Nwob7&refer=&r_n=hr595.105&item=&sel=TOC_81642&))
+* House Report 105-595 ([[9]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105Nwob7&refer=&r_n=hr595.105&item=&sel=TOC_81642&)) - discussion of how to deal with impending retirement of many senior staff and job opportunities for non-professional staff.
+* Conference Report: House Report 105-734 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105gTvjf&refer=&r_n=hr734.105&item=&sel=TOC_42266&)). Adds unique provision: "Provided further, That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions at level IV of the Executive Schedule under section 5315 of title 5, United States Code."
+
+
+#### FY 1998
+
+* Legislative Branch Appropriations Act, FY 1998 ([[10]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=105_cong_public_laws&docid=f:publ55.105)) -- adds: "Provided further, <<NOTE: 2 USC 166 note.>> That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions"
+
+
+* House Report 105-196 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105fauyo&refer=&r_n=hr196.105&item=&sel=TOC_64034&))
+* Senate Report 105-047 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105ZF4sn&refer=&r_n=hr254.105&item=&sel=TOC_30732&)) - Adds provision: "Provided further, That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions at level IV of the Executive Schedule under section 5315 of title 5, United States Code."
+
+
+### Legislative Appropriations Letters to Congress - April 2011
+Letters sent in April 2011 signed by a number of organizations urging Congress to allow CRS to have the option of allocating funds to make its reports publicly available. Signatories include: OpenTheGovernment.org, the Sunlight Foundation, the Federation of American Scientists, iSolon.org, OMB Watch, and many others. 
+
+
+* Letter to Rep. Sanford Bishop ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Bishop.pdf))
+* Letter to Sen. Sherrod Brown ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Brown.pdf))
+* Letter to Rep. Ken Calvert ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Calvert.pdf))
+* Letter to Rep. Ander Crenshaw ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Crenshaw.pdf))
+* Letter to Rep. Jo Ann Emerson ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Emerson.pdf))
+* Letter to Sen. Lindsey Graham ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Graham.pdf))
+* Letter to Sen. John Hoeven ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Hoeven.pdf))
+* Letter to Rep. Mike Honda ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Honda.pdf))
+* Letter to Rep. Steven LaTourette ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-LaTourette.pdf))
+* Letter to Sen. Ben Nelson ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Nelson.pdf))
+* Letter to Rep. David Price ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Price.pdf))
+* Letter to Rep. Denny Rehberg ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Rehberg.pdf))
+* Letter to Sen. Jon Tester ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/LegAppropsLetters-Tester.pdf))
+
+
+### Frequently Used Appropriations Language
+Used with the Legislative Branch Appropriations Act of 1954, P.L. 83-470, and in appropriations language going forward; available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Appropr%20Act%201954.pdf).
+
+                                        > >                                                                                                                                 > "Salaries and expenses: For expenses necessary to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946 (2 U. S. C. 166); $875,000: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress unless such publication has obtained prior approval of either the Committee on House Administration or the Senate Committee on Rules and Administration."  
+
+Used with the Legislative Branch Appropriations Act of 1953, P.L. 82-471, available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Approp%20Act%201953).
+
+                                        > >                                                                                                                                 > > "Salaries and expenses: For necessary personal services to enable the Librarian to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946, including not to exceed $20,000 for employees engaged by the day or hour at rates to be fixed by the Librarian; services as authoriezed by section 15 of the Act of August 2, 1946 (5 U. S. C. 55a); printing and binding; and supplies and materials; $891,159: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress."
+Used in the Legislative Branch Appropriations Act of 1952, P.L. 82-168, available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Approp%20Act%201952.pdf).
+
+                                        > >                                                                                                                                 > > > "Salaries and expenses: For necessary personlal services to enable the Librarian to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946, including not to exceed $20,000 for employees engaged by the day or hour at rates to be fixed by the Library; services as authorized by section 15 of the Act of August 2, 1946 (5 U. S. C. 55a); printing and binding; and supplies and materials; $800,000: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress."
+Committee language accompanying the Legislative Branch Appropriation Bill Report from 1952, available [here](http://assets.sunlightfoundation.com/policy/papers/leg%20branch%20approps%20bill%201952%20report.pdf).
+
+                                        > >                                                                                                                                 > > > > "The 1952 budget estimates for the operations of the Library of Congress total $9,438,200  and involve proposed increases in all but two appropriation items. The Committee has approved none of the icnreases requested and has recommended a total of $8,455,280. This is $100,000 less than the appropriations for 1952 and $982,920 less than the 1952 estimates. The Library of Congress should be maintained as a repository of recorded knowledge second to none, but the current natinoal financial situation will not permit the increased expenses contemplated by the Library. Increased emphasis on preserving the materials entrusted to the care of the Library and greater concentration on the activities of classification and cataloging to facilite use of materials in the Library by the Congress and the public will permit the Library to be maintained in the finest manner with appropriations contained in the bill. Use for research and related purposes of the Library's facilities can be financed by public and private agencies having programs requiring such activities, rather than by appropriations made to the Library.
+                                        > >                                                                                                                                 > > > > > The Committee has provided $700,000 for the Legislative Reference Service instead of the $922,100 as requested, and a provision in the bill prevents the use of that appropriation for financing the preparation of materials for publication or to be issued by the Library of Congress, and no funds are approved for printing and binding by the Legislative Reference Service. This provision will in no way interfere with the publication by Committee or Members of either House of Congress of material prepared by the Legislative Reference Service. 
+                                        > >                                                                                                                                 > > > > > > The Legislative Reference Service can carry out the needs of Congress with the appropriation contained in the bill by limiting its services to those expressly requested by Members and Committees....
+                                        > >                                                                                                                                 > > > > > > > The following limitation not heretofore carried in the bill is recommended:
+                                        > >                                                                                                                                 > > > > > > > > On page 16, in connection with Legislative Reference Service, beginning at line 9:
+                                        > >                                                                                                                                 > > > > > > > > > _Provided, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or prepration of material therefor, to be issued by the Library of Congress_."
+
+
