@@ -1,5 +1,5 @@
 # Introduction
-For years the House has published [quarterly statements](http://www.opencongress.org/wiki/House_Office_of_the_Clerk#Statement_of_Disbursements_of_the_House) and Senate has published [semiannual statements](http://www.opencongress.org/wiki/Senate_Office_of_Public_Records#Semiannual_Statement_of_Expenditures) that report internal statements. Only recently have the House statements been made available online, albeit in an abbreviated format, and the Senate reports are expected to be published online in 2011. The following provides background and resources regarding these publications.
+For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. Only recently have the House statements been made available online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. The following provides background and resources regarding these publications.
 
 
 # House Statement of Disbursements
@@ -28,7 +28,7 @@ The rules regarding the publication of House and Senate Expenditure reports is d
 ## Primary Sources for Statement of Receipts and Expenditures
 
 * Government Printing Office -- hardcopy or microform available for purchase from GPO, entitled "Report of the Secretary of the Senate, From April 1, 2009 to September 1, 2009" (Senate Document 111-8)
-* The Senate is planning the digital release of expenses in PDF format starting in November. - See "[Senate Expenses to be PDF'd](http://sunlightfoundation.com/blog/2011/04/19/senate-expenses-to-be-pdfd/)"  - written by John Wonderlich at the Sunlight Foundation. April 19, 2011.
+* Senate [digital release of expenses in PDF format beginning](http://www.senate.gov/legislative/common/generic/report_secsen.htm) in 2011. 
 * Senate Finally Publishes Its Spending Online, But Could Do Much Better, [November 3, 2011](http://sunlightfoundation.com/blog/2011/11/30/senate-finally-publishes-its-spending-online-but-could-do-much-better/)
 
 
@@ -188,4 +188,4 @@ Transformative uses
 
 
 * [House Staff Directory](http://staffers.sunlightfoundation.com/) Sunlight Foundation
-
+* [FindtheBest Staff Directory](http://congressional-staff.findthebest.com/)
