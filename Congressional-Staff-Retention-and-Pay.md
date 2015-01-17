@@ -5,6 +5,7 @@ An examination of congressional staff salaries and turnover over time.
 * "The Big Lobotomy" -- Paul Glastris and Haley Sweetland Edwards, Washington Monthly ([August 2014](http://www.washingtonmonthly.com/magazine/junejulyaugust_2014/features/the_big_lobotomy050642.php?page=all))
 * "Congress Deserves a Big Fat Pay Raise" -- Daniel Schuman, Slate ([April. 2013](http://www.slate.com/articles/news_and_politics/politics/2013/04/congressional_salaries_senators_representatives_and_their_staff_all_deserve.html))
 * "Keeping Congress Competent: The Senate’s Brain Drain" -- Daniel Schuman ([November 30, 2012](http://sunlightfoundation.com/blog/2012/11/30/keeping-senate-competent/))
+* "Dumb by Design: Gingrich's Lobotomy of Congress and Today's Dysfunction" -- Lorelei Kelly ([Jan 29, 2012](http://www.huffingtonpost.com/lorelei-kelly/newt-gingrich-congress-expert-knowledge-_b_1118297.html))
 * "Keeping Congress Competent: Staff Pay, Turnover, And What It Means for Democracy" -- Daniel Schuman ([December 21, 2010](http://sunlightfoundation.com/blog/2010/12/21/keeping-congress-competent-staff-pay-turnover-and-what-it-means-for-democracy/))
 
 
