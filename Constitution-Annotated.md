@@ -1,7 +1,7 @@
 # What is the Constitution Annotated?
 CONAN explains the U.S. Constitution section by section, describing in non-partisan fashion how the U.S. Supreme Court has interpreted the Constitution’s provisions. CONAN contains analysis of nearly 8,000 Supreme Court cases. Releasing the treatise in XML would allow for the easy sharing of information between different kinds of computers, applications, and organizations, and provide a roadmap to the underlying data.
 
-In 2014, the Library of Congress/ Government Publication Office began publishing CONAN on [Congress.gov](https://www.congress.gov/constitution-annotated) (as a series of PDF files) and as an [app](https://itunes.apple.com/us/app/u.s.-constitution-analysis/id692260032?mt=8), but still is not continuously updated the files and still is not publishing them in a structured data format that would allow others to make use of them.
+In 2014, the Library of Congress/ Government Publication Office began publishing CONAN on [Congress.gov](https://www.congress.gov/constitution-annotated) (as a series of PDF files) and as an [app](https://itunes.apple.com/us/app/u.s.-constitution-analysis/id692260032?mt=8), but is not continuously updating the files and is not publishing the files in a structured data format that would allow others to make use of them.
 
 
 # Blog Posts
