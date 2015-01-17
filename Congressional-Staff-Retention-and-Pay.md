@@ -15,7 +15,7 @@ An examination of congressional staff salaries and turnover over time.
 * [Legistorm](http://www.legistorm.com/): Congressional staff salaries -- 2001 onward
 * [Statement of House Disbursements](http://sunlightfoundation.com/projects/2009/expenditures/), parsed by Sunlight Foundation into csv files -- July 2009 onward
 * [Official House website for Statement of House Disbursements](http://disbursements.house.gov/), PDf format only -- July 2009 onward
-* "[Vital Statistics of Congress 2008](http://www.brookings.edu/press/Books/2008/vitalstatisticsoncongress2008.aspx)" by Norman Ornstein, Thomas Mann, and Michael Malbin, published by The Brookings Institution in 2008
+* "[Vital Statistics of Congress 2008](http://www.brookings.edu/press/Books/2008/vitalstatisticsoncongress2008.aspx)" by Norman Ornstein, Thomas Mann, and Michael Malbin, published by The Brookings Institution in 2008; also see [2014 edition](http://www.brookings.edu/research/reports/2013/07/vital-statistics-congress-mann-ornstein)
 
 
 ## House Surveys
