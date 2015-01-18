@@ -25,7 +25,7 @@ When a bill is enacted into law, it is immediately assigned a **slip law** num
 
 At the end of each Congress, all of the slip laws are compiled in chronological order into a book known as the **Statutes at Large**. It can take up to several years for publication. Citations in the Statutes at Large look something like this: _x_ STAT. _y_, where _x_ is the volume number and _y is the page number. For example, 110 STAT. 873 refers to the 873rd page of volume 110._
 
-Over time, the Office of Law Revision Counsel will [codify the law](http://sunlightfoundation.com/blog/2009/05/14/what-happens-after-a-bill-becomes-a-law/): reorganizing the content of the slip laws thematically into the 50 volume **[[2]](http://143.231.180.80/)**. However, unless Congress enacted the codified version of the statutes into law, they are not the official version of the law -- it is the collection of slip laws in the statutes at large that are the positive (i.e. official) version of the law. Much of the U.S. Code is not positive law.
+Over time, the Office of Law Revision Counsel will [codify the law](http://sunlightfoundation.com/blog/2009/05/14/what-happens-after-a-bill-becomes-a-law/): reorganizing the content of the slip laws thematically into the 50 volume [2](http://143.231.180.80/). However, unless Congress enacted the codified version of the statutes into law, they are not the official version of the law -- it is the collection of slip laws in the statutes at large that are the positive (i.e. official) version of the law. Much of the U.S. Code is not positive law.
 
 More information, including what each of these documents contains, is available [here](http://library.lib.asu.edu/record=b1939171) from Arizona State University Libraries.
 
