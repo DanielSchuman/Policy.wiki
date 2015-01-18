@@ -11,7 +11,7 @@ The Statutes at Large are the permanent collection of all laws and resolutions e
 * 1951-2002, digitized per Joint Committee on the Library directive, Library of Congress ([link](http://memory.loc.gov/ammem/amlaw/lwsllink.html)). Broken into 1 volume per year, scanned as searchable PDF files.
 
 
-* 2003-2008, digitized by Library of Congress and GPO ([[1]](http://www.gpo.gov/fdsys/browse/collection.action?collectionCode=STATUTE)). Broken down to the individual public law (multiple docs per year), scanned as searchable PDF.
+* 2003-2008, digitized by Library of Congress and GPO ([link](http://www.gpo.gov/fdsys/browse/collection.action?collectionCode=STATUTE)). Broken down to the individual public law (multiple docs per year), scanned as searchable PDF.
 
 
 * 1987-present, made available on THOMAS ([http://thomas.loc.gov/home/LegislativeData.php?&n=PublicLaws](http://thomas.loc.gov/home/LegislativeData.php?&n=PublicLaws) link). Broken down to the individual public law, published as TXT and PDF.
@@ -38,7 +38,7 @@ A crosswalk between the bill number and the slip law (PL) is usually included in
 
 # Blog Posts
 
-* "US Statutes at Large: Essential to understanding our laws and legislative history" ([4/9/2014](http://congressionaldata.org/us-statutes-at-large-essential-to-understanding-our-laws-and-legislative-history/)]
+* "US Statutes at Large: Essential to understanding our laws and legislative history" ([4/9/2014](http://congressionaldata.org/us-statutes-at-large-essential-to-understanding-our-laws-and-legislative-history/))
 * "What happens after a bill becomes a law" ([5/14/2009](http://sunlightfoundation.com/blog/2009/05/14/what-happens-after-a-bill-becomes-a-law/))
 
 
