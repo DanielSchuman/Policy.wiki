@@ -38,6 +38,7 @@ A crosswalk between the bill number and the slip law (PL) is usually included in
 
 # Blog Posts
 
+* "US Statutes at Large: Essential to understanding our laws and legislative history" ([4/9/2014](http://congressionaldata.org/us-statutes-at-large-essential-to-understanding-our-laws-and-legislative-history/)]
 * "What happens after a bill becomes a law" ([5/14/2009](http://sunlightfoundation.com/blog/2009/05/14/what-happens-after-a-bill-becomes-a-law/))
 
 
