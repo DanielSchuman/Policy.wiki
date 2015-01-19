@@ -58,10 +58,19 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 * [2004](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2004stafflistb.html)
 * [2003](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html)
 * 2002
-* 2001
+* [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm)
 * 2000
 * 1999
 * 1998
 * 1997
 * 1996
  *1995
+
+## Possible Sources for the Documents
+* The White House
+* The Homeland Security and Government Affairs Committee
+* The Oversight and Government Reform Committee
+* The George W. Bush Presidential Library
+* The William J. Clinton Presidential Library
+* News reports (e.g. Washington Post)
+* The Obama White House
