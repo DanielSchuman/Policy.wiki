@@ -74,3 +74,8 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 * The William J. Clinton Presidential Library
 * News reports (e.g. Washington Post)
 * The Obama White House
+
+## Background
+* "Who decides how much White House staffers get paid?" -- Christopher Beam, Slate ([July 2009](http://www.slate.com/articles/news_and_politics/politics/2009/07/checks_and_balances.html))
+
+* Statutory Authorization for detailees to White House is [3 USC 112](http://www.law.cornell.edu/uscode/text/3/112); section 4 of [3 USC 113](http://www.law.cornell.edu/uscode/text/3/113#b_4) requires a report of people on detail for more than 30 days to each office and aggregate amount of disbursements
