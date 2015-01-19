@@ -34,8 +34,8 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 
 >     “(A) exclude such information with respect to that individual; and
 
->     “(B) include a statement of the number of individuals with respect to whom such information has been
->     excluded; and
+>     “(B) include a statement of the number of individuals with respect
+>     to whom such information has been excluded; and
 
 >   “(2) at the request of the Committee on Governmental Affairs [now Committee on Homeland Security and
 >   Governmental Affairs] of the Senate or the Committee on Government Operations of the House of
@@ -45,20 +45,20 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 
 ## Annual Salary Reports for White House Officials
 
-* [2014](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2014)
-* [2013](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2013)
-* [2012](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2012)
-* [2011](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2011)
-* [2010](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2010)
-* [2009](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2009)
-* [2008](http://www.washingtonpost.com/wp-srv/opinions/graphics/2008stafflistsalary.html)
-* [2007](http://www.washingtonpost.com/wp-srv/opinions/graphics/2007stafflistsalary.html)
-* [2006](http://www.washingtonpost.com/wp-srv/opinions/graphics/2006stafflistsalary.html)
-* [2005](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2005stafflistb.html)
-* [2004](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2004stafflistb.html)
-* [2003](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html)
+* [2014](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2014) -- Obama White House
+* [2013](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2013) -- Obama White House
+* [2012](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2012) -- Obama White House
+* [2011](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2011) -- Obama White House
+* [2010](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2010) -- Obama White House
+* [2009](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2009) -- Obama White House
+* [2008](http://www.washingtonpost.com/wp-srv/opinions/graphics/2008stafflistsalary.html) -- Washington Post
+* [2007](http://www.washingtonpost.com/wp-srv/opinions/graphics/2007stafflistsalary.html) -- Washington Post
+* [2006](http://www.washingtonpost.com/wp-srv/opinions/graphics/2006stafflistsalary.html) -- Washington Post
+* [2005](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2005stafflistb.html) -- Washington Post
+* [2004](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2004stafflistb.html) -- Washington Post
+* [2003](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html) -- Washington Post
 * 2002
-* [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm)
+* [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- Washington Post
 * 2000
 * 1999
 * 1998
