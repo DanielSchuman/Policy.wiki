@@ -7,7 +7,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
 * [House Disbursements and Senate Expenditures](https://github.com/DanielSchuman/Policy/wiki/House-Disbursements-and-Senate-Expenditures)
 * [Statutes at Large](https://github.com/DanielSchuman/Policy/wiki/Statutes-at-Large)
-* Dear Colleagues
+* [Dear Colleagues](https://github.com/DanielSchuman/Policy/wiki/Dear-Colleagues)
 
 ## Executive Branch
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
