@@ -12,34 +12,35 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 
 >“(b) Contents.—A report under subsection (a) shall, except as provided in subsection (c), include—
 
->“(1) a list of each individual—
+>   “(1) a list of each individual—
 
->“(A) employed by the White House Office; or
+>     “(A) employed by the White House Office; or
 
->“(B) detailed to the White House Office; and
+>     “(B) detailed to the White House Office; and
 
->“(2) with regard to each individual described in paragraph (1), the individual’s—
+>   “(2) with regard to each individual described in paragraph (1), the individual’s—
 
->“(A) name;
+>     “(A) name;
 
->“(B) position and title; and
+>     “(B) position and title; and
 
->“(C) annual rate of pay.
+>     “(C) annual rate of pay.
 
 >“(c) Exclusion From Report.—If the President determines that disclosure of any item of information described in
 >subsection (b) with respect to any particular individual would not be in the interest of the national defense or
 >foreign policy of the United States—
 
->“(1) a report under subsection (a) shall—
+>   “(1) a report under subsection (a) shall—
 
->“(A) exclude such information with respect to that individual; and
+>     “(A) exclude such information with respect to that individual; and
 
->“(B) include a statement of the number of individuals with respect to whom such information has been excluded;
->and
+>     “(B) include a statement of the number of individuals with respect to whom such information has been
+>     excluded; and
 
->“(2) at the request of the Committee on Governmental Affairs [now Committee on Homeland Security and Governmental
->Affairs] of the Senate or the Committee on Government Operations of the House of Representatives, the information
->that was excluded from the report shall be made available for inspection by such committee.”
+>   “(2) at the request of the Committee on Governmental Affairs [now Committee on Homeland Security and
+>   Governmental Affairs] of the Senate or the Committee on Government Operations of the House of
+>   Representatives, the information that was excluded from the report shall be made available for inspection by
+>   such committee.”
 
 
 ## Annual Salary Reports for White House Officials
