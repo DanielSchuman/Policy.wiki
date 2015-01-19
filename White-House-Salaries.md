@@ -1,6 +1,6 @@
 ## Introduction
 
-Since 1995, the White House is required to report to Congress the names, pay, and titles of White House staff. Only some of those records currently are available online. This information could be used to analyze pay, retention, and other questions for persons employed in the White House. It is important to note that many White House staff are actually employed by other agencies and on short or long term leave; that information is captured in another report. 
+Since 1995, the White House is required to report to Congress the names, pay, and titles of White House staff. Only some of those records currently are available online. This information could be used to analyze pay, retention, and other questions for persons employed in the White House. It is important to note that many White House staff are actually employed by other agencies and on short or long term leave (i.e. detailees); that information is captured in another report. 
 
 ## Statutory Basis
 
