@@ -46,6 +46,8 @@ The following materials pertain to questions around the public availability of C
 
 ## Other
 
+* New York Times: "Congressional Research Belongs to the Public" - the Editorial Board - ([6/17/2015](http://www.nytimes.com/2015/06/17/opinion/congressional-research-belongs-to-the-public.html?_r=0))
+
 * Federal News Radio: Interview - Daniel Schuman - ([1/23/2012](http://www.federalnewsradio.com/108/2956207/Federal-Drive-interviews----July-23))  
 
 * Huffington Post: "Congressional Research Service Public Database Pushed in House Measure" - Nate Willis ([7/11/2012](http://www.huffingtonpost.com/2012/07/11/congressional-research-service-reports_n_1664680.html))  
