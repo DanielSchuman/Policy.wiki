@@ -414,7 +414,8 @@ Letters sent in April 2011 signed by a number of organizations urging Congress t
 ### Frequently Used Appropriations Language
 
 Used with the Legislative Branch Appropriations Act of 1954, P.L. 83-470, and in appropriations language going forward; available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Appropr%20Act%201954.pdf).
-                                                                                                                            > "Salaries and expenses: For expenses necessary to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946 (2 U. S. C. 166); $875,000: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress unless such publication has obtained prior approval of either the Committee on House Administration or the Senate Committee on Rules and Administration."  
+
+> "Salaries and expenses: For expenses necessary to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946 (2 U. S. C. 166); $875,000: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress unless such publication has obtained prior approval of either the Committee on House Administration or the Senate Committee on Rules and Administration."  
 
 Used with the Legislative Branch Appropriations Act of 1953, P.L. 82-471, available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Approp%20Act%201953).
 
