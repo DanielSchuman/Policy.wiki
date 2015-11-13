@@ -2,16 +2,24 @@
 # Introduction
 The following materials pertain to questions around the public availability of Congressional Research Service Reports. Some information on CRS is available at the [Congressional Research Service website](http://www.loc.gov/crsinfo/). 
 
+## Most Useful Resources at a Glance
 
+* Best introduction: "Where taxpayers pay ($100 million a year) but interest groups benefit," Kevin Kosar, R Street Institute, in the Washington Post ([11/10/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/11/10/where-taxpayers-pay-100-million-a-year-but-interest-groups-benefit/))
+* What nonprofit orgs say: 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
+* What former CRS employees say: 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
+* Video discussing the issues at play: Congressional Transparency Caucus panel discussion on public access, addressing why non-confidential CRS reports should be publicly available; the legal and constitutional issues; the policy issues; and the CRS perspective. Participants included former Rep. Chris Shays (R-CT), Stan Brand, Kevin Kosar, Prue Adler, and me as moderator. Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) both spoke; they have introduced House Resolution 34 in support of public access. ([Video is here](https://www.youtube.com/watch?v=vYGknTutpFo))
+* Senate Access Policy: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
+* CRS Memo: "Discussion of the implicatations of direct public access to all crs reports" ([2009-05-28](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/Discussion%20of%20the%20implicatations%20of%20direct%20public%20access%20to%20all%20crs%20reports%202009-05-28.pdf)) (PDF)
+ 
 # Background Articles/ Papers
 
 ### Non-profit organizations
 * "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
+* 15 Reasons Congressional Research Service Reports Should be Public -- Kevin Kosar, R Street ([October 2015](https://medium.com/@kevinrkosar/15-reasons-congressional-research-service-reports-should-be-public-138a601ec0e0#.i45jwfwrq))
 * "Why I Quit the Congressional Research Service" - Kevin Kosar, R Street  ([January 2015] (http://www.washingtonmonthly.com/magazine/januaryfebruary_2015/features/why_i_quit_the_congressional_r053467.php?page=all)]
 * "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([March 2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
 * "New Bill would Open CRS Reports to Public" - Daniel Schuman ([July 2012](http://sunlightfoundation.com/blog/2012/07/10/new-bill-would-open-crs-reports-to-public/))
 * “Hopefully Coming Soon: CRS Access For All, and Other Opengov Initiatives from Congress” - Lauren Perry ([April 2010](http://pogoblog.typepad.com/pogo/2010/04/hopefully-coming-soon-crs-access-for-all-and-other-opengov-initiatives-from-congress-1.html))
-
 * “CRS Reports Should Be Publicly Available” - Daniel Schuman ([May 2009](http://www.theopenhouseproject.com/2009/05/06/crs-reports-should-be-publicly-available/))
 * “S. Res. 118 – Free CRS Reports” - Ellen Miller ([April 2009](http://blog.sunlightfoundation.com/2009/04/30/s-res-118-free-crs-reports/))
 * The Open House Project Recommendations Report: Congressional Research Service ([May 2007](http://www.theopenhouseproject.com/the-open-house-project-report/6-congressional-research-service/))
@@ -22,6 +30,7 @@ The following materials pertain to questions around the public availability of C
 ## Members of Congress and Organizational Letters
 
 * 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
+* Congressional Transparency Caucus panel discussion on public access, addressing why non-confidential CRS reports should be publicly available; the legal and constitutional issues; the policy issues; and the CRS perspective. Participants included former Rep. Chris Shays (R-CT), Stan Brand, Kevin Kosar, Prue Adler, and me as moderator. Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) both spoke; they have introduced House Resolution 34 in support of public access. ([Video is here](https://www.youtube.com/watch?v=vYGknTutpFo))
 * 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
 * Coalition of organizations letter to Reps. Issa and Cummings on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Issa%20and%20Cummings%20on%20CRS%20Reports%202011-04-05.pdf))
 * Coalition of organizations letter to Sens. Lieberman and Collins on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20letter%20to%20Lieberman%20and%20Collins%20on%20CRS%20report%202011-04-05CRS-res-reintroduction-Senate.pdf))
@@ -32,23 +41,23 @@ The following materials pertain to questions around the public availability of C
 * Congressional Accountability Project letter advocating that CRS reports should be placed online ([8/6/1997](http://www.congressproject.org/infopolicy/crslet.html))
 
 
-## Other
+## News Coverage and Editorials
 
-* New York Times: "Congressional Research Belongs to the Public" - the Editorial Board - ([6/17/2015](http://www.nytimes.com/2015/06/17/opinion/congressional-research-belongs-to-the-public.html?_r=0))
-
+* The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
+* Politico: "The publicly funded reports you can't read" - Darren Samuelsohn - ([10/2015](http://www.politico.com/agenda/story/2015/10/the-publicly-funded-reports-you-cant-read-000293)]
+* Roll Call: "Congress' selfish reason for not sharing CRS Reports" - Hannah Hess - ([10/23/2015](http://blogs.rollcall.com/hill-blotter/congress-selfish-reason-for-not-sharing-crs-reports/))
+* Washington Post: "Trying to crack open Congress' confidential think tank after a century of secrecy" - Lisa Rein ([10/29/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/10/29/a-confidential-arm-of-congress-gets-more-secretive/))]
+* Free Beacon: "Reps. Push Congress to Digitize Congressional Research Service Database" - Robert Davis Edelman - ([6/19/2015](http://freebeacon.com/politics/reps-push-congress-to-digitize-congressional-research-service-database/))
+* New York Times: "Congressional Research Belongs to the Public" - the Editorial Board - ([6/17/2015](http://www.nytimes.com/2015/06/17/opinion/congressional-research-belongs-to-the-public.html))
+* Washington Post: "Public pays for congressional reports it can't see" - Colby Itkowitz - ([1/14/2015](https://www.washingtonpost.com/blogs/in-the-loop/wp/2015/01/14/public-pays-for-congressional-reports-it-cant-see/))
 * Federal News Radio: Interview - Daniel Schuman - ([1/23/2012](http://www.federalnewsradio.com/108/2956207/Federal-Drive-interviews----July-23))  
-
 * Huffington Post: "Congressional Research Service Public Database Pushed in House Measure" - Nate Willis ([7/11/2012](http://www.huffingtonpost.com/2012/07/11/congressional-research-service-reports_n_1664680.html))  
-
-
 * Fierce Government IT: "House Proposal would make CRS reports available online" - David Perera ([7/11/2012](http://www.fiercegovernmentit.com/story/house-proposal-would-make-crs-reports-available-online/2012-07-11))  
-
-
 * Quigley, Lance Push to Grant Public Access to Congressional Research - Rep. Quigley website ([7/10/2012](http://quigley.house.gov/index.php?option=com_content&task=view&id=692&Itemid=76))  
-
-
 * Roll Call: "Advocates Push for Transparency at CRS" - Jonathan Easley ([8/19/2011](http://www.rollcall.com/news/advocates_push_for_transparency_at_crs-208239-1.html?zkPrintable=true))
 * The New York Times: “Group Seeks Public Access to Congressional Research” - Stephanie Strom ([5/4/2009](http://www.nytimes.com/2009/05/05/us/05research.html))
+
+## Other
 * Accuracy in Media: “CRS Reports Should Be Available to the Public” - Paul Weyrich ([3/6/2007](http://www.aim.org/guest-column/crs-reports-should-be-available-to-the-public/))
 * “Guide to CRS Reports on the Web” - Stephen Young ([9/17/2006](http://www.llrx.com/features/crsreports.htm))
 * "How to Establish a Parliamentary Research Service" ([66th IFLA Council and General Conference](http://archive.ifla.org/IV/ifla66/papers/079-098e.htm))
@@ -71,6 +80,8 @@ The following materials pertain to questions around the public availability of C
 * CRS internal memo on on publication of CRS products ([2003](http://www.fas.org/sgp/news/2003/12/crs.html))
 * Letter from James H. Billington, Librarian of Congress, to Mr. Ari Schwartz and Mr. Rick Blum ([10/3/1999](http://pogoarchives.org/m/gp/gp-Billington990903.pdf))
 
+## Congressional Policies on Access to CRS Reports
+* Senate Access Policy: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
 
 # Public Sources for CRS Reports
 
@@ -88,10 +99,6 @@ The following materials pertain to questions around the public availability of C
 * [University of North Texas CRS Archive](http://www.library.unt.edu/govinfo/digital-collections/crs-archive/)
 * [Archive-it CRS Report Archive](http://www.archive-it.org/public/collection.html?id=1078)
 
-  
-
-
-
 ## Government Websites
 
 * [U.S. Department of State](http://fpc.state.gov/c18185.htm)
@@ -101,7 +108,6 @@ The following materials pertain to questions around the public availability of C
 * [United States Air Force Academy](http://www.au.af.mil/au/awc/awcgate/crs/)
 * [US Embassy in Italy](http://www.usembassy.it/policy/crs/)
 * Occassionally reports and memos are in the congressional record (e.g. from [Mitch McConnell](http://www.gpo.gov/fdsys/pkg/CREC-2012-08-02/pdf/CREC-2012-08-02-pt1-PgS5954.pdf#page=1))
-
 
 ## For-profit websites
 
@@ -118,9 +124,6 @@ According to the [World e-Parliament Report 2010](http://www.ictparliament.org/
 47% of parliaments make research and analyses from subject matter experts available to the public on the parliament or library website.
 
 ![legislative_research_agency_reports.png](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/legislative_research_agency_reports.png)
-
-  
-
 
 
 * UK: [The House of Commons Library Research Papers](http://www.parliament.uk/business/publications/research/research-papers/)
