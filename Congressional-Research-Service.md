@@ -295,7 +295,7 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 
 #### FY 2009
 
-* Omnibus Appropriations Act, FY 2009 ([[1]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=111_cong_house_committee_prints&docid=f:47494g.wais))
+* Omnibus Appropriations Act, FY 2009 ([link](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=111_cong_house_committee_prints&docid=f:47494g.wais))
 * Joint Explanatory Statement -- from House Rules website ([link](http://docs.house.gov/rules/omni/text/divgtext_111_hromni2009_jes.pdf))
 
 
@@ -315,7 +315,7 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 
 #### FY 2006
 
-* Legislative Branch Appropriations Act, FY 2006 ([[2]](http://thomas.loc.gov/cgi-bin/query/z?c109:H.R.2985.enr:))
+* Legislative Branch Appropriations Act, FY 2006 ([link](http://thomas.loc.gov/cgi-bin/query/z?c109:H.R.2985.enr:))
 * House Report 109-139 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp1095Qhx2&refer=&r_n=hr139.109&item=&sel=TOC_81481&)) - extra money for research materials
 * Senate Report 109-89 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109cQzYA&refer=&r_n=sr089.109&item=&sel=TOC_130108&)) - additional requirements for a study on resources drained by assisting other parliaments; to conduct a study of staff salaries
 * Conference Report: House Report 108-189 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp109&sid=cp109ktMSq&refer=&r_n=hr189.109&item=&sel=TOC_48780&))
@@ -339,21 +339,19 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 #### FY 2003
 
 * Consolidated Appropriations Resolution, FY 2003 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:hj2.enr:))
-* House Report 107-576 ([[3]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp1073baZ9&refer=&r_n=hr576.107&item=&sel=TOC_80101&)) - denies request for FTEs b/c work can be done by contractors
-* Senate Report 107-209 ([[4]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp10723vD4&refer=&r_n=sr209.107&item=&sel=TOC_140315&))
+* House Report 107-576 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp1073baZ9&refer=&r_n=hr576.107&item=&sel=TOC_80101&)) - denies request for FTEs b/c work can be done by contractors
+* Senate Report 107-209 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp10723vD4&refer=&r_n=sr209.107&item=&sel=TOC_140315&))
 * Conference Committee (for Omnibus): House Report 108-10 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108M3rLF&refer=&r_n=hr010.108&item=&sel=TOC_1209861&))
-
-
 * Emergency Wartime Supplemental Appropriation Act, FY 2003 ([link](http://thomas.loc.gov/cgi-bin/query/z?c108:h1559.enr:)) -- adds another 1.8m
-* House Report 108-55 ([[5]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108MdQpb&refer=&r_n=hr055.108&item=&sel=TOC_118919&)) -- recommends creation of alternate computing facility
+* House Report 108-55 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108MdQpb&refer=&r_n=hr055.108&item=&sel=TOC_118919&)) -- recommends creation of alternate computing facility
 * Senate Report 108-33 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108UljC9&refer=&r_n=sr033.108&item=&sel=TOC_75879&)) -- for mirroring online critical information
-* Conference Report: House Report 108-76 ([[6]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108araTe&refer=&r_n=hr076.108&item=&sel=TOC_82696&)) - $1.8m for salaries
+* Conference Report: House Report 108-76 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp108&sid=cp108araTe&refer=&r_n=hr076.108&item=&sel=TOC_82696&)) - $1.8m for salaries
 
 
 #### FY 2002
 
-* Legislative Branch Appropriations Act, FY 2002 ([[7]](http://thomas.loc.gov/cgi-bin/query/z?c107:H.R.2647.ENR:))
-* House Report 107-169 ([[8]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp107jBk3J&refer=&r_n=hr169.107&item=&sel=TOC_83863&)) - funds mass transit benefit program
+* Legislative Branch Appropriations Act, FY 2002 ([link](http://thomas.loc.gov/cgi-bin/query/z?c107:H.R.2647.ENR:))
+* House Report 107-169 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp107jBk3J&refer=&r_n=hr169.107&item=&sel=TOC_83863&)) - funds mass transit benefit program
 * Senate Report 107-03 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp107S6pOz&refer=&r_n=sr037.107&item=&sel=TOC_108244&)) - more money to acquire technical staff and tools
 * Conference Report: House Report 107-259 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp107&sid=cp1077qtxm&refer=&r_n=hr259.107&item=&sel=TOC_75450&))
 
@@ -361,8 +359,6 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 #### FY 2001
 
 * Original legislation was vetoed. There was a House ([link to House Report 106-635](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106w4uPz&refer=&r_n=sr304.106&item=&sel=TOC_106785&)), Senate([link to Senate Report 106-304](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106rZaDq&refer=&r_n=sr304.106&item=&sel=TOC_106785&)), and Conference ([link to Conference Report](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp106gfHwo&refer=&r_n=hr796.106&item=&sel=TOC_51200&)) Report.
-
-
 * Consolidated Appropriations Act, FY 2001 ([link](http://hdl.loc.gov/loc.uscongress/legislation.106hr4577))
 * Conference Report: House Report 106-1033 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp106&sid=cp1064MJzX&refer=&r_n=hr156.106&item=&sel=TOC_77296&))
 
@@ -377,17 +373,13 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 #### FY 1999
 
 * Legislative Branch Appropriations Act, FY 1999 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105Nwob7&refer=&r_n=hr595.105&item=&sel=TOC_81642&))
-* House Report 105-595 ([[9]](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105Nwob7&refer=&r_n=hr595.105&item=&sel=TOC_81642&)) - discussion of how to deal with impending retirement of many senior staff and job opportunities for non-professional staff.
+* House Report 105-595 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105Nwob7&refer=&r_n=hr595.105&item=&sel=TOC_81642&)) - discussion of how to deal with impending retirement of many senior staff and job opportunities for non-professional staff.
 * Conference Report: House Report 105-734 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105gTvjf&refer=&r_n=hr734.105&item=&sel=TOC_42266&)). Adds unique provision: "Provided further, That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions at level IV of the Executive Schedule under section 5315 of title 5, United States Code."
 
 
 #### FY 1998
 
-* Legislative Branch Appropriations Act, FY 1998 ([[10]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=105_cong_public_laws&docid=f:publ55.105)) -- adds: 
-
-> "Provided further, (NOTE: 2 USC 166 note.) That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions"
-
-
+* Legislative Branch Appropriations Act, FY 1998 ([link](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=105_cong_public_laws&docid=f:publ55.105)) -- adds: "Provided further, (NOTE: 2 USC 166 note.) That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions"
 * House Report 105-196 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105fauyo&refer=&r_n=hr196.105&item=&sel=TOC_64034&))
 * Senate Report 105-047 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105ZF4sn&refer=&r_n=hr254.105&item=&sel=TOC_30732&)) - Adds provision: "Provided further, That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions at level IV of the Executive Schedule under section 5315 of title 5, United States Code."
 
