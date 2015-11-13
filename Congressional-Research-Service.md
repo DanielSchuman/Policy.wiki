@@ -5,11 +5,11 @@ The following materials pertain to questions around the public availability of C
 ## Most Useful Resources at a Glance
 
 * **Best introduction**: "Where taxpayers pay ($100 million a year) but interest groups benefit," Kevin Kosar, R Street Institute, in the Washington Post ([11/10/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/11/10/where-taxpayers-pay-100-million-a-year-but-interest-groups-benefit/))
-* What nonprofit orgs say: 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
-* What former CRS employees say: 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
-* Video discussing the issues at play: Congressional Transparency Caucus panel discussion on public access, addressing why non-confidential CRS reports should be publicly available; the legal and constitutional issues; the policy issues; and the CRS perspective. Participants included former Rep. Chris Shays (R-CT), Stan Brand, Kevin Kosar, Prue Adler, and me as moderator. Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) both spoke; they have introduced House Resolution 34 in support of public access. ([Video is here](https://www.youtube.com/watch?v=vYGknTutpFo))
-* Senate Access Policy: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
-* CRS Perspective: Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([May 13, 2011](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
+* **What nonprofit orgs say**: 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
+* **What former CRS employees say**: 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
+* **Video discussing the issues at play**: Congressional Transparency Caucus panel discussion on public access, addressing why non-confidential CRS reports should be publicly available; the legal and constitutional issues; the policy issues; and the CRS perspective. Participants included former Rep. Chris Shays (R-CT), Stan Brand, Kevin Kosar, Prue Adler, and me as moderator. Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) both spoke; they have introduced House Resolution 34 in support of public access. ([Video is here](https://www.youtube.com/watch?v=vYGknTutpFo))
+* **Senate Access Policy**: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
+* **CRS Perspective**: Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([May 13, 2011](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
  
 # Background Articles/ Papers
 
@@ -76,7 +76,10 @@ The following materials pertain to questions around the public availability of C
 
 ## CRS Policy Statement on Distribution of Reports to Non-Congressional Staff
 
-* CRS Memo: "Discussion of the implicatations of direct public access to all crs reports" ([2009-05-28](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/Discussion%20of%20the%20implicatations%20of%20direct%20public%20access%20to%20all%20crs%20reports%202009-05-28.pdf)) (PDF)
+* CRS Policy on Confidentiality ([2015-09-22](https://www.fas.org/sgp/crs/conf-2015.pdf))
+* Considerations arising from the public dissemination of CRS Reports ([2015-04](https://www.fas.org/sgp/crs/considerations.pdf))
+* Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([2011-05-11](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
+* CRS Memo: "Discussion of the implications of direct public access to all crs reports" ([2009-05-28](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/Discussion%20of%20the%20implicatations%20of%20direct%20public%20access%20to%20all%20crs%20reports%202009-05-28.pdf)) (PDF)
 * CRS Memo: “Distribution of CRS Products to Non-Congressionals” ([3/20/2007](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/CRS%20Stuff/crs032007.pdf))(PDF)
 * CRS internal memo on on publication of CRS products ([2003](http://www.fas.org/sgp/news/2003/12/crs.html))
 * Letter from James H. Billington, Librarian of Congress, to Mr. Ari Schwartz and Mr. Rick Blum ([10/3/1999](http://pogoarchives.org/m/gp/gp-Billington990903.pdf))
