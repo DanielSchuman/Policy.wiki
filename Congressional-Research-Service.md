@@ -84,6 +84,19 @@ The following materials pertain to questions around the public availability of C
 ## Congressional Policies on Access to CRS Reports
 * Senate Access Policy: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
 
+## Statistics on Usage of CRS Reports
+
+Between 2005-2015:
+* 190 Federal court opinions cited 190 CRS reports
+* 57 cited by the Court of Appeals
+* 5 cited by the US Bankruptcy Court
+* 7 cited by the Supreme Court
+
+Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 mentions in the Washington Post and 65 mentions in the New York Times.  
+* From 2001-2010, federal courts have cited CRS Reports 130 times. 
+* From 1973-2010, the U.S. Supreme Court cited CRS Reports 34 times
+* From 1973-2010, circuit courts cited CRS 112 times.  
+
 # Public Sources for CRS Reports
 
 ## Nonprofit websites (free to use)
