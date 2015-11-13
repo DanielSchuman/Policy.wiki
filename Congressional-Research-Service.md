@@ -5,36 +5,24 @@ The following materials pertain to questions around the public availability of C
 
 # Background Articles/ Papers
 
-### CREW and R Street
-* "Public Access to CRS Reports" One Pager -- Daniel Schuman, CREW ([link] (http://www.citizensforethics.org/page/-/PDFs/Policy/CREW_One-Pager_Congressional_Research_Service_Reports.pdf?nocdn=1)]
+### Non-profit organizations
+* "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
 * "Why I Quit the Congressional Research Service" - Kevin Kosar, R Street  ([January 2015] (http://www.washingtonmonthly.com/magazine/januaryfebruary_2015/features/why_i_quit_the_congressional_r053467.php?page=all)]
+* "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([March 2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
+* "New Bill would Open CRS Reports to Public" - Daniel Schuman ([July 2012](http://sunlightfoundation.com/blog/2012/07/10/new-bill-would-open-crs-reports-to-public/))
+* “Hopefully Coming Soon: CRS Access For All, and Other Opengov Initiatives from Congress” - Lauren Perry ([April 2010](http://pogoblog.typepad.com/pogo/2010/04/hopefully-coming-soon-crs-access-for-all-and-other-opengov-initiatives-from-congress-1.html))
 
-
-### Sunlight Foundation
-
-* "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([3/7/2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
-* "New Bill would Open CRS Reports to Public" - Daniel Schuman ([7/10/2012](http://sunlightfoundation.com/blog/2012/07/10/new-bill-would-open-crs-reports-to-public/))
-* “CRS Reports Should Be Publicly Available” - Daniel Schuman ([5/6/2009](http://www.theopenhouseproject.com/2009/05/06/crs-reports-should-be-publicly-available/))
-* “S. Res. 118 – Free CRS Reports” - Ellen Miller ([4/20/2009](http://blog.sunlightfoundation.com/2009/04/30/s-res-118-free-crs-reports/))
-* The Open House Project Recommendations Report: Congressional Research Service ([5/8/2007](http://www.theopenhouseproject.com/the-open-house-project-report/6-congressional-research-service/))
+* “CRS Reports Should Be Publicly Available” - Daniel Schuman ([May 2009](http://www.theopenhouseproject.com/2009/05/06/crs-reports-should-be-publicly-available/))
+* “S. Res. 118 – Free CRS Reports” - Ellen Miller ([April 2009](http://blog.sunlightfoundation.com/2009/04/30/s-res-118-free-crs-reports/))
+* The Open House Project Recommendations Report: Congressional Research Service ([May 2007](http://www.theopenhouseproject.com/the-open-house-project-report/6-congressional-research-service/))
 * "Across the Hill: The congressional research service and providing research for congress-A retrospective on origins," Harold C Relyea, Government Information Quarterly, Volume 26, Issue 3, Pages 414-422 ([2009](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6W4G-4WFJCDN-3&_user=10&_coverDate=07%2F31%2F2009&_rdoc=3&_fmt=high&_orig=browse&_origin=browse&_zone=rslt_list_item&_srch=doc-info%28%23toc%236542%232009%23999739996%231155076%23FLA%23display%23Volume%29&_cdi=6542&_sort=d&_docanchor=&_ct=20&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=927e9e1c5acda77cb9bfef2a370140ee&searchtype=a) ($))
-
-
-### Project on Government Oversight
-
-* “Hopefully Coming Soon: CRS Access For All, and Other Opengov Initiatives from Congress” - Lauren Perry ([4/6/2010](http://pogoblog.typepad.com/pogo/2010/04/hopefully-coming-soon-crs-access-for-all-and-other-opengov-initiatives-from-congress-1.html))
 * Press Release: “POGO joins coaliton calling for Senators to allow public access of CRS reports” [5/4/2009](http://www.pogo.org/pogo-files/letters/government-secrecy/gs-ia-20090514.html)
 * Report: “Congressional Research Service Products: Taxpayers Should Have Easy Access” ([2/10/2003](http://www.pogo.org/pogo-files/reports/government-secrecy/congressional-research-service/gs-ia-20030210.html))
 
-
-### Center for Democracy and Technology
-
-* [http://www.cdt.org/issue/congressional-research-service](http://www.cdt.org/issue/congressional-research-service)
-* Note that [OpenCRS](http://opencrs.com/) is a project of CDT
-
-
 ## Members of Congress and Organizational Letters
 
+* 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
+* 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
 * Coalition of organizations letter to Reps. Issa and Cummings on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Issa%20and%20Cummings%20on%20CRS%20Reports%202011-04-05.pdf))
 * Coalition of organizations letter to Sens. Lieberman and Collins on public availability of CRS Reports, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20letter%20to%20Lieberman%20and%20Collins%20on%20CRS%20report%202011-04-05CRS-res-reintroduction-Senate.pdf))
 * Coalition of organizations letter to Legislative Branch Appropriations Subcommittee Members on Library of Congress Appropriations, April 5, 2011 ([PDF](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/Coalition%20Letter%20to%20Legislative%20Branch%20Appropriations%20Subcommittee%20Members%20on%20LOC%20Approps%202011-04-05.pdf))
