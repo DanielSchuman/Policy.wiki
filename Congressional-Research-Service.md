@@ -153,8 +153,8 @@ According to the [World e-Parliament Report 2010](http://www.ictparliament.org/
 * See also: IFLA [National Libraries Section](http://www.ifla.org/en/national-libraries)
 * See also: [Global Centre for ICT in Parliament letter](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Summary%20of%20G-20%20responses%20on%20research%20available%20to%20the%20public.docx) regarding the number of G-20 countries that make CRS-like reports public. Notable figures include:
 
-                                        > 85% of the G-20 members whose chambers have subject matter experts (11 out of 13) make those reports available to the public.
-                                        > > Of all the countries that have subject matter experts on public policy issues who provide research and analysis for members and committees, nearly half (47%) make the results of that research and analysis available to the public.
+> * 85% of the G-20 members whose chambers have subject matter experts (11 out of 13) make those reports available to the public.
+* Of all the countries that have subject matter experts on public policy issues who provide research and analysis for members and committees, nearly half (47%) make the results of that research and analysis available to the public.
 
 
 
