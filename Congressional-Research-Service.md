@@ -383,7 +383,9 @@ These justifications are submitted to the Appropriations Subcommittee for the Le
 
 #### FY 1998
 
-* Legislative Branch Appropriations Act, FY 1998 ([[10]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=105_cong_public_laws&docid=f:publ55.105)) -- adds: "Provided further, <<NOTE: 2 USC 166 note.>> That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions"
+* Legislative Branch Appropriations Act, FY 1998 ([[10]](http://frwebgate.access.gpo.gov/cgi-bin/getdoc.cgi?dbname=105_cong_public_laws&docid=f:publ55.105)) -- adds: 
+
+> "Provided further, (NOTE: 2 USC 166 note.) That, notwithstanding any other provision of law, the compensation of the Director of the Congressional Research Service, Library of Congress, shall be at an annual rate which is equal to the annual rate of basic pay for positions"
 
 
 * House Report 105-196 ([link](http://thomas.loc.gov/cgi-bin/cpquery/?&dbname=cp105&sid=cp105fauyo&refer=&r_n=hr196.105&item=&sel=TOC_64034&))
@@ -410,12 +412,13 @@ Letters sent in April 2011 signed by a number of organizations urging Congress t
 
 
 ### Frequently Used Appropriations Language
+
 Used with the Legislative Branch Appropriations Act of 1954, P.L. 83-470, and in appropriations language going forward; available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Appropr%20Act%201954.pdf).
                                                                                                                             > "Salaries and expenses: For expenses necessary to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946 (2 U. S. C. 166); $875,000: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress unless such publication has obtained prior approval of either the Committee on House Administration or the Senate Committee on Rules and Administration."  
 
 Used with the Legislative Branch Appropriations Act of 1953, P.L. 82-471, available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Approp%20Act%201953).
 
-> "Salaries and expenses: For necessary personal services to enable the Librarian to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946, including not to exceed $20,000 for employees engaged by the day or hour at rates to be fixed by the Librarian; services as authoriezed by section 15 of the Act of August 2, 1946 (5 U. S. C. 55a); printing and binding; and supplies and materials; $891,159: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress."
+> "Salaries and expenses: For necessary personal services to enable the Librarian to carry out the provisions of section 203 of the Legislative Reorganization Act of 1946, including not to exceed $20,000 for employees engaged by the day or hour at rates to be fixed by the Librarian; services as authorized by section 15 of the Act of August 2, 1946 (5 U. S. C. 55a); printing and binding; and supplies and materials; $891,159: _Provided_, That no part of this appropriation may be used to pay any salary or expense in connection with any publication, or preparation of material therefor (except the Digest of Public General Bills), to be issued by the Library of Congress."
 
 
 Used in the Legislative Branch Appropriations Act of 1952, P.L. 82-168, available [here](http://assets.sunlightfoundation.com/policy/papers/Leg%20Br%20Approp%20Act%201952.pdf).
