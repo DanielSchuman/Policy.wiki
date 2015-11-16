@@ -12,11 +12,30 @@ The following materials pertain to questions around the public availability of C
 * **CRS Perspective**: Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([May 13, 2011](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
  
 # Partial Table of Contents
-test  
-⋅text
-⋅text  
-⋅⋅text  
-⋅⋅text  
+⋅
+1. [Introduction](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#introduction)   
+⋅i. [Most Useful Resources at a Glance](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#most-useful-resources-at-a-glance)  
+2. [Background Articles/ Papers](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#background-articles-papers)  
+⋅i. [Non-profit organizations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#non-profit-organizations)  
+⋅ii. [Members of Congress & Org. Letters](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#members-of-congress-and-organizational-letters)  
+⋅iii. [News Coverage and Editorials] (https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#news-coverage-and-editorials)  
+⋅iv. [Other](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#other)  
+3. [Publication and Policy Issues](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#publication-policy-issues)  
+⋅i. ["Speech or Debate" clause; other legal issues](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#publication-policy-issues)  
+⋅ii. [CRS Policy Statements on Distribution](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-policy-statement-on-distribution-of-reports-to-non-congressional-staff)  
+⋅iii. [Congressional policies on Access to CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-policies-on-access-to-crs-reports)  
+⋅iv. [Statistics on Usage of CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#statistics-on-usage-of-crs-reports)  
+4. [Public Resources for CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#public-sources-for-crs-reports)  
+⋅i. [Examples of other countries who make CRS-like reports available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#examples-of-other-countries-who-make-crs-like-reports-publicly-available)  
+⋅ii. [The CRS Review (magazine)](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-review)  
+5. [Legislation Pertaining to CRS](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-pertaining-to-crs)  
+⋅i. [Draft Legislation Requiring CRS Reports be Publicly Available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-requiring-crs-reports-be-made-publicly-available)  
+⋅ii. [Legislative Resources on CRS Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislative-resources-on-crs-appropriations)  
+⋅iii. [CRS Annual Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-annual-reports)  
+⋅iv. [Congressional Budget Justifications](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-budget-justifications)  
+⋅v. [Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#appropriations)  
+.vi. [Frequently used appropriations language](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#frequently-used-appropriations-language)   
+
 
 # Background Articles/ Papers
 
