@@ -16,7 +16,7 @@ The following materials pertain to questions around the public availability of C
 1. [Introduction](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#introduction)   
 ⋅⋅⋅i. [Most Useful Resources at a Glance](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#most-useful-resources-at-a-glance)  
 ⋅⋅⋅ii. [Table of Contents](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#table-of-contents-partial)  
-2. [Background Articles/ Papers](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#background-articles-papers)  
+2. [Background Articles/ Papers on Public Access](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#background-articles-papers-on-public-access)  
 ⋅⋅⋅i. [Non-profit organizations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#non-profit-organizations)  
 ⋅⋅⋅ii. [Members of Congress & Org. Letters](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#members-of-congress-and-organizational-letters)  
 ⋅⋅⋅iii. [News Coverage and Editorials] (https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#news-coverage-and-editorials)  
