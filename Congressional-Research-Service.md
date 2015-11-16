@@ -12,11 +12,11 @@ The following materials pertain to questions around the public availability of C
 * **CRS Perspective**: Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([May 13, 2011](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
  
 # Partial Table of Contents
-test
- 1 test  
- 2 test  
-  3 test  
-  4  test  
+test  
+⋅text
+⋅text  
+⋅⋅text  
+⋅⋅text  
 
 # Background Articles/ Papers
 
