@@ -39,7 +39,7 @@ The following materials pertain to questions around the public availability of C
 ⋅⋅⋅vi. [Frequently used appropriations language](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#frequently-used-appropriations-language)   
 
 
-# Background Articles/ Papers
+# Background Articles/ Papers on Public Access
 
 ### Non-profit organizations
 * "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
