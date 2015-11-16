@@ -11,10 +11,11 @@ The following materials pertain to questions around the public availability of C
 * **Senate Access Policy**: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
 * **CRS Perspective**: Memo from CRS Acting Director to Rep. Quigley upon the introduction of a bill to release CRS reports online ([May 13, 2011](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Letter_to_Quigley_05.13.11.pdf))
  
-# Partial Table of Contents
+# Table of Contents (Partial)
 
 1. [Introduction](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#introduction)   
 ⋅⋅⋅i. [Most Useful Resources at a Glance](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#most-useful-resources-at-a-glance)  
+⋅⋅⋅ii. [Table of Contents](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#table-of-contents-(partial))  
 2. [Background Articles/ Papers](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#background-articles-papers)  
 ⋅⋅⋅i. [Non-profit organizations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#non-profit-organizations)  
 ⋅⋅⋅ii. [Members of Congress & Org. Letters](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#members-of-congress-and-organizational-letters)  
