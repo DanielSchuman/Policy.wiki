@@ -113,7 +113,9 @@ The following materials pertain to questions around the public availability of C
 ## Congressional Policies on Access to CRS Reports
 * Senate Access Policy: Letter from Senate Rules Committee to Colleagues ([6/10/1998](http://www.pogoarchives.org/m/gp/crs/2003_crs_products_appendix_f.pdf))
 
-## Statistics on Usage of CRS Reports
+# Public Sources for CRS Reports
+
+## Statistics on Public Usage of CRS Reports
 
 Between 2005-2015:
 * 190 Federal court opinions cited 190 CRS reports
@@ -126,9 +128,9 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * From 1973-2010, the U.S. Supreme Court cited CRS Reports 34 times
 * From 1973-2010, circuit courts cited CRS 112 times.  
 
-# Public Sources for CRS Reports
+## Resources to Obtain Reports
 
-## Nonprofit websites (free to use)
+###Nonprofit websites (free to use)
 
 * [Open CRS](http://opencrs.com/)
 * [National Library for the Environment](http://www.ncseonline.org/nle/crs/)
@@ -142,7 +144,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [University of North Texas CRS Archive](http://www.library.unt.edu/govinfo/digital-collections/crs-archive/)
 * [Archive-it CRS Report Archive](http://www.archive-it.org/public/collection.html?id=1078)
 
-## Government Websites
+### Government Websites
 
 * [U.S. Department of State](http://fpc.state.gov/c18185.htm)
 * [U.S. Department of Justice](http://www.it.ojp.gov/default.aspx?area=privacy&page=1264)
@@ -150,9 +152,9 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [House Committee on Rules](http://rules.house.gov/crs_reports.htm)
 * [United States Air Force Academy](http://www.au.af.mil/au/awc/awcgate/crs/)
 * [US Embassy in Italy](http://www.usembassy.it/policy/crs/)
-* Occassionally reports and memos are in the congressional record (e.g. from [Mitch McConnell](http://www.gpo.gov/fdsys/pkg/CREC-2012-08-02/pdf/CREC-2012-08-02-pt1-PgS5954.pdf#page=1))
+* Occasionally reports and memos are in the congressional record (e.g. from [Mitch McConnell](http://www.gpo.gov/fdsys/pkg/CREC-2012-08-02/pdf/CREC-2012-08-02-pt1-PgS5954.pdf#page=1))
 
-## For-profit websites
+### For-profit websites
 
 * [Penny Hill Press](http://www.pennyhill.com/) ($)
 * [Lexis Nexis Congressional](http://www.lexisnexis.com/help/CU/TP/CRS_Reports.htm) ($)
@@ -161,7 +163,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [Westlaw](http://directory.westlaw.com/scope/default.asp?db=FTX-CRS&RS=W&VR=2.0) ($)
 
 
-# Examples of other countries who make CRS-like reports publicly available
+## Examples of other countries who make CRS-like reports publicly available
 According to the [World e-Parliament Report 2010](http://www.ictparliament.org/wepr2010), page 110:
 
 47% of parliaments make research and analyses from subject matter experts available to the public on the parliament or library website.
