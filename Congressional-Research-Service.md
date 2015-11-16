@@ -25,7 +25,6 @@ The following materials pertain to questions around the public availability of C
 ⋅⋅⋅i. ["Speech or Debate" clause; other legal issues](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#publication-policy-issues)  
 ⋅⋅⋅ii. [CRS Policy Statements on Distribution](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-policy-statement-on-distribution-of-reports-to-non-congressional-staff)  
 ⋅⋅⋅iii. [Congressional policies on Access to CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-policies-on-access-to-crs-reports)  
-⋅⋅⋅iv. [Statistics on Usage of CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#statistics-on-usage-of-crs-reports)  
 4. [Public Resources for CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#public-sources-for-crs-reports)  
 ⋅⋅⋅i. [Statistics on Public Usage of CRS Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#statistics-on-public-usage-of-crs-reports)  
 ⋅⋅⋅ii. [Resources to obtain reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#resources-to-obtain-reports)  
