@@ -56,6 +56,8 @@ The following materials pertain to questions around the public availability of C
 
 ## Members of Congress and Organizational Letters
 
+* Americans for Tax Reform Urge Congress to Make CRS Reports Public, November 2015 ([PDF](http://www.atr.org/sites/default/files/assets/ATR%20Supports%20H.Res.%2034.pdf))
+* Rep. Mike Quigley (D-Il) gives a 5-minute floor speech in favor of public access to CRS Reports ([Video](https://www.youtube.com/watch?v=do81dkpVJac))
 * 22 Former CRS Employees with More than 500 Years Tenure Call for Public Access, October 2015 ([PDF](https://s3.amazonaws.com/new.demandprogress.org/letters/CRS_Employees_Letter_Calling_for_Public_Access_to_CRS_Reports_FINAL.pdf))
 * Congressional Transparency Caucus panel discussion on public access, addressing why non-confidential CRS reports should be publicly available; the legal and constitutional issues; the policy issues; and the CRS perspective. Participants included former Rep. Chris Shays (R-CT), Stan Brand, Kevin Kosar, Prue Adler, and me as moderator. Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) both spoke; they have introduced House Resolution 34 in support of public access. ([Video is here](https://www.youtube.com/watch?v=vYGknTutpFo))
 * 41 Organizations Call for Public Access to CRS Reports, Address Concerns Raised by CRS, August 2015 ([PDF] (https://s3.amazonaws.com/new.demandprogress.org/letters/Letter_Calling_for_Public_Access_to_CRS_Reports_2015-11-12.pdf))
