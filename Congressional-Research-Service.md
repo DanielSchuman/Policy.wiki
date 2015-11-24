@@ -74,6 +74,7 @@ The following materials pertain to questions around the public availability of C
 
 ## News Coverage and Editorials
 
+* The Examiner: "Here's how to make the Congressional Research Service more transparent" - Andrew Collins -  ([11/24/2015](http://www.washingtonexaminer.com/heres-how-to-make-the-congressional-research-service-more-transparent/article/2576993))
 * The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
 * Politico: "The publicly funded reports you can't read" - Darren Samuelsohn - ([10/2015](http://www.politico.com/agenda/story/2015/10/the-publicly-funded-reports-you-cant-read-000293)]
 * Roll Call: "Congress' selfish reason for not sharing CRS Reports" - Hannah Hess - ([10/23/2015](http://blogs.rollcall.com/hill-blotter/congress-selfish-reason-for-not-sharing-crs-reports/))
