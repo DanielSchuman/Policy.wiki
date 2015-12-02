@@ -41,6 +41,7 @@ The following materials pertain to questions around the public availability of C
 # Background Articles/ Papers on Public Access
 
 ### Non-profit organizations
+* "The Grover Norquist Show: Government Transparency and the Congressional Research Service" - Grover Norquist, Americans for Tax Reform ([December 1, 2015](http://www.atr.org/episode47))
 * "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
 * 15 Reasons Congressional Research Service Reports Should be Public -- Kevin Kosar, R Street ([October 2015](https://medium.com/@kevinrkosar/15-reasons-congressional-research-service-reports-should-be-public-138a601ec0e0#.i45jwfwrq))
 * "Why I Quit the Congressional Research Service" - Kevin Kosar, R Street  ([January 2015] (http://www.washingtonmonthly.com/magazine/januaryfebruary_2015/features/why_i_quit_the_congressional_r053467.php?page=all)]
