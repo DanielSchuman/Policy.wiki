@@ -75,6 +75,7 @@ The following materials pertain to questions around the public availability of C
 
 ## News Coverage and Editorials
 
+* The Washington Post: "In the race to open Congress’s secretive think tank, a new trove of confidential research goes public" - Lisa Rein ([12/14/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/12/14/in-the-race-to-open-congresss-secretive-think-tank-a-new-trove-of-confidential-research-goes-public/))
 * The Examiner: "Here's how to make the Congressional Research Service more transparent" - Andrew Collins -  ([11/24/2015](http://www.washingtonexaminer.com/heres-how-to-make-the-congressional-research-service-more-transparent/article/2576993))
 * The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
 * Politico: "The publicly funded reports you can't read" - Darren Samuelsohn - ([10/2015](http://www.politico.com/agenda/story/2015/10/the-publicly-funded-reports-you-cant-read-000293)]
