@@ -40,7 +40,7 @@ The following materials pertain to questions around the public availability of C
 
 # Background Articles/ Papers on Public Access
 
-### Non-profit organizations
+### Non-Profit organizations
 * "The Grover Norquist Show: Government Transparency and the Congressional Research Service" - Grover Norquist, Americans for Tax Reform ([December 1, 2015](http://www.atr.org/episode47))
 * "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
 * 15 Reasons Congressional Research Service Reports Should be Public -- Kevin Kosar, R Street ([October 2015](https://medium.com/@kevinrkosar/15-reasons-congressional-research-service-reports-should-be-public-138a601ec0e0#.i45jwfwrq))
@@ -57,6 +57,7 @@ The following materials pertain to questions around the public availability of C
 
 ## Members of Congress and Organizational Letters
 
+* Seventh District Congressional Report (Rep. Lance), with Guest Grover Norquist, December 2015 ([Video](https://www.youtube.com/watch?v=pP4dyk5g1u0&feature=youtu.be)
 * Americans for Tax Reform Urge Congress to Make CRS Reports Public, November 2015 ([PDF](http://www.atr.org/sites/default/files/assets/ATR%20Supports%20H.Res.%2034.pdf))
 * Rep. Leonard Lance (R-NJ) gives a 5-minute floor speech in favor of public access to CRS Reports ([Video](http://www.c-span.org/video/?c4561537/congressman-leonard-lance-calls-crs-reports-open-public))
 * Rep. Mike Quigley (D-Il) gives a 5-minute floor speech in favor of public access to CRS Reports ([Video](https://www.youtube.com/watch?v=do81dkpVJac))
