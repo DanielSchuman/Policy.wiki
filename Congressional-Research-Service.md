@@ -277,6 +277,8 @@ Here are some sample editions:
 
 ### CRS Annual Reports
 
+**Note: CRS releases to the public a truncated version of its annual report after it has been voted upon by Congress and removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources.**
+
 * CRS Annual Report Fiscal Year 2014 ([full](http://www.scribd.com/doc/296990678/Annual-Report-of-the-Congressional-Research-Service-2014)) ([truncated](https://www.fas.org/sgp/crs/crs14.pdf)) 
 * CRS Annual Report Fiscal Year 2013 ([full](http://www.scribd.com/doc/296990679/Annual-Report-of-the-Congressional-Research-Service-2013))
 * CRS annual Report Fiscal Year 2012 ([full](http://www.scribd.com/doc/296990681/Annual-Report-of-the-Congressional-Research-Service-2012)) ([truncated](http://www.loc.gov/crsinfo/about/crs12_annrpt.pdf))
