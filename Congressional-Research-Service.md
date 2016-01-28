@@ -138,9 +138,9 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 
 ## Resources to Obtain Reports
 
-###Nonprofit websites (free to use)
+### Nonprofit websites (free to use)
 
-( [CRSReports.com](https://www.crsreports.com/)
+* [CRSReports.com](https://www.crsreports.com/)
 * [Open CRS](http://opencrs.com/)
 * [National Library for the Environment](http://www.ncseonline.org/nle/crs/)
 * [National Agricultural Law Center](http://www.nationalaglawcenter.org/crs/)
