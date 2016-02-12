@@ -32,12 +32,13 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 ⋅⋅⋅ii. [Resources to obtain reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#resources-to-obtain-reports)  
 ⋅⋅⋅iii. [International examples of public access to CRS-like reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#examples-of-other-countries-who-make-crs-like-reports-publicly-available)  
 5. [Legislation Pertaining to CRS](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-pertaining-to-crs)  
-⋅⋅⋅i. [Draft Legislation Requiring CRS Reports be Publicly Available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-requiring-crs-reports-be-made-publicly-available)  
-⋅⋅⋅ii. [Legislative Resources on CRS Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislative-resources-on-crs-appropriations)  
-⋅⋅⋅iii. [CRS Annual Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-annual-reports)  
-⋅⋅⋅iv. [Congressional Budget Justifications](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-budget-justifications)  
-⋅⋅⋅v. [Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#appropriations)  
-⋅⋅⋅vi. [Frequently used appropriations language](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#frequently-used-appropriations-language)   
+⋅⋅⋅i. [Draft Legislation Requiring CRS Reports be Publicly Available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-requiring-crs-reports-be-made-publicly-available)
+⋅⋅⋅ii. Co-sponsors of CRS Bills and Resolutions
+⋅⋅⋅iii. [Legislative Resources on CRS Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislative-resources-on-crs-appropriations)  
+⋅⋅⋅iv. [CRS Annual Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-annual-reports)  
+⋅⋅⋅v. [Congressional Budget Justifications](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-budget-justifications)  
+⋅⋅⋅vi. [Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#appropriations)  
+⋅⋅⋅vii. [Frequently used appropriations language](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#frequently-used-appropriations-language)   
 
 
 # Background Articles/ Papers on Public Access
@@ -274,6 +275,40 @@ Here are some sample editions:
 * [S.1578](http://hdl.loc.gov/loc.uscongress/legislation.105s1578): A bill to make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Sens. McCain, Abraham, Ashcroft, Coats, Enzi, Faircloth, Feingold, Kerrey, Leahy, Lott, Robb, Wyden.
 * [H.R.3131](http://hdl.loc.gov/loc.uscongress/legislation.105hr3131): To make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Reps. Shays, Barrett, Berman, Boehlert, Boucher, Campbell, Clyburn, Conyers, Davis, DeFazio, Dooley, Doyle, Dreier, English, Frost, Furse, Greenwood, Hefner, Hobson, Hulshof, Lantos, Lowey, McHale, Meehan, Morella, Pallone, Price, Salmon, Stark, Torres, Towns, Underwood, White, Woolsey.
 
+## Sponsors of CRS Bills and Resolutions
+
+### In the House
+
+This chart lists members of the 114th Congress who have sponsored CRS reports and resolutions in prior Congresses.
+
+| Member        | Most Recent Congress | Bill Name |
+|---------------|----------------------|-----------|
+| Clyburn       | 105                  | HR 3131   |
+| Conyers       | 105                  | HR 3131   |
+| Cooper        | 114                  | H Res 34  |
+| DeFazio       | 105                  | HR 3131   |
+| Green         | 108                  | HR 3630   |
+| Grijalva      | 113                  | H Res 110 |
+| Hill          | 106                  | HR 4582   |
+| Speier        | 111                  | HR 4983   |
+| Vargas        | 113                  | H Res 110 |
+| Amash         | 113                  | H Res 110 |
+| Sinema        | 113                  | HR 4245   |
+| Lance         | 114                  | H Res 34  |
+| Lowey         | 105                  | HR 3131   |
+| McGovern      | 114                  | H Res 34  |
+| Meehan        | 105                  | HR 3131   |
+| Pallone       | 106                  | HR 3482   |
+| Polis         | 114                  | H Res 34  |
+| Price 9David) | 110                  | HR 2545   |
+| Quigley       | 114                  | H Res 34  |
+| Salmon        | 106                  | HR 4582   |
+| Sanford       | 106                  | HR 4582   |
+| Schiff        | 113                  | H Res 110 |
+| Slaughter     | 114                  | H Res 34  |
+| Young         | 113                  | H Res 110 |
+| Upton         | 106                  | HR 4582   |
+| walz          | 114                  | H Res 34  |
 
 ## Legislative Resources On CRS Appropriations
 
