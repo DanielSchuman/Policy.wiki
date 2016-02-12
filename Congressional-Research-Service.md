@@ -32,8 +32,8 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 ⋅⋅⋅ii. [Resources to obtain reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#resources-to-obtain-reports)  
 ⋅⋅⋅iii. [International examples of public access to CRS-like reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#examples-of-other-countries-who-make-crs-like-reports-publicly-available)  
 5. [Legislation Pertaining to CRS](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-pertaining-to-crs)  
-⋅⋅⋅i. [Draft Legislation Requiring CRS Reports be Publicly Available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-requiring-crs-reports-be-made-publicly-available)
-⋅⋅⋅ii. Co-sponsors of CRS Bills and Resolutions
+⋅⋅⋅i. [Draft Legislation Requiring CRS Reports be Publicly Available](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislation-requiring-crs-reports-be-made-publicly-available)  
+⋅⋅⋅ii. Co-sponsors of CRS Bills and Resolutions in the [House](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#in-the-house) and [Senate](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#in-the-senate)  
 ⋅⋅⋅iii. [Legislative Resources on CRS Appropriations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#legislative-resources-on-crs-appropriations)  
 ⋅⋅⋅iv. [CRS Annual Reports](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#crs-annual-reports)  
 ⋅⋅⋅v. [Congressional Budget Justifications](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service#congressional-budget-justifications)  
