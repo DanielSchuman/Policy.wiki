@@ -279,7 +279,7 @@ Here are some sample editions:
 
 ### In the House
 
-This chart lists members of the 114th Congress who have sponsored CRS reports and resolutions in prior Congresses.
+This chart lists members of the House of Representatives in the 114th Congress who have sponsored CRS reports and resolutions in prior Congresses.
 
 | Member        | Most Recent Congress | Bill Name |
 |---------------|----------------------|-----------|
@@ -308,7 +308,22 @@ This chart lists members of the 114th Congress who have sponsored CRS reports an
 | Slaughter     | 114                  | H Res 34  |
 | Young         | 113                  | H Res 110 |
 | Upton         | 106                  | HR 4582   |
-| walz          | 114                  | H Res 34  |
+| Walz          | 114                  | H Res 34  |
+
+### In the Senate
+
+This chart lists Senators who are serving in the 114th Congress and have sponsored CRS reports and resolutions in prior Congresses.
+
+| Senator   | Most Recent Session | Bill Name |
+|-----------|---------------------|-----------|
+| McCain    | 111                 | S Res 118 |
+| Collins   | 111                 | S Res 118 |
+| Leahy     | 111                 | S Res 118 |
+| Cornyn    | 110                 | S Res 401 |
+| McCaskill | 110                 | S Res 401 |
+| Enzi      | 106                 | S 393     |
+| Sessions  | 106                 | S 393     |
+| Wyden     | 105                 | S 1578    |
 
 ## Legislative Resources On CRS Appropriations
 
