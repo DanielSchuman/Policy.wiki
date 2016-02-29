@@ -45,7 +45,7 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 ### Non-Profit organizations
 * "The Grover Norquist Show: Government Transparency and the Congressional Research Service" - Grover Norquist, Americans for Tax Reform ([December 1, 2015](http://www.atr.org/episode47))
-* "It's Time to Public CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
+* "It's Time to Publish CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
 * 15 Reasons Congressional Research Service Reports Should be Public -- Kevin Kosar, R Street ([October 2015](https://medium.com/@kevinrkosar/15-reasons-congressional-research-service-reports-should-be-public-138a601ec0e0#.i45jwfwrq))
 * "Why I Quit the Congressional Research Service" - Kevin Kosar, R Street  ([January 2015] (http://www.washingtonmonthly.com/magazine/januaryfebruary_2015/features/why_i_quit_the_congressional_r053467.php?page=all)]
 * "It's time to Give the Public Access to CRS Reports" - Matt Rumsey ([March 2013](http://sunlightfoundation.com/blog/2013/03/07/its-time-to-give-the-public-access-to-crs-reports/))
@@ -60,6 +60,7 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 ## Members of Congress and Organizational Letters
 
+* 12 Free-Market, Conservative Groups Urge Public Access to CRS Reports (February 29, 2015) ([PDF](https://www.atr.org/sites/default/files/assets/CRS%20public%20access%20coalition%20letter.pdf))
 * Seventh District Congressional Report (Rep. Lance), with Guest Grover Norquist, December 2015 ([Video](https://www.youtube.com/watch?v=pP4dyk5g1u0&feature=youtu.be)
 * Americans for Tax Reform Urge Congress to Make CRS Reports Public, November 2015 ([PDF](http://www.atr.org/sites/default/files/assets/ATR%20Supports%20H.Res.%2034.pdf))
 * Rep. Leonard Lance (R-NJ) gives a 5-minute floor speech in favor of public access to CRS Reports ([Video](http://www.c-span.org/video/?c4561537/congressman-leonard-lance-calls-crs-reports-open-public))
