@@ -78,8 +78,9 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 * Congressional Accountability Project letter advocating that CRS reports should be placed online ([8/6/1997](http://www.congressproject.org/infopolicy/crslet.html))
 
 
-## News Coverage and Editorials
+# News Coverage and Editorials
 
+* Federation of American Scientists: "Bill With Authorize Release of CRS Reports" - Steve Aftergood ([3/4/2016](https://fas.org/blogs/secrecy/2016/03/crs-bill/))
 * The Washington Post: "In the race to open Congress’s secretive think tank, a new trove of confidential research goes public" - Lisa Rein ([12/14/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/12/14/in-the-race-to-open-congresss-secretive-think-tank-a-new-trove-of-confidential-research-goes-public/))
 * The Examiner: "Here's how to make the Congressional Research Service more transparent" - Andrew Collins -  ([11/24/2015](http://www.washingtonexaminer.com/heres-how-to-make-the-congressional-research-service-more-transparent/article/2576993))
 * The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
