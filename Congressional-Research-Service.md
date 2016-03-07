@@ -221,6 +221,8 @@ Here are some sample editions:
 
 ### 114th Congress
 
+* [H.R. 4702](https://www.congress.gov/bill/114th-congress/house-bill/4702): Equal Access to Congressional Research Service Reports Act of 2016
+* [S. 2639](https://www.congress.gov/bill/114th-congress/senate-bill/2639): Equal Access to Congressional Research Service Reports Act of 2016
 * [H. Res. 34](https://www.congress.gov/bill/114th-congress/house-resolution/34): Public Access to Congressional Research Service Reports Resolution of 2015
 
 
