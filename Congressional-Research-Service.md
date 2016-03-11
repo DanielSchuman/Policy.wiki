@@ -280,7 +280,7 @@ Here are some sample editions:
 ### 105th Congress
 
 * [S.1578](http://hdl.loc.gov/loc.uscongress/legislation.105s1578): A bill to make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Sens. McCain, Abraham, Ashcroft, Coats, Enzi, Faircloth, Feingold, Kerrey, Leahy, Lott, Robb, Wyden.
-* [H.R.3131](http://hdl.loc.gov/loc.uscongress/legislation.105hr3131): To make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Reps. Shays, Barrett, Berman, Boehlert, Boucher, Campbell, Clyburn, Conyers, Davis, DeFazio, Dooley, Doyle, Dreier, English, Frost, Furse, Greenwood, Hefner, Hobson, Hulshof, Lantos, Lowey, McHale, Meehan, Morella, Pallone, Price, Salmon, Stark, Torres, Towns, Underwood, White, Woolsey.
+* [H.R.3131](http://hdl.loc.gov/loc.uscongress/legislation.105hr3131): To make available on the Internet, for purposes of access and retrieval by the public, certain information available through the Congressional Research Service web site. (introduced 1/28/1998). Sponsors: Reps. Shays, Barrett, Berman, Boehlert, Boucher, Campbell, Clyburn, Conyers, Davis, DeFazio, Dooley, Doyle, Dreier, English, Frost, Furse, Greenwood, Hefner, Hobson, Hulshof, Lantos, Lowey, McHale, Meehan (Marty), Morella, Pallone, Price, Salmon, Stark, Torres, Towns, Underwood, White, Woolsey.
 
 ## Sponsors of CRS Bills and Resolutions
 
@@ -304,7 +304,7 @@ This chart lists members of the House of Representatives in the 114th Congress w
 | Lance         | 114                  | H Res 34  |
 | Lowey         | 105                  | HR 3131   |
 | McGovern      | 114                  | H Res 34  |
-| Meehan        | 105                  | HR 3131   |
+| Meehan M.     | 105                  | HR 3131   |
 | Pallone       | 106                  | HR 3482   |
 | Polis         | 114                  | H Res 34  |
 | Price 9David) | 110                  | HR 2545   |
