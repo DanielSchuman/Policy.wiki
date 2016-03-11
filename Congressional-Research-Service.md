@@ -44,6 +44,8 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 # Background Articles/ Papers on Public Access
 
 ### Non-Profit organizations
+* Data Coalition: "Coalition Endorses a More Open CRS" ([3/10/2016](http://www.datacoalition.org/coalition-endorses-a-more-open-crs/))
+* Federation of American Scientists: "Bill With Authorize Release of CRS Reports" - Steve Aftergood ([3/4/2016](https://fas.org/blogs/secrecy/2016/03/crs-bill/))
 * "The Grover Norquist Show: Government Transparency and the Congressional Research Service" - Grover Norquist, Americans for Tax Reform ([December 1, 2015](http://www.atr.org/episode47))
 * "It's Time to Publish CRS Reports" - Daniel Schuman, Demand Progress ([June 2015] (https://medium.com/demand-progress/it-s-time-for-public-access-to-crs-reports-92c22cd98769)]
 * 15 Reasons Congressional Research Service Reports Should be Public -- Kevin Kosar, R Street ([October 2015](https://medium.com/@kevinrkosar/15-reasons-congressional-research-service-reports-should-be-public-138a601ec0e0#.i45jwfwrq))
@@ -60,6 +62,7 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 ## Members of Congress and Organizational Letters
 
+* Coalition Letters Thanking Original Co-Sponsors for CRS Legislation (March 9, 2016) ([McCain](http://openthegovernment.org/sites/default/files/Thank%20You%20for%20Sen%20McCain%20on%20CRS.pdf)) ([Leahy](http://openthegovernment.org/sites/default/files/Thank%20You%20for%20Sen%20Leahy%20on%20CRS%20.pdf)) ([Lance](http://openthegovernment.org/sites/default/files/Thank%20You%20for%20Rep%20Lance%20on%20CRS.pdf)) ([Quigley](http://openthegovernment.org/sites/default/files/Thank%20You%20for%20Rep%20Quigley%20on%20CRS.pdf))
 * 12 Free-Market, Conservative Groups Urge Public Access to CRS Reports (February 29, 2015) ([PDF](https://www.atr.org/sites/default/files/assets/CRS%20public%20access%20coalition%20letter.pdf))
 * Seventh District Congressional Report (Rep. Lance), with Guest Grover Norquist, December 2015 ([Video](https://www.youtube.com/watch?v=pP4dyk5g1u0&feature=youtu.be)
 * Americans for Tax Reform Urge Congress to Make CRS Reports Public, November 2015 ([PDF](http://www.atr.org/sites/default/files/assets/ATR%20Supports%20H.Res.%2034.pdf))
@@ -80,7 +83,6 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 # News Coverage and Editorials
 
-* Federation of American Scientists: "Bill With Authorize Release of CRS Reports" - Steve Aftergood ([3/4/2016](https://fas.org/blogs/secrecy/2016/03/crs-bill/))
 * The Washington Post: "In the race to open Congress’s secretive think tank, a new trove of confidential research goes public" - Lisa Rein ([12/14/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/12/14/in-the-race-to-open-congresss-secretive-think-tank-a-new-trove-of-confidential-research-goes-public/))
 * The Examiner: "Here's how to make the Congressional Research Service more transparent" - Andrew Collins -  ([11/24/2015](http://www.washingtonexaminer.com/heres-how-to-make-the-congressional-research-service-more-transparent/article/2576993))
 * The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
@@ -98,6 +100,7 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 * The New York Times: “Group Seeks Public Access to Congressional Research” - Stephanie Strom ([5/4/2009](http://www.nytimes.com/2009/05/05/us/05research.html))
 
 ## Other
+
 * Accuracy in Media: “CRS Reports Should Be Available to the Public” - Paul Weyrich ([3/6/2007](http://www.aim.org/guest-column/crs-reports-should-be-available-to-the-public/))
 * “Guide to CRS Reports on the Web” - Stephen Young ([9/17/2006](http://www.llrx.com/features/crsreports.htm))
 * "How to Establish a Parliamentary Research Service" ([66th IFLA Council and General Conference](http://archive.ifla.org/IV/ifla66/papers/079-098e.htm))
