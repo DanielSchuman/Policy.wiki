@@ -180,6 +180,10 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [Westlaw](http://directory.westlaw.com/scope/default.asp?db=FTX-CRS&RS=W&VR=2.0) ($)
 * [HeinOnline](http://heinonline.org/HeinDocs/USCongressionalDocumentsCollection3.pdf) ($)
 * [LegiStorm](https://www.legistorm.com/reports/view/crs/195212/The_African_Development_Bank_Group.html) ($)
+* [CRS Vendors on Biblio](http://www.biblio.com/search.php?stage=1&result_type=works&keyisbn=Congressional+research+services) ($)
+* [CRS Vendors on Barnes & Noble](http://www.barnesandnoble.com/s/congressional+research+services?_requestid=409386) ($)
+* [CRS Vendors on Amazon](http://www.amazon.co.uk/372/dp/1293247634) ($)
+
 
 ## Examples of other countries who make CRS-like reports publicly available
 According to the [World e-Parliament Report 2010](http://www.ictparliament.org/wepr2010), page 110:
