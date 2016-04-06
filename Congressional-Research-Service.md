@@ -167,7 +167,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [U.S. Department of Justice](http://www.it.ojp.gov/default.aspx?area=privacy&page=1264)
 * [Senate Committee on Rules & Administration](http://rules.senate.gov/public/index.cfm?p=CRSReports)
 * [House Committee on Rules](http://rules.house.gov/crs_reports.htm)
-* [House Committee on Ways and Means Green Book} (greenbook.waysandmeans.house.gov/search/node/crs)
+* [House Committee on Ways and Means Green Book] (greenbook.waysandmeans.house.gov/search/node/crs)
 * [United States Air Force Academy](http://www.au.af.mil/au/awc/awcgate/crs/)
 * [U.S. Embassy in Italy](http://www.usembassy.it/policy/crs/)
 * Occasionally reports and memos are in the congressional record (e.g. from [Mitch McConnell](http://www.gpo.gov/fdsys/pkg/CREC-2012-08-02/pdf/CREC-2012-08-02-pt1-PgS5954.pdf#page=1))
