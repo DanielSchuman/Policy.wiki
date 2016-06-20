@@ -83,6 +83,7 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 # News Coverage and Editorials
 
+* GovExec: "Should Congressional Research Service Reports Be Kept Secret?" - Charles Clark ([6/20/2016](http://www.govexec.com/oversight/2016/06/should-congressional-research-service-reports-be-kept-secret/129227/))
 * The Washington Post: "In the race to open Congress’s secretive think tank, a new trove of confidential research goes public" - Lisa Rein ([12/14/2015](https://www.washingtonpost.com/news/federal-eye/wp/2015/12/14/in-the-race-to-open-congresss-secretive-think-tank-a-new-trove-of-confidential-research-goes-public/))
 * The Examiner: "Here's how to make the Congressional Research Service more transparent" - Andrew Collins -  ([11/24/2015](http://www.washingtonexaminer.com/heres-how-to-make-the-congressional-research-service-more-transparent/article/2576993))
 * The Hill: "Give Public Access to Congressional research service reports" - Reps. Leonard Lance (R-NJ) and Mike Quigley (D-IL) - ([10/22/2015](http://thehill.com/blogs/congress-blog/technology/257648-give-public-access-to-congressional-research-reports))
