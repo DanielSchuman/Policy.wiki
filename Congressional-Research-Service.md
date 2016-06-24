@@ -180,8 +180,8 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [BNA](http://www.bnaplus.com/DocumentListCRS.aspx) ($)
 * [CQ/Roll Call](http://corporate.cqrollcall.com/wmspage.cfm?parm1=400) (formerly Gallery Watch) ($)
 * [Westlaw](http://directory.westlaw.com/scope/default.asp?db=FTX-CRS&RS=W&VR=2.0) ($)
-* [HeinOnline](http://heinonline.org/HeinDocs/USCongressionalDocumentsCollection3.pdf) ($)
-* [LegiStorm](https://www.legistorm.com/reports/list/crs.html) ($) USD$24.95 Claims 38,248 CRS Reports as of 2016 June 24
+* [HeinOnline](http://heinonline.org/HeinDocs/USCongressionalDocumentsCollection3.pdf) ($) (Claims over 10,000 CRS Reports 2016 May 20)
+* [LegiStorm](https://www.legistorm.com/reports/list/crs.html) ($) (USD $24.95, Claims 38,248 CRS Reports 2016 June 24)
 * [CRS Vendors on Biblio](http://www.biblio.com/search.php?stage=1&result_type=works&keyisbn=Congressional+research+services) ($)
 * [CRS Vendors on Barnes & Noble](http://www.barnesandnoble.com/s/congressional+research+services?_requestid=409386) ($)
 * [CRS Vendors on Amazon](http://www.amazon.co.uk/372/dp/1293247634) ($)
