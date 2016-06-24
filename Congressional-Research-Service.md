@@ -181,7 +181,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [CQ/Roll Call](http://corporate.cqrollcall.com/wmspage.cfm?parm1=400) (formerly Gallery Watch) ($)
 * [Westlaw](http://directory.westlaw.com/scope/default.asp?db=FTX-CRS&RS=W&VR=2.0) ($)
 * [HeinOnline](http://heinonline.org/HeinDocs/USCongressionalDocumentsCollection3.pdf) ($)
-* [LegiStorm](https://www.legistorm.com/reports/view/crs/195212/The_African_Development_Bank_Group.html) ($)
+* [LegiStorm](https://www.legistorm.com/reports/list/crs.html) ($) USD$24.95 Claims 38,248 CRS Reports as of 2016 June 24
 * [CRS Vendors on Biblio](http://www.biblio.com/search.php?stage=1&result_type=works&keyisbn=Congressional+research+services) ($)
 * [CRS Vendors on Barnes & Noble](http://www.barnesandnoble.com/s/congressional+research+services?_requestid=409386) ($)
 * [CRS Vendors on Amazon](http://www.amazon.co.uk/372/dp/1293247634) ($)
