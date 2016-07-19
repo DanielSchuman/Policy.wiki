@@ -37,3 +37,5 @@ determine: (1) the trends in the numbers and types of registrations; (2) the tim
 
 ## FARA Annual Reports to Congress ##
 * Webpage containing annual reports by the DOJ's FARA Unit to Congress ([link](https://www.fara.gov/annualrpts.html))
+
+## Legislation and Legislative Action##
