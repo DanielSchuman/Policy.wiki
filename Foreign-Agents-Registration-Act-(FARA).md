@@ -10,3 +10,10 @@
 * "[Recommendations to the FARA Unit](https://docs.google.com/document/d/19S-UJNx2KyJLOBRQA8P_jUbiPV1zlS1GZR7MgBRaD38/edit?usp=sharing)," Sunlight Foundation (April 2014)
 
 ##News Stories##
+* [Bipartisan Agreement: Foreign Governments Pay Former Senate Leaders to Sell TPP](http://observer.com/2015/06/many-foreign-governments-pay-k-street-big-money-to-peddle-tpp-to-congress/) Observer (May 2016)
+* [Emails Show Hillary Clinton Exchanges With Foreign Lobbyist](http://www.politico.com/story/2015/07/emails-show-hillary-clinton-exchanges-with-foreign-lobbyist-119660) July 2015
+* [Foreign Lobbying Enforcement Lax](http://thehill.com/business-a-lobbying/business-a-lobbying/227229-foreign-lobbying-enforcement-lax) The Hill (December 2014)
+* [Foreign Powers Buy Influence At Think Tanks](http://www.nytimes.com/2014/09/07/us/politics/foreign-powers-buy-influence-at-think-tanks.html) New York Times (September 2014)
+* [What Foreign Countries Spent the Most to Influence US Politics?](https://www.washingtonpost.com/blogs/in-the-loop/wp/2014/05/14/which-foreign-countries-spent-the-most-to-influence-u-s-politics/) Washington Post (May 14, 2014)
+* [How Foreign Governments Make Sure You Don't Know They're Lobbying You](https://www.buzzfeed.com/rosiegray/how-foreign-governments-make-sure-you-dont-know-theyre-lobby) Buzzfeed (March 2013)
+* [Foreign Lobbying in the US: Where the Money Flows](http://www.huffingtonpost.com/2012/09/05/foreign-lobbying-us_n_1859095.html) Huffington Post (September 2012)
