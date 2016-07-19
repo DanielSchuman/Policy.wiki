@@ -9,7 +9,7 @@
 * "[Loopholes, Filing Failures, and Lax Enforcement: How the Foreign Agents Registration Act Falls Short](http://www.pogo.org/our-work/reports/2014/loopholes-filing-failures-lax-enforcement-how-the-foreign-agents-registration-act-falls-short.html)," Project on Government Oversight (December 2014)
 * "[Recommendations to the FARA Unit](https://docs.google.com/document/d/19S-UJNx2KyJLOBRQA8P_jUbiPV1zlS1GZR7MgBRaD38/edit?usp=sharing)," Sunlight Foundation (April 2014)
 
-##Government Reports##
+##Government Watchdog Reports##
 * [FORMER FEDERAL TRADE OFFICIALS:Laws on Post-Employment Activities, Foreign Representation, and Lobbying](http://gao.gov/products/GAO-10-766)- GAO (June 2010)
 * [POST-GOVERNMENT EMPLOYMENT RESTRICTIONS AND FOREIGN AGENT REGISTRATION: Additional Action Needed to Enhance Implementation of Requirements](http://gao.gov/products/GAO-08-855) - GAO (July 2008)
 * [Comparison of Foreign Lobbying Registrations](http://gao.gov/products/GGD-98-129R) - GAO (June 1998)
@@ -32,3 +32,6 @@
 * [How Foreign Governments Make Sure You Don't Know They're Lobbying You](https://www.buzzfeed.com/rosiegray/how-foreign-governments-make-sure-you-dont-know-theyre-lobby) - Buzzfeed (March 2013)
 * [Foreign Lobbying in the US: Where the Money Flows](http://www.huffingtonpost.com/2012/09/05/foreign-lobbying-us_n_1859095.html) - Huffington Post (September 2012)
 * [Foreign Lobbying Database Could Vanish](https://www.publicintegrity.org/2004/07/28/3140/foreign-lobbyist-database-could-vanish) - Center for Public Integrity (July 2004) 
+
+## FARA Annual Reports to Congress ##
+* Webpage containing annual reports by the DOJ's FARA Unit to Congress ([link](https://www.fara.gov/annualrpts.html))
