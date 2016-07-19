@@ -5,15 +5,23 @@
 * [Foreign Influence Database](http://www.pogo.org/tools-and-data/foreign-influence-database/), Project on Government Oversight (2009-2012)
 * [Department of Justice FARA Website](https://www.fara.gov/search.html)
 
-##Reports##
+##Civil Society Reports##
 * "[Loopholes, Filing Failures, and Lax Enforcement: How the Foreign Agents Registration Act Falls Short](http://www.pogo.org/our-work/reports/2014/loopholes-filing-failures-lax-enforcement-how-the-foreign-agents-registration-act-falls-short.html)," Project on Government Oversight (December 2014)
 * "[Recommendations to the FARA Unit](https://docs.google.com/document/d/19S-UJNx2KyJLOBRQA8P_jUbiPV1zlS1GZR7MgBRaD38/edit?usp=sharing)," Sunlight Foundation (April 2014)
 
+##Government Reports##
+* [Foreign Agent Contacts](http://gao.gov/products/GGD-93-32R) - GAO (April 1993)
+* [Improvements Needed in the Administration of Foreign Agent Registration](http://gao.gov/products/ID-80-51) - GAO (July 1980)
+* [Effectiveness of the Foreign Agents Registration Act of 1938](http://gao.gov/products/095964) - GAO (March 1974)
+
 ##News Stories##
+* [Two More Public Relations Firms Trip Over The Foreign Agents Registration Act](http://www.natlawreview.com/article/two-more-public-relations-firms-trip-over-foreign-agents-registration-act) - National Law Revision (July 2016)
 * [Bipartisan Agreement: Foreign Governments Pay Former Senate Leaders to Sell TPP](http://observer.com/2015/06/many-foreign-governments-pay-k-street-big-money-to-peddle-tpp-to-congress/) - Observer (May 2016)
 * [Emails Show Hillary Clinton Exchanges With Foreign Lobbyist](http://www.politico.com/story/2015/07/emails-show-hillary-clinton-exchanges-with-foreign-lobbyist-119660) - Politico (July 2015)
 * [Foreign Lobbying Enforcement Lax](http://thehill.com/business-a-lobbying/business-a-lobbying/227229-foreign-lobbying-enforcement-lax) -The Hill (December 2014)
 * [Foreign Powers Buy Influence At Think Tanks](http://www.nytimes.com/2014/09/07/us/politics/foreign-powers-buy-influence-at-think-tanks.html) - New York Times (September 2014)
 * [What Foreign Countries Spent the Most to Influence US Politics?](https://www.washingtonpost.com/blogs/in-the-loop/wp/2014/05/14/which-foreign-countries-spent-the-most-to-influence-u-s-politics/) - Washington Post (May 14, 2014)
+* [Ukraine Lobbying Exposes Holes in Foreign Agent Registration](https://sunlightfoundation.com/blog/2014/02/12/ukraine-lobbying-exposes-holes-in-foreign-agent-registration/) - Sunlight Foundation (February 2014)
 * [How Foreign Governments Make Sure You Don't Know They're Lobbying You](https://www.buzzfeed.com/rosiegray/how-foreign-governments-make-sure-you-dont-know-theyre-lobby) - Buzzfeed (March 2013)
-* [Foreign Lobbying in the US: Where the Money Flows](http://www.huffingtonpost.com/2012/09/05/foreign-lobbying-us_n_1859095.html) Huffington Post (September 2012)
+* [Foreign Lobbying in the US: Where the Money Flows](http://www.huffingtonpost.com/2012/09/05/foreign-lobbying-us_n_1859095.html) - Huffington Post (September 2012)
+* [Foreign Lobbying Database Could Vanish](https://www.publicintegrity.org/2004/07/28/3140/foreign-lobbyist-database-could-vanish) - Center for Public Integrity (July 2004) 
