@@ -1,4 +1,6 @@
-
+##Ongoing##
+The Department of Justice Office of the Inspector General is conducting an audit of the NSD’s Administration and Enforcement of the Foreign Agents Registration Act. The preliminary objectives of the audit are to
+determine: (1) the trends in the numbers and types of registrations; (2) the timeliness and sufficiency of the information provided by registrants; (3) the monitoring and enforcement actions taken by DOJ to ensure appropriate registration; and (4) areas for administrative or legislative improvements.
 
 ##Databases##
 * [Foreign Influence Explorer](http://foreign.influenceexplorer.com/), Sunlight Foundation (2013-forward); archival data from 2008-2011, which was a partnership with ProPublica, is also available through Sunlight for download
