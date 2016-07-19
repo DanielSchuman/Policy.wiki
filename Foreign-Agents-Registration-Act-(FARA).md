@@ -1,6 +1,16 @@
 ##Ongoing##
-The Department of Justice Office of the Inspector General is conducting an audit of the NSD’s Administration and Enforcement of the Foreign Agents Registration Act. The preliminary objectives of the audit are to
+### DOJ OIG###
+
+The Department of Justice Office of the Inspector General [is conducting an audit](https://oig.justice.gov/ongoing/other.htm_) of the NSD’s Administration and Enforcement of the Foreign Agents Registration Act. The preliminary objectives of the audit are to
 determine: (1) the trends in the numbers and types of registrations; (2) the timeliness and sufficiency of the information provided by registrants; (3) the monitoring and enforcement actions taken by DOJ to ensure appropriate registration; and (4) areas for administrative or legislative improvements.
+
+###DOJ Third National Action Plan###
+
+Under the Justice Department's [Open Government Plan 3.0](https://www.justice.gov/sites/default/files/open/legacy/2014/06/02/doj-open-government-plan.pdf), released in June 2014, the Department made the following statement:
+
+As we described in the last version of our Open Government Plan, the National Security Division’s Counterespionage Section has a dedicated FARA Unit, responsible for administering and enforcing the FARA. FARA requires persons acting as agents of foreign principals in a political or quasi-political capacity to publicly disclose their relationship with their foreign principals, their activities for their principals, and receipts and documents from those activities.
+
+In April 2011, the Department introduced an improved online FARA portal, FARA eFile. In the process of implementing the Open Government Plan, the FARA Registration Unit, in conjunction with the National Security Division Information Technology Section, has begun to assess the feasibility of generating additional features to the current online portal, which will enable the public to search, sort, and print information from the database more easily. Over the next two years, the Department will continue to review the FARA website and electronic filing system, while soliciting reasonable and concrete suggestions and feedback from the public, and will work to make feasible and appropriate modifications to the database. Throughout this process, the Department will specifically investigate collecting and publishing registration information as structured data in a machine-readable format.
 
 ##Databases##
 * [Foreign Influence Explorer](http://foreign.influenceexplorer.com/), Sunlight Foundation (2013-forward); archival data from 2008-2011, which was a partnership with ProPublica, is also available through Sunlight for download
