@@ -10,7 +10,14 @@
 * "[Recommendations to the FARA Unit](https://docs.google.com/document/d/19S-UJNx2KyJLOBRQA8P_jUbiPV1zlS1GZR7MgBRaD38/edit?usp=sharing)," Sunlight Foundation (April 2014)
 
 ##Government Reports##
+* [FORMER FEDERAL TRADE OFFICIALS:Laws on Post-Employment Activities, Foreign Representation, and Lobbying](http://gao.gov/products/GAO-10-766)- GAO (June 2010)
+* [POST-GOVERNMENT EMPLOYMENT RESTRICTIONS AND FOREIGN AGENT REGISTRATION: Additional Action Needed to Enhance Implementation of Requirements](http://gao.gov/products/GAO-08-855) - GAO (July 2008)
+* [Comparison of Foreign Lobbying Registrations](http://gao.gov/products/GGD-98-129R) - GAO (June 1998)
 * [Foreign Agent Contacts](http://gao.gov/products/GGD-93-32R) - GAO (April 1993)
+* [FOREIGN AGENT REGISTRATION: Former Federal Officials Representing Foreign Interests Before the U.S. Government](http://gao.gov/products/NSIAD-92-113) - GAO (April 1992)
+* [Foreign Agent Registration and Former High-Level Federal Officials Representing Foreign Interests](http://gao.gov/products/T-NSIAD-90-50) - GAO (September 1990)
+* [FOREIGN AGENT REGISTRATION: Justice Needs to Improve Program Administration](http://gao.gov/products/NSIAD-90-250) - GAO (September 1990)
+* [Administration of Foreign Agent Registration](http://gao.gov/products/112952) - GAO (August 1980)
 * [Improvements Needed in the Administration of Foreign Agent Registration](http://gao.gov/products/ID-80-51) - GAO (July 1980)
 * [Effectiveness of the Foreign Agents Registration Act of 1938](http://gao.gov/products/095964) - GAO (March 1974)
 
