@@ -4,6 +4,8 @@
 The Department of Justice Office of the Inspector General [is conducting an audit](https://oig.justice.gov/ongoing/other.htm_) of the NSD’s Administration and Enforcement of the Foreign Agents Registration Act. The preliminary objectives of the audit are to
 determine: (1) the trends in the numbers and types of registrations; (2) the timeliness and sufficiency of the information provided by registrants; (3) the monitoring and enforcement actions taken by DOJ to ensure appropriate registration; and (4) areas for administrative or legislative improvements.
 
+The legislation requiring this review was contained in the [2015 Commerce, Science, Justice Appropriations Bill](http://appropriations.house.gov/uploadedfiles/hrpt-113-hr-fy2015-cjs.pdf): see page 42.  
+
 ###DOJ Third National Action Plan###
 
 Under the Justice Department's [Open Government Plan 3.0](https://www.justice.gov/sites/default/files/open/legacy/2014/06/02/doj-open-government-plan.pdf), released in June 2014, the Department made the following statement:
