@@ -51,3 +51,29 @@ In April 2011, the Department introduced an improved online FARA portal, FARA eF
 * Webpage containing annual reports by the DOJ's FARA Unit to Congress ([link](https://www.fara.gov/annualrpts.html))
 
 ## Legislation and Legislative Action##
+
+## Reform Ideas
+
+###STRENGTHENING OVERSIGHT###
+
+(1) Regular independent review of FARA Unit operations. For example, GAO regularly audits compliance under LDA.
+
+(2) Allow for civil penalties as an intermediate step to punish those who did not file. (A step between administrative letters and criminal fines.)
+
+(3) Provide for random audits.
+
+(4) Clarify the circumstances when lobbyists must register under LDA vs FARA (beyond House guidance) -- set FARA as default? (for a foreign company, association, partnership, or individual)
+
+###ADDRESSING DATA QUALITY AND USEFULNESS###
+
+(1) Everyone should be required to use online forms to submit/file, unless they show a hardship. There's a need to address how to represent the supplemental documents in a way that protects privacy. 
+
+(2) The data should be structured upon receipt and available for download in bulk. (The current bulk download, such as it is, isn't working properly.)
+
+(3) Wherever possible use unique identifiers. For example, donations to campaign committees should use the FEC identifier on supplemental question 15(c) and short form question 15; specific contacts with members of Congress should use the congressional bioguide IDs; bills should use a common format
+
+(4) Incorporate a changelog for data, for when information (data) is changed on the website/ download
+
+(5) Add a termination form, for when a registrant no longer represents a foreign entity
+
+(6) require filers to clearly state the original recipients of the documents and the original date of distribution.
