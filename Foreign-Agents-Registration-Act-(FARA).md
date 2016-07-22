@@ -62,7 +62,10 @@ In April 2011, the Department introduced an improved online FARA portal, FARA eF
 
 (3) Provide for random audits.
 
-(4) Clarify the circumstances when lobbyists must register under LDA vs FARA (beyond House guidance) -- set FARA as default? (for a foreign company, association, partnership, or individual)
+(4) Look at possible loopholes. EG
+* Clarify the circumstances when lobbyists must register under LDA vs FARA (beyond House guidance) -- set FARA as default? (for a foreign company, association, partnership, or individual)
+* § 613(f), which can exempt lobbyists from registering if they meet the following criteria: 1) They represent the “government of a foreign country the defense of which the President deems vital to the defense of the United States”; 2) They are promoting policies that are not intended to conflict with any existing U.S. domestic or foreign policies; and 3) Communications they distribute are “believed” by them “to be truthful and accurate.” 
+* Registrants are only required to file informational materials if they are distributed to two or more people
 
 ###ADDRESSING DATA QUALITY AND USEFULNESS###
 
