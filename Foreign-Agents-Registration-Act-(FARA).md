@@ -70,7 +70,7 @@ In April 2011, the Department introduced an improved online FARA portal, FARA eF
 
 (2) The data should be structured upon receipt and available for download in bulk. (The current bulk download, such as it is, isn't working properly.)
 
-(3) Wherever possible use unique identifiers. For example:
+(3) Wherever possible use unique identifiers, and wherever possible draw them from unique IDs used by other government entities or create crosswalks. For example:
 * Donations to campaign committees should use the FEC identifier on supplemental question 15(c) and short form question 15;
 * Specific contacts with members of Congress should use the congressional bioguide IDs (often found in the supplemental, usually as an attached document, see e.g. https://www.fara.gov/docs/3492-Supplemental-Statement-20160129-25.pdf) or a common ID for the committees; 
 * Bills should use a common format;
