@@ -1,4 +1,4 @@
-==United States==
+##United States##
 * Congressional Research Service
 * Website: https://www.loc.gov/crsinfo/
 * Publish reports: not directly, but Members of Congress release some reports
@@ -6,7 +6,7 @@
 * Twitter: tweets are protected https://twitter.com/crs4congress
 * Podcasts: no
 
-==European Parliament==
+##European Parliament##
 * European Parliamentary Research Service
 * Website: https://epthinktank.eu/
 * Publish reports to public: https://epthinktank.eu/category/publications/
@@ -14,7 +14,7 @@
 * Twitter: yes, at 
 * Podcasts: yes, at https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
 
-==Jurisdiction=
+##Jurisdiction##
 * Official Name
 * Website: [URL or no]
 * Publish reports to the public: [URL / no / indirectly]
