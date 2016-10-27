@@ -1,3 +1,12 @@
+The following is a template for reporting on parliamentary reference/ research services around the world
+##Jurisdiction##
+* Official Name
+* Website: [URL or no]
+* Publish reports to the public: [URL / no / indirectly]
+* Blog: [URL or no]
+* Twitter: [URL / no / tweets are protected]
+* Podcasts: [URL or no]
+
 ##United States##
 * Congressional Research Service
 * Website: https://www.loc.gov/crsinfo/
@@ -14,7 +23,6 @@
 * Twitter: twitter.com/@EP_ThinkTank
 * Podcasts: https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
 
-
 ## United Kingdom ##
 * House of Commons Library
 * Website: http://www.parliament.uk/commons-library
@@ -22,11 +30,4 @@
 * Blog: https://secondreading.uk/
 * Twitter: https://twitter.com/@commonslibrary
 * Podcasts: Unclear, but many parliamentary podcasts at http://www.parliament.uk/about/podcasts/
-The following is a template for reporting on parliamentary reference/ research services around the world
-##Jurisdiction##
-* Official Name
-* Website: [URL or no]
-* Publish reports to the public: [URL / no / indirectly]
-* Blog: [URL or no]
-* Twitter: [URL / no / tweets are protected]
-* Podcasts: [URL or no]
+
