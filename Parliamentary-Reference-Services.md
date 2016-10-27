@@ -11,8 +11,8 @@
 * Website: https://epthinktank.eu/
 * Publish reports to public: https://epthinktank.eu/category/publications/
 * Blog: https://epthinktank.eu/category/blog/
-* Twitter: yes, at 
-* Podcasts: yes, at https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
+* Twitter: twitter.com/@EP_ThinkTank
+* Podcasts: https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
 
 ##Jurisdiction##
 * Official Name
