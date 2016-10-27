@@ -6,6 +6,7 @@ The following is a template for reporting on parliamentary reference/ research s
 * Blog: [URL or no]
 * Twitter: [URL / no / tweets are protected]
 * Podcasts: [URL or no]
+* This entry was last updated on [Month, Day, Year]
 
 ##United States##
 * Congressional Research Service
@@ -14,6 +15,7 @@ The following is a template for reporting on parliamentary reference/ research s
 * Blog: no
 * Twitter: tweets are protected https://twitter.com/crs4congress
 * Podcasts: no
+* This entry was last updated on October 27, 2016
 
 ##European Parliament##
 * European Parliamentary Research Service
@@ -22,6 +24,7 @@ The following is a template for reporting on parliamentary reference/ research s
 * Blog: https://epthinktank.eu/category/blog/
 * Twitter: twitter.com/@EP_ThinkTank
 * Podcasts: https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
+* This entry was last updated on October 27, 2016
 
 ## United Kingdom ##
 * House of Commons Library
@@ -30,4 +33,5 @@ The following is a template for reporting on parliamentary reference/ research s
 * Blog: https://secondreading.uk/
 * Twitter: https://twitter.com/@commonslibrary
 * Podcasts: Unclear, but many parliamentary podcasts at http://www.parliament.uk/about/podcasts/
+* This entry was last updated on October 27, 2016
 
