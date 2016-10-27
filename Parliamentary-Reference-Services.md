@@ -26,7 +26,7 @@ The following is a template for reporting on parliamentary reference/ research s
 ## United Kingdom ##
 * House of Commons Library
 * Website: http://www.parliament.uk/commons-library
-* Publish reports to public: 
+* Publish reports to public: http://researchbriefings.parliament.uk/
 * Blog: https://secondreading.uk/
 * Twitter: https://twitter.com/@commonslibrary
 * Podcasts: Unclear, but many parliamentary podcasts at http://www.parliament.uk/about/podcasts/
