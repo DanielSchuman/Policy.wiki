@@ -28,6 +28,15 @@ The following is a template for reporting on parliamentary reference/ research s
 * Podcasts: (For the Library, but not its research service http://www.bac-lac.gc.ca/eng/news/podcasts/Pages/podcasts.aspx)
 * This entry was last updated on October 28, 2016
 
+##Japan##
+* Research and Legislative Reference Bureau of the National Diet Library
+* Website: http://www.ndl.go.jp/en/diet/service/index.html or http://www.ndl.go.jp/en/index.html
+* Publish reports to the public: http://www.ndl.go.jp/en/diet/index.html
+* Blog: [URL or no]
+* Twitter: For the Library, but not the reference service https://twitter.com/NDLJP_en
+* Podcasts: [URL or no]
+* This entry was last updated on [Month, Day, Year]
+
 
 ##United States##
 * Congressional Research Service of the Library of Congress
