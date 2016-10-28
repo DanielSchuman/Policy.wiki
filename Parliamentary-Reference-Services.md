@@ -92,3 +92,4 @@ Subnational in Australia http://apla.org.au/libraries_and_contacts/
 * National Democratic Institute Paper "[Development of Parliamentary Research Services in Central Europe and the Western Balkans](https://www.ndi.org/files/development-of-parliamentary-research-services-CEE.pdf)  (2013)
 * Inter-Parliamentary Union and IFLA Paper "[Guidelines for Parliamentary Research Services](http://www.ipu.org/pdf/publications/research-en.pdf)"
 * Agora-Parl "[Parliamentary Library, Research and Archive Services of Europe](http://www.agora-parl.org/node/1450)"
+* Websites of national parliaments http://www.ipu.org/english/parlweb.htm
