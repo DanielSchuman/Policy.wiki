@@ -35,3 +35,7 @@ The following is a template for reporting on parliamentary reference/ research s
 * Podcasts: Unclear, but many parliamentary podcasts at http://www.parliament.uk/about/podcasts/
 * This entry was last updated on October 27, 2016
 
+# Resources #
+* National Democratic Institute Paper "[Development of Parliamentary Research Services in Central Europe and the Western Balkans](https://www.ndi.org/files/development-of-parliamentary-research-services-CEE.pdf)  (2013)
+* Inter-Parliamentary Union and IFLA Paper "[Guidelines for Parliamentary Research Services](http://www.ipu.org/pdf/publications/research-en.pdf)"
+* Agora-Parl "[Parliamentary Library, Research and Archive Services of Europe](http://www.agora-parl.org/node/1450)"
