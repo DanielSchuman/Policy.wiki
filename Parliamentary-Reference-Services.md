@@ -8,22 +8,34 @@ The following is a template for reporting on parliamentary reference/ research s
 * Podcasts: [URL or no]
 * This entry was last updated on [Month, Day, Year]
 
+#National#
+
+##Australia##
+* Parliamentary Library of Australia
+* Website: http://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library
+* Publish reports to the public: http://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs
+* Blog: http://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/FlagPost
+* Twitter: twitter.com/@ParlLibrary
+* Podcasts: no
+* This entry was last updated on October 28, 2016
+
+##Canada##
+* Parliamentary Information and Research Service at the Library of Parliament
+* Website: http://www.lop.parl.gc.ca/About/Library/VirtualLibrary/ResearchPublications-e.asp
+* Publish reports to the public: http://www.lop.parl.gc.ca/About/Library/VirtualLibrary/ResearchPublicationsCurrent-e.asp
+* Blog: https://hillnotes.wordpress.com/
+* Twitter: https://twitter.com/LoPResearch
+* Podcasts: (For the Library, but not its research service http://www.bac-lac.gc.ca/eng/news/podcasts/Pages/podcasts.aspx)
+* This entry was last updated on October 28, 2016
+
+
 ##United States##
-* Congressional Research Service
+* Congressional Research Service of the Library of Congress
 * Website: https://www.loc.gov/crsinfo/
 * Publish reports: not directly, but Members of Congress release some reports
 * Blog: no
 * Twitter: tweets are protected https://twitter.com/crs4congress
 * Podcasts: no
-* This entry was last updated on October 27, 2016
-
-##European Parliament##
-* European Parliamentary Research Service
-* Website: https://epthinktank.eu/
-* Publish reports to public: https://epthinktank.eu/category/publications/
-* Blog: https://epthinktank.eu/category/blog/
-* Twitter: twitter.com/@EP_ThinkTank
-* Podcasts: https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
 * This entry was last updated on October 27, 2016
 
 ## United Kingdom ##
@@ -34,6 +46,38 @@ The following is a template for reporting on parliamentary reference/ research s
 * Twitter: https://twitter.com/@commonslibrary
 * Podcasts: Unclear, but many parliamentary podcasts at http://www.parliament.uk/about/podcasts/
 * This entry was last updated on October 27, 2016
+
+#Subnational#
+Subnational in Australia http://apla.org.au/libraries_and_contacts/
+
+#Multinational#
+##European Parliament##
+* European Parliamentary Research Service
+* Website: https://epthinktank.eu/
+* Publish reports to public: https://epthinktank.eu/category/publications/
+* Blog: https://epthinktank.eu/category/blog/
+* Twitter: twitter.com/@EP_ThinkTank
+* Podcasts: https://epthinktank.eu/2016/07/25/a-guide-to-eprs-podcasts/
+* This entry was last updated on October 27, 2016
+
+
+##Jurisdiction##
+* Official Name
+* Website: [URL or no]
+* Publish reports to the public: [URL / no / indirectly]
+* Blog: [URL or no]
+* Twitter: [URL / no / tweets are protected]
+* Podcasts: [URL or no]
+* This entry was last updated on [Month, Day, Year]
+
+##Jurisdiction##
+* Official Name
+* Website: [URL or no]
+* Publish reports to the public: [URL / no / indirectly]
+* Blog: [URL or no]
+* Twitter: [URL / no / tweets are protected]
+* Podcasts: [URL or no]
+* This entry was last updated on [Month, Day, Year]
 
 # Resources #
 * National Democratic Institute Paper "[Development of Parliamentary Research Services in Central Europe and the Western Balkans](https://www.ndi.org/files/development-of-parliamentary-research-services-CEE.pdf)  (2013)
