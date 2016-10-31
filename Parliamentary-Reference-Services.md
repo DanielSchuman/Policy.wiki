@@ -1,6 +1,6 @@
 # Survey
-* Results of parliamentary research service worldwide survey [results]()
-* Form to add a country [form](https://docs.google.com/forms/d/e/1FAIpQLSf55IJnGDdKnz6DwBCTHqm-WF2mNYKuRd5O8Dr1P3NUQX69Zw/viewform)
+* Results of parliamentary research service worldwide survey -- [RESULTS](https://docs.google.com/forms/d/1FurARKaH82oSglOWbWo3bLbOvedtesDVdhZp3BzEcWY/edit#responses)
+* Form to add a country -- [FORM](https://docs.google.com/forms/d/e/1FAIpQLSf55IJnGDdKnz6DwBCTHqm-WF2mNYKuRd5O8Dr1P3NUQX69Zw/viewform)
 
 
 # Template for examining parliamentary research services worldwide #
