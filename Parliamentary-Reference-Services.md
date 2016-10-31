@@ -1,5 +1,5 @@
 # Survey
-* Results of parliamentary research service worldwide survey -- [RESULTS](https://docs.google.com/forms/d/1FurARKaH82oSglOWbWo3bLbOvedtesDVdhZp3BzEcWY/edit#responses)
+* Results of parliamentary research service worldwide survey -- [RESULTS](https://docs.google.com/spreadsheets/d/128i5dvD3RU5Ai_OcuKa2InIFBnRZ4UNGG8_JMjwHDPU/edit?usp=sharing)
 * Form to add a country -- [FORM](https://docs.google.com/forms/d/e/1FAIpQLSf55IJnGDdKnz6DwBCTHqm-WF2mNYKuRd5O8Dr1P3NUQX69Zw/viewform)
 
 
