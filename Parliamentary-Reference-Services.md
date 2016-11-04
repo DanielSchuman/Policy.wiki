@@ -20,3 +20,4 @@
 * Agora-Parl "[Parliamentary Library, Research and Archive Services of Europe](http://www.agora-parl.org/node/1450)"
 * Websites of national parliaments http://www.ipu.org/english/parlweb.htm
 * World directory of parliamentary library (the link is broken) http://www.bundestag.de/htdocs_e/documents/library/wdpl/
+Archived at https://web.archive.org/web/20160114000250/http://www.bundestag.de/htdocs_e/documents/library/wdpl/
