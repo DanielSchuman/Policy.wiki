@@ -19,8 +19,7 @@
 * Inter-Parliamentary Union and IFLA Paper "[Guidelines for Parliamentary Research Services](http://www.ipu.org/pdf/publications/research-en.pdf)"
 * Agora-Parl "[Parliamentary Library, Research and Archive Services of Europe](http://www.agora-parl.org/node/1450)"
 * Websites of national parliaments http://www.ipu.org/english/parlweb.htm
-* World directory of parliamentary library (the link is broken) http://www.bundestag.de/htdocs_e/documents/library/wdpl/
-[Archived Site](https://web.archive.org/web/20160114000250/http://www.bundestag.de/htdocs_e/documents/library/wdpl/)
+* World directory of parliamentary library: http://www.bundestag.de/dokumente/bibliothek/world_directory
 * Future site of the directory of parliamentary libraries https://www.bcn.cl/
 *  Email list of Parliamentary librarians http://www.ifla.org/node/6557
 * Parliamentary library regional groups http://www.ifla.org/node/6166 
