@@ -345,6 +345,8 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 
 *Note: CRS releases to the public a truncated version of its annual report after it has been voted upon by Congress. CRS removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources.*
 
+* CRS Annual Report Fiscal Year 2016 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2016.pdf))
+* CRS Annual Report Fiscal Year 2015 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2015.pdf)) 
 * CRS Annual Report Fiscal Year 2014 ([full](https://www.scribd.com/doc/296990678/Annual-Report-of-the-Congressional-Research-Service-2014#scribd)) ([truncated](https://www.fas.org/sgp/crs/crs14.pdf)) 
 * CRS Annual Report Fiscal Year 2013 ([full](https://www.scribd.com/doc/296990679/Annual-Report-of-the-Congressional-Research-Service-2013#scribd))
 * CRS annual Report Fiscal Year 2012 ([full](https://www.scribd.com/doc/296990681/Annual-Report-of-the-Congressional-Research-Service-2012#scribd)) ([truncated](http://www.loc.gov/crsinfo/about/crs12_annrpt.pdf))
@@ -365,6 +367,29 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 * CRS Annual Report Fiscal Year 1997 ([full](https://www.scribd.com/doc/296984772/Annual-Report-of-the-Congressional-Research-Service-1997#scribd))
 * CRS Annual Report Fiscal Year 1996 ([full](https://www.scribd.com/doc/296984766/Annual-Report-of-the-Congressional-Research-Service-1996#scribd))
 * CRS Annual Report Fiscal Year 1995 ([full](https://www.scribd.com/doc/296984765/Annual-Report-of-the-Congressional-Research-Service-1995#scribd))
+.....
+* CRS Annual Report Fiscal Year 1994 ([full]())
+* CRS Annual Report Fiscal Year 1993 ([full]())
+* CRS Annual Report Fiscal Year 1992 ([full]())
+* CRS Annual Report Fiscal Year 1991 ([full]())
+* CRS Annual Report Fiscal Year 1990 ([full]())
+* CRS Annual Report Fiscal Year 1989 ([full]())
+* CRS Annual Report Fiscal Year 1988 ([full]())
+* CRS Annual Report Fiscal Year 1987 ([full]())
+* CRS Annual Report Fiscal Year 1986 ([full]())
+* CRS Annual Report Fiscal Year 1985 ([full]())
+* CRS Annual Report Fiscal Year 1984 ([full]())
+* CRS Annual Report Fiscal Year 1983 ([full]())
+* CRS Annual Report Fiscal Year 1982 ([full]())
+* CRS Annual Report Fiscal Year 1981 ([full]())
+....
+* CRS Annual Report Fiscal Year 1980 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1980.pdf))
+* CRS Annual Report Fiscal Year 1979 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1979.pdf))
+* CRS Annual Report Fiscal Year 1978 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1978.pdf))
+* CRS Annual Report Fiscal Year 1977 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1977.pdf))
+* CRS Annual Report Fiscal Year 1976 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1976.pdf))
+* CRS Annual Report Fiscal Year 1975 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1975.pdf))
+
 
 
 ### Library of Congress Annual Reports
