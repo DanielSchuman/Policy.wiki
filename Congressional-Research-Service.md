@@ -346,8 +346,8 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 *Note: CRS releases to the public a truncated version of its annual report after it has been voted upon by Congress. CRS removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources.*
 
 * CRS Annual Report Fiscal Year 2017 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2017.pdf))
-* CRS Annual Report Fiscal Year 2016 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2016.pdf))
-* CRS Annual Report Fiscal Year 2015 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2015.pdf)) 
+* CRS Annual Report Fiscal Year 2016 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2016.pdf)) ([truncated](https://s3.amazonaws.com/demandprogress/documents/crs16_annrpt.pdf))
+* CRS Annual Report Fiscal Year 2015 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2015.pdf)) ([truncated](https://s3.amazonaws.com/demandprogress/documents/crs15_annrpt.pdf))
 * CRS Annual Report Fiscal Year 2014 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2014.pdf)) ([truncated](https://www.fas.org/sgp/crs/crs14.pdf)) 
 * CRS Annual Report Fiscal Year 2013 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2013.pdf))
 * CRS annual Report Fiscal Year 2012 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2012.pdf)) ([truncated](http://www.loc.gov/crsinfo/about/crs12_annrpt.pdf))
