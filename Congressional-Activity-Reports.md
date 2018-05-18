@@ -2,13 +2,13 @@
 * 115th Congress
 * 114th Congress [H. Rept 114-901](https://www.govinfo.gov/content/pkg/CRPT-114hrpt901/pdf/CRPT-114hrpt901.pdf)
 * 113th Congress
-* * Second annual report December 30, 2014 https://www.govinfo.gov/content/pkg/CRPT-113hrpt721/pdf/CRPT-113hrpt721.pdf
-* * First annual report December 31, 2013 https://www.govinfo.gov/content/pkg/CRPT-113hrpt312/pdf/CRPT-113hrpt312.pdf
+* * Second annual report December 30, 2014 [H Rpt 113-721](https://www.govinfo.gov/content/pkg/CRPT-113hrpt721/pdf/CRPT-113hrpt721.pdf)
+* * First annual report December 31, 2013 [H Rpt 113-312](https://www.govinfo.gov/content/pkg/CRPT-113hrpt312/pdf/CRPT-113hrpt312.pdf)
 * 112th Congress
-* * 4th semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt738/pdf/CRPT-112hrpt738.pdf
-* * 3rd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf
-* * 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
-* * 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
+* * 4th semiannual report [H Rpt 112-738](https://www.govinfo.gov/content/pkg/CRPT-112hrpt738/pdf/CRPT-112hrpt738.pdf)
+* * 3rd semiannual report [H Rpt 112-571](https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf)
+* * 2nd semiannual report [H Rpt 112-360](https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf)
+* * 1st semiannual report [H Rpt 112-137](https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf)
 * 111th Congress [H Rpt 111-715](https://www.govinfo.gov/content/pkg/CRPT-111hrpt715/pdf/CRPT-111hrpt715.pdf)
 * 110th Congress [H Rpt 110-924](https://www.govinfo.gov/content/pkg/CRPT-110hrpt924/pdf/CRPT-110hrpt924.pdf)
 * 109th Congress
@@ -23,10 +23,10 @@
 
 ## Committee on House Administration ORGANIZATIONAL MEETINGS
 * 115th Congress
-* 114th Congress https://www.govinfo.gov/content/pkg/CHRG-114hhrg93209/pdf/CHRG-114hhrg93209.pdf
-* 113th Congress https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf
-* 112th Congress https://www.govinfo.gov/content/pkg/CHRG-112hhrg66135/pdf/CHRG-112hhrg66135.pdf
-* 111th Congress https://www.govinfo.gov/content/pkg/CHRG-111hhrg50203/pdf/CHRG-111hhrg50203.pdf
+* 114th Congress [H Hrng 114-93209](https://www.govinfo.gov/content/pkg/CHRG-114hhrg93209/pdf/CHRG-114hhrg93209.pdf)
+* 113th Congress [H Hrng 113-80194](https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf)
+* 112th Congress [H Hrng 112-66135](https://www.govinfo.gov/content/pkg/CHRG-112hhrg66135/pdf/CHRG-112hhrg66135.pdf)
+* 111th Congress [H Hrng 111-50203](https://www.govinfo.gov/content/pkg/CHRG-111hhrg50203/pdf/CHRG-111hhrg50203.pdf)
 * 110th Congress
 * 109th Congress
 * 108th Congress 
@@ -40,20 +40,20 @@
 
 ## Committee on House Administration COMMITTEE EXPENSES
 * 115th Congress 
-* * Rpt 115-38 https://www.govinfo.gov/content/pkg/CRPT-115hrpt38/pdf/CRPT-115hrpt38.pdf
+* * [H Rpt 115-38](https://www.govinfo.gov/content/pkg/CRPT-115hrpt38/pdf/CRPT-115hrpt38.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-114hhrg93826/pdf/CHRG-114hhrg93826.pdf
 * * Hearing (Feb 27) https://www.govinfo.gov/content/pkg/CHRG-115hhrg25575/pdf/CHRG-115hhrg25575.pdf
 * 114th Congress
 * 113th Congress
-* * Rpt 113-20 https://www.govinfo.gov/content/pkg/CRPT-113hrpt20/pdf/CRPT-113hrpt20.pdf
+* * [H Rpt 113-20](https://www.govinfo.gov/content/pkg/CRPT-113hrpt20/pdf/CRPT-113hrpt20.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-113hhrg80287/pdf/CHRG-113hhrg80287.pdf
 * * Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80286/pdf/CHRG-113hhrg80286.pdf
 * * Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80285/pdf/CHRG-113hhrg80285.pdf
 * 112th Congress
-* * Rpt 112-263 https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf
+* * [H Rpt 112-263](https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg72283/pdf/CHRG-112hhrg72283.pdf
 * * Hearing https://www.govinfo.gov/content/pkg/CHRG-112hhrg72284/pdf/CHRG-112hhrg72284.pdf
-* * Rpt 112-30 https://www.govinfo.gov/content/pkg/CRPT-112hrpt30/pdf/CRPT-112hrpt30.pdf
+* * [H Rpt 112-30](https://www.govinfo.gov/content/pkg/CRPT-112hrpt30/pdf/CRPT-112hrpt30.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg66403/pdf/CHRG-112hhrg66403.pdf
 * * Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-112hhrg66807/pdf/CHRG-112hhrg66807.pdf
 * * Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-112hhrg66808/pdf/CHRG-112hhrg66808.pdf
