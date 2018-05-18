@@ -8,6 +8,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [House Disbursements and Senate Expenditures](https://github.com/DanielSchuman/Policy/wiki/House-Disbursements-and-Senate-Expenditures)
 * [Statutes at Large](https://github.com/DanielSchuman/Policy/wiki/Statutes-at-Large)
 * [Dear Colleagues](https://github.com/DanielSchuman/Policy/wiki/Dear-Colleagues)
+* [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 
 ## Executive Branch
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
