@@ -28,7 +28,7 @@
 * 112th Congress [H Hrng 112-66135](https://www.govinfo.gov/content/pkg/CHRG-112hhrg66135/pdf/CHRG-112hhrg66135.pdf)
 * 111th Congress [H Hrng 111-50203](https://www.govinfo.gov/content/pkg/CHRG-111hhrg50203/pdf/CHRG-111hhrg50203.pdf)
 * 110th Congress [H Hrng 110-35577](https://www.govinfo.gov/content/pkg/CHRG-110hhrg35577/pdf/CHRG-110hhrg35577.pdf)
-* 109th Congress [H Hrng 109-99621)(https://www.govinfo.gov/content/pkg/CHRG-109hhrg99621/pdf/CHRG-109hhrg99621.pdf)
+* 109th Congress [H Hrng 109-99621](https://www.govinfo.gov/content/pkg/CHRG-109hhrg99621/pdf/CHRG-109hhrg99621.pdf)
 * 108th Congress 
 * 107th Congress
 * 106th Congress 
