@@ -40,15 +40,15 @@
 
 ## Committee on House Administration COMMITTEE EXPENSES
 * 115th Congress 
-** Rpt 115-38 https://www.govinfo.gov/content/pkg/CRPT-115hrpt38/pdf/CRPT-115hrpt38.pdf
-** Markup https://www.govinfo.gov/content/pkg/CHRG-114hhrg93826/pdf/CHRG-114hhrg93826.pdf
-** Hearing (Feb 27) https://www.govinfo.gov/content/pkg/CHRG-115hhrg25575/pdf/CHRG-115hhrg25575.pdf
+* * Rpt 115-38 https://www.govinfo.gov/content/pkg/CRPT-115hrpt38/pdf/CRPT-115hrpt38.pdf
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-114hhrg93826/pdf/CHRG-114hhrg93826.pdf
+* * Hearing (Feb 27) https://www.govinfo.gov/content/pkg/CHRG-115hhrg25575/pdf/CHRG-115hhrg25575.pdf
 * 114th Congress
 * 113th Congress
-** Rpt 113-20 https://www.govinfo.gov/content/pkg/CRPT-113hrpt20/pdf/CRPT-113hrpt20.pdf
-** Markup https://www.govinfo.gov/content/pkg/CHRG-113hhrg80287/pdf/CHRG-113hhrg80287.pdf
-** Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80286/pdf/CHRG-113hhrg80286.pdf
-** Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80285/pdf/CHRG-113hhrg80285.pdf
+* * Rpt 113-20 https://www.govinfo.gov/content/pkg/CRPT-113hrpt20/pdf/CRPT-113hrpt20.pdf
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-113hhrg80287/pdf/CHRG-113hhrg80287.pdf
+* * Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80286/pdf/CHRG-113hhrg80286.pdf
+* * Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80285/pdf/CHRG-113hhrg80285.pdf
 * 112th Congress
 * Rpt 112-263 https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf
 * Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg72283/pdf/CHRG-112hhrg72283.pdf
