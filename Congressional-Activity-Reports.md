@@ -11,7 +11,7 @@
 * * 1st semiannual report [H Rpt 112-137](https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf)
 * 111th Congress [H Rpt 111-715](https://www.govinfo.gov/content/pkg/CRPT-111hrpt715/pdf/CRPT-111hrpt715.pdf)
 * 110th Congress [H Rpt 110-924](https://www.govinfo.gov/content/pkg/CRPT-110hrpt924/pdf/CRPT-110hrpt924.pdf)
-* 109th Congress
+* 109th Congress [H Rpt 109-752](https://www.govinfo.gov/content/pkg/CRPT-109hrpt752/pdf/CRPT-109hrpt752.pdf)
 * 108th Congress [H. Rept 108-816](https://www.govinfo.gov/content/pkg/CRPT-108hrpt816/pdf/CRPT-108hrpt816.pdf)
 * 107th Congress
 * 106th Congress [H. Rept 106-1056](https://www.govinfo.gov/content/pkg/CRPT-106hrpt1056/pdf/CRPT-106hrpt1056.pdf)
@@ -27,8 +27,8 @@
 * 113th Congress [H Hrng 113-80194](https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf)
 * 112th Congress [H Hrng 112-66135](https://www.govinfo.gov/content/pkg/CHRG-112hhrg66135/pdf/CHRG-112hhrg66135.pdf)
 * 111th Congress [H Hrng 111-50203](https://www.govinfo.gov/content/pkg/CHRG-111hhrg50203/pdf/CHRG-111hhrg50203.pdf)
-* 110th Congress
-* 109th Congress
+* 110th Congress [H Hrng 110-35577](https://www.govinfo.gov/content/pkg/CHRG-110hhrg35577/pdf/CHRG-110hhrg35577.pdf)
+* 109th Congress [H Hrng 109-99621)(https://www.govinfo.gov/content/pkg/CHRG-109hhrg99621/pdf/CHRG-109hhrg99621.pdf)
 * 108th Congress 
 * 107th Congress
 * 106th Congress 
@@ -63,8 +63,18 @@
 * * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg51249/pdf/CHRG-111hhrg51249.pdf
 * * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg51250/pdf/CHRG-111hhrg51250.pdf
 * 110th Congress
+* * [H Rpt 110-29](https://www.govinfo.gov/content/pkg/CRPT-110hrpt29/pdf/CRPT-110hrpt29.pdf)
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-110hhrg35720/pdf/CHRG-110hhrg35720.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-110hhrg35719/pdf/CHRG-110hhrg35719.pdf
 * 109th Congress
-* 108th Congress 
+* * [H Rpt 105-054](https://www.govinfo.gov/content/pkg/CRPT-109hrpt54/pdf/CRPT-109hrpt54.pdf)
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-109hhrg21196/pdf/CHRG-109hhrg21196.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-109hhrg20927/pdf/CHRG-109hhrg20927.pdf
+* 108th Congress
+* * [H Rpt 108-93 for Homeland Security](https://www.govinfo.gov/content/pkg/CRPT-108hrpt93/pdf/CRPT-108hrpt93.pdf)
+* * [H Rpt 108-91](https://www.govinfo.gov/content/pkg/CRPT-108hrpt91/pdf/CRPT-108hrpt91.pdf)]
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-108hhrg89054/pdf/CHRG-108hhrg89054.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-108hhrg89055/pdf/CHRG-108hhrg89055.pdf 
 * 107th Congress
 * 106th Congress 
 * 104th Congress
