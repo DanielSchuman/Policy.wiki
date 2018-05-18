@@ -9,8 +9,8 @@
 * * 3rd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf
 * * 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
 * * 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
-* 111th Congress
-* 110th Congress
+* 111th Congress [H Rpt 111-715](https://www.govinfo.gov/content/pkg/CRPT-111hrpt715/pdf/CRPT-111hrpt715.pdf)
+* 110th Congress H Rpt 110-924](https://www.govinfo.gov/content/pkg/CRPT-110hrpt924/pdf/CRPT-110hrpt924.pdf)
 * 109th Congress
 * 108th Congress [H. Rept 108-816](https://www.govinfo.gov/content/pkg/CRPT-108hrpt816/pdf/CRPT-108hrpt816.pdf)
 * 107th Congress
@@ -25,8 +25,8 @@
 * 115th Congress
 * 114th Congress https://www.govinfo.gov/content/pkg/CHRG-114hhrg93209/pdf/CHRG-114hhrg93209.pdf
 * 113th Congress https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf
-* 112th Congress
-* 111th Congress
+* 112th Congress https://www.govinfo.gov/content/pkg/CHRG-112hhrg66135/pdf/CHRG-112hhrg66135.pdf
+* 111th Congress https://www.govinfo.gov/content/pkg/CHRG-111hhrg50203/pdf/CHRG-111hhrg50203.pdf
 * 110th Congress
 * 109th Congress
 * 108th Congress 
@@ -50,10 +50,18 @@
 * * Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80286/pdf/CHRG-113hhrg80286.pdf
 * * Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80285/pdf/CHRG-113hhrg80285.pdf
 * 112th Congress
-* Rpt 112-263 https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf
-* Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg72283/pdf/CHRG-112hhrg72283.pdf
-* Hearing https://www.govinfo.gov/content/pkg/CHRG-112hhrg72284/pdf/CHRG-112hhrg72284.pdf
+* * Rpt 112-263 https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg72283/pdf/CHRG-112hhrg72283.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-112hhrg72284/pdf/CHRG-112hhrg72284.pdf
+* * Rpt 112-30 https://www.govinfo.gov/content/pkg/CRPT-112hrpt30/pdf/CRPT-112hrpt30.pdf
+* * Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg66403/pdf/CHRG-112hhrg66403.pdf
+* * Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-112hhrg66807/pdf/CHRG-112hhrg66807.pdf
+* * Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-112hhrg66808/pdf/CHRG-112hhrg66808.pdf
 * 111th Congress
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg55537/pdf/CHRG-111hhrg55537.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg55482/pdf/CHRG-111hhrg55482.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg51249/pdf/CHRG-111hhrg51249.pdf
+* * Hearing https://www.govinfo.gov/content/pkg/CHRG-111hhrg51250/pdf/CHRG-111hhrg51250.pdf
 * 110th Congress
 * 109th Congress
 * 108th Congress 
