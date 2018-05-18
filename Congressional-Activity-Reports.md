@@ -10,7 +10,7 @@
 * * 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
 * * 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
 * 111th Congress [H Rpt 111-715](https://www.govinfo.gov/content/pkg/CRPT-111hrpt715/pdf/CRPT-111hrpt715.pdf)
-* 110th Congress H Rpt 110-924](https://www.govinfo.gov/content/pkg/CRPT-110hrpt924/pdf/CRPT-110hrpt924.pdf)
+* 110th Congress [H Rpt 110-924](https://www.govinfo.gov/content/pkg/CRPT-110hrpt924/pdf/CRPT-110hrpt924.pdf)
 * 109th Congress
 * 108th Congress [H. Rept 108-816](https://www.govinfo.gov/content/pkg/CRPT-108hrpt816/pdf/CRPT-108hrpt816.pdf)
 * 107th Congress
