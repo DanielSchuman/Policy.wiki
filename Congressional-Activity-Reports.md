@@ -3,12 +3,12 @@
 * 114th Congress [H. Rept 114-901](https://www.govinfo.gov/content/pkg/CRPT-114hrpt901/pdf/CRPT-114hrpt901.pdf)
 * 113th Congress
 ** Second annual report December 30, 2014 https://www.govinfo.gov/content/pkg/CRPT-113hrpt721/pdf/CRPT-113hrpt721.pdf
-** First annual report December 31, 2013 https://www.govinfo.gov/content/pkg/CRPT-113hrpt312/pdf/CRPT-113hrpt312.pdf
+* * First annual report December 31, 2013 https://www.govinfo.gov/content/pkg/CRPT-113hrpt312/pdf/CRPT-113hrpt312.pdf
 * 112th Congress
-** 4th semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt738/pdf/CRPT-112hrpt738.pdf
-** 3rd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf
-** 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
-** 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
+* * 4th semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt738/pdf/CRPT-112hrpt738.pdf
+* * 3rd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf
+* * 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
+* * 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
 * 111th Congress
 * 110th Congress
 * 109th Congress
