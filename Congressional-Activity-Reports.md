@@ -3,7 +3,12 @@
 * 114th Congress [H. Rept 114-901](https://www.govinfo.gov/content/pkg/CRPT-114hrpt901/pdf/CRPT-114hrpt901.pdf)
 * 113th Congress
 ** Second annual report December 30, 2014 https://www.govinfo.gov/content/pkg/CRPT-113hrpt721/pdf/CRPT-113hrpt721.pdf
+** First annual report December 31, 2013 https://www.govinfo.gov/content/pkg/CRPT-113hrpt312/pdf/CRPT-113hrpt312.pdf
 * 112th Congress
+** 4th semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt738/pdf/CRPT-112hrpt738.pdf
+** 3rd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt571/pdf/CRPT-112hrpt571.pdf
+** 2nd semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt360/pdf/CRPT-112hrpt360.pdf
+** 1st semiannual report https://www.govinfo.gov/content/pkg/CRPT-112hrpt137/pdf/CRPT-112hrpt137.pdf
 * 111th Congress
 * 110th Congress
 * 109th Congress
@@ -19,7 +24,7 @@
 ## Committee on House Administration ORGANIZATIONAL MEETINGS
 * 115th Congress
 * 114th Congress https://www.govinfo.gov/content/pkg/CHRG-114hhrg93209/pdf/CHRG-114hhrg93209.pdf
-* 113th Congress
+* 113th Congress https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf
 * 112th Congress
 * 111th Congress
 * 110th Congress
@@ -40,7 +45,14 @@
 ** Hearing (Feb 27) https://www.govinfo.gov/content/pkg/CHRG-115hhrg25575/pdf/CHRG-115hhrg25575.pdf
 * 114th Congress
 * 113th Congress
+** Rpt 113-20 https://www.govinfo.gov/content/pkg/CRPT-113hrpt20/pdf/CRPT-113hrpt20.pdf
+** Markup https://www.govinfo.gov/content/pkg/CHRG-113hhrg80287/pdf/CHRG-113hhrg80287.pdf
+** Hearing day 2 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80286/pdf/CHRG-113hhrg80286.pdf
+** Hearing day 1 https://www.govinfo.gov/content/pkg/CHRG-113hhrg80285/pdf/CHRG-113hhrg80285.pdf
 * 112th Congress
+* Rpt 112-263 https://www.govinfo.gov/content/pkg/CRPT-112hrpt362/pdf/CRPT-112hrpt362.pdf
+* Markup https://www.govinfo.gov/content/pkg/CHRG-112hhrg72283/pdf/CHRG-112hhrg72283.pdf
+* Hearing https://www.govinfo.gov/content/pkg/CHRG-112hhrg72284/pdf/CHRG-112hhrg72284.pdf
 * 111th Congress
 * 110th Congress
 * 109th Congress
