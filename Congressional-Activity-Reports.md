@@ -72,7 +72,7 @@
 * * Hearing https://www.govinfo.gov/content/pkg/CHRG-109hhrg20927/pdf/CHRG-109hhrg20927.pdf
 * 108th Congress
 * * [H Rpt 108-93 for Homeland Security](https://www.govinfo.gov/content/pkg/CRPT-108hrpt93/pdf/CRPT-108hrpt93.pdf)
-* * [H Rpt 108-91](https://www.govinfo.gov/content/pkg/CRPT-108hrpt91/pdf/CRPT-108hrpt91.pdf)]
+* * [H Rpt 108-91](https://www.govinfo.gov/content/pkg/CRPT-108hrpt91/pdf/CRPT-108hrpt91.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-108hhrg89054/pdf/CHRG-108hhrg89054.pdf
 * * Hearing https://www.govinfo.gov/content/pkg/CHRG-108hhrg89055/pdf/CHRG-108hhrg89055.pdf 
 * 107th Congress
