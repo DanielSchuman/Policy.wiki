@@ -1,4 +1,4 @@
-Wiki page from 2010 with recommendations for what items congressional committees should include on their websites (<a href="https://web.archive.org/web/20101123224956/http://www.opencongress.org/wiki/Sunlight's_Suggestions_for_Committee_Website_Content"link</a>)
+Wiki page from 2010 with recommendations for what items congressional committees should include on their websites (<a href="https://web.archive.org/web/20101123224956/http://www.opencongress.org/wiki/Sunlight's_Suggestions_for_Committee_Website_Content">link</a>)
 
 Spreadsheet evaluating Committee website transparency from 2013 (<a href="https://web.archive.org/web/20130510151824/http://www.opencongress.org/wiki/Tracking_Committee_Website_Transparency">link</a>)
 
