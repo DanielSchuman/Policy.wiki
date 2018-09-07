@@ -1,23 +1,23 @@
 Contents
-1 Overview
-2 Filings/Documents Available at the Clerk's Office and Online
-2.1 Financial Disclosure Forms and Reports
-2.2 Gift and Travel Filings
-2.3 Foreign Travel Reports and Expenditures
-2.4 Post Employment Lobbying Restrictions Database
-2.5 Lobbying Disclosure Filing
-2.6 Lobbying Contribution
-3 Filings/Documents Available at the Clerk's Office but Not Online
-3.1 Franked Materials (Mass Mailings)
-3.2 Legal Expense Fund Disclosures
-3.3 Statement of Recusal Arising from Negotiations for Future Employment for Members of Congress
-4 Filings/Documents That Are Not Publicly Available
-4.1 Notification of Negotiations or Agreement for Future Employment
-4.2 Statement of Recusal Arising from Negotiations for Future Employment for Congressional Staff
-5 Filings/Documents That Are Publicly Available, But Not From the Clerk
-5.1 Statement of Disbursements of the House
-5.2 Federal Election Campaign Reports
-5.3 House Ethics Committee Reports
+<br/><br/>1 Overview
+<br/><br/>2 Filings/Documents Available at the Clerk's Office and Online
+<br/><br/>2.1 Financial Disclosure Forms and Reports
+<br/>2.2 Gift and Travel Filings
+<br/>2.3 Foreign Travel Reports and Expenditures
+<br/>2.4 Post Employment Lobbying Restrictions Database
+<br/>2.5 Lobbying Disclosure Filing
+<br/>2.6 Lobbying Contribution
+<br/>3 Filings/Documents Available at the Clerk's Office but Not Online
+<br/>3.1 Franked Materials (Mass Mailings)
+<br/>3.2 Legal Expense Fund Disclosures
+<br/>3.3 Statement of Recusal Arising from Negotiations for Future Employment for Members of Congress
+<br/>4 Filings/Documents That Are Not Publicly Available
+<br/>4.1 Notification of Negotiations or Agreement for Future Employment
+<br/>4.2 Statement of Recusal Arising from Negotiations for Future Employment for Congressional Staff
+<br/>5 Filings/Documents That Are Publicly Available, But Not From the Clerk
+<br/>5.1 Statement of Disbursements of the House
+<br/>5.2 Federal Election Campaign Reports
+<br/>5.3 House Ethics Committee Reports
 
 Overview
 
