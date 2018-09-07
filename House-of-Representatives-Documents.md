@@ -7,14 +7,14 @@ Contents
 <br/>2.4 Post Employment Lobbying Restrictions Database
 <br/>2.5 Lobbying Disclosure Filing
 <br/>2.6 Lobbying Contribution
-<br/>3 Filings/Documents Available at the Clerk's Office but Not Online
+<br/><br/>3 Filings/Documents Available at the Clerk's Office but Not Online
 <br/>3.1 Franked Materials (Mass Mailings)
 <br/>3.2 Legal Expense Fund Disclosures
 <br/>3.3 Statement of Recusal Arising from Negotiations for Future Employment for Members of Congress
-<br/>4 Filings/Documents That Are Not Publicly Available
+<br/><br/>4 Filings/Documents That Are Not Publicly Available
 <br/>4.1 Notification of Negotiations or Agreement for Future Employment
 <br/>4.2 Statement of Recusal Arising from Negotiations for Future Employment for Congressional Staff
-<br/>5 Filings/Documents That Are Publicly Available, But Not From the Clerk
+<br/><br/>5 Filings/Documents That Are Publicly Available, But Not From the Clerk
 <br/>5.1 Statement of Disbursements of the House
 <br/>5.2 Federal Election Campaign Reports
 <br/>5.3 House Ethics Committee Reports
