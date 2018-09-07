@@ -29,34 +29,35 @@ The Office of the Clerk's main webpage is available at http://clerk.house.gov/ h
 
 The following is a survey of publicly available information regarding the U.S. House of Representatives from the Clerk's office.
 
-Filings/Documents Available at the Clerk's Office and Online
+**Filings/Documents Available at the Clerk's Office and Online**
 
-Financial Disclosure Forms and Reports
-Summary: Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
+_**Financial Disclosure Forms and Reports**_
+<br/>Summary: Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
 
-Is information available online or offline?
-Online: URL: http://clerk.house.gov/public_disc/financial.html
-Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-Who is covered?
-Member of Congress: Yes
-Congressional staff: Yes
-Do all staff file? Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
-In what formats is the data made available?
-Bulk/aggregate data: Yes
-Format: .txt, .xls
-Problems with data: Forms are rotated 90 degrees
-Can you search by Member to get staff information? No
-Individual data: Yes
-Format: Web form
-Years: 2008-2009
-Can you search by Member to get staff? No
-Can Members/Staff file online: Yes
-Under what circumstances must they file?
-Is there a trigger: No
-Are filings required on a regular basis: Yes
-If so, when: Yearly, by May 15, but extensions are available
-Other: Reports of Members are printed annually by the Clerk and distributed as a House Document. Individuals who want to review the records must fill out a form stating name, address, and occupation. These requests are retained and made public for 6 years from the date of the request.
-Gift and Travel Filings
+<br/><br/>Is information available online or offline?
+<br/>Online: URL: http://clerk.house.gov/public_disc/financial.html
+<br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+<br/>Who is covered?
+<br/>Member of Congress: Yes
+<br/>Congressional staff: Yes
+<br/>Do all staff file? Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
+<br/>In what formats is the data made available?
+<br/>Bulk/aggregate data: Yes
+<br/>Format: .txt, .xls
+<br/>Problems with data: Forms are rotated 90 degrees
+<br/>Can you search by Member to get staff information? No
+<br/>Individual data: Yes
+<br/>Format: Web form
+<br/>Years: 2008-2009
+<br/>Can you search by Member to get staff? No
+<br/>Can Members/Staff file online: Yes
+<br/>Under what circumstances must they file?
+<br/>Is there a trigger: No
+<br/>Are filings required on a regular basis: Yes
+<br/>If so, when: Yearly, by May 15, but extensions are available
+<br/>Other: Reports of Members are printed annually by the Clerk and distributed as a House Document. Individuals who want to review the records must fill out a form stating name, address, and occupation. These requests are retained and made public for 6 years from the date of the request.
+
+<br/><br/>**Gift and Travel Filings**
 Summary: Reports on travel-related expenses that are (1) incurred by Members and (2) are reimbursed by non­government sources. Reports also cover charitable contributions made in lieu of honoraria (a payment for services that does not have a set fee).
 
 Is information available online or offline?
