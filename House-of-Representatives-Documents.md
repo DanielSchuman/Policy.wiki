@@ -58,52 +58,55 @@ Is information available online or offline?
 <br/>Other: Reports of Members are printed annually by the Clerk and distributed as a House Document. Individuals who want to review the records must fill out a form stating name, address, and occupation. These requests are retained and made public for 6 years from the date of the request.
 
 <br/><br/>**Gift and Travel Filings**
-Summary: Reports on travel-related expenses that are (1) incurred by Members and (2) are reimbursed by non­government sources. Reports also cover charitable contributions made in lieu of honoraria (a payment for services that does not have a set fee).
+<br />Summary: Reports on travel-related expenses that are (1) incurred by Members and (2) are reimbursed by non­government sources. Reports also cover charitable contributions made in lieu of honoraria (a payment for services that does not have a set fee).
 
-Is information available online or offline?
-Online: http://clerk.house.gov/public_disc/giftTravel-search.html
-Basic info from Clerk: http://clerk.house.gov/public_disc/giftTravel.html
-Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-Who is covered?
-Member of Congress: Yes
-Congressional staffers: Yes
-Do all staff file? Yes
-In what formats is the data made available?
-Bulk/aggregate data:
-Format: .xls, .txt
-Years covered: 2007-2009
-Can you search by Member to get staff information? No
-Individual data:
-Format: Online
-Years: 2007-2009
-Can you search by Member to get staff information? No
-Can Members/Staff file online: No
-Under what circumstances must they file? Members, officers, and staff must file reports which detail travel-related expenses reimbursed by non­government sources and charitable contributions made in lieu of honoraria (a payment for services that do not have a set fee).
-Is there a trigger? Travel
-Are filings required on a regular basis: No
-Form is available online (PDF)
-Foreign Travel Reports and Expenditures
-Summary: Reports of certain expenditures for all official foreign travel by Members and staff of the U.S. House of Representatives.
+<br />Is information available online or offline?
+<br />Online: http://clerk.house.gov/public_disc/giftTravel-search.html
+<br />Basic info from Clerk: http://clerk.house.gov/public_disc/giftTravel.html
+<br />Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+<br />Who is covered?
+<br />Member of Congress: Yes
+<br />Congressional staffers: Yes
+<br />Do all staff file? Yes
+<br />In what formats is the data made available?
+<br />Bulk/aggregate data:
+<br />Format: .xls, .txt
+<br />Years covered: 2007-2009
+<br />Can you search by Member to get staff information? No
+<br />Individual data:
+<br />Format: Online
+<br />Years: 2007-2009
+<br />Can you search by Member to get staff information? No
+<br />Can Members/Staff file online: No
+<br />Under what circumstances must they file? Members, officers, and staff must file reports which detail travel-related expenses reimbursed by non­government sources and charitable contributions made in lieu of honoraria (a payment for services that do not have a set fee).
+<br />Is there a trigger? Travel
+<br />Are filings required on a regular basis: No
+<br />Form is available online (PDF)
 
-Is information available online or offline?
-Online: http://clerk.house.gov/public_disc/foreign/index.html
-Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-Who is covered?
-Member of Congress: Yes
-Congressional staffers: Yes
-Do all staff file? Yes
-In what formats is the data made available?
-Bulk/aggregate data: Yes
-Format: .txt, .pdf
-Years: 1994-2009
-Can you search by Member to get staff information? No
-Individual data: No
-Can Members/Staff file online: UNKNOWN
-Under what circumstances must they file?
-Is there a trigger: Whenever the Member takes a foreign trip
-Are filings required on a regular basis: Yes
-If so, when: Must file report within 30 days after trip
-Post Employment Lobbying Restrictions Database
+
+<br /><br />_**Foreign Travel Reports and Expenditures**_
+<br />Summary: Reports of certain expenditures for all official foreign travel by Members and staff of the U.S. House of Representatives.
+<br />Is information available online or offline?
+<br />Online: http://clerk.house.gov/public_disc/foreign/index.html
+<br />Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+<br />Who is covered?
+<br />Member of Congress: Yes
+<br />Congressional staffers: Yes
+<br />Do all staff file? Yes
+<br />In what formats is the data made available?
+<br />Bulk/aggregate data: Yes
+<br />Format: .txt, .pdf
+<br />Years: 1994-2009
+<br />Can you search by Member to get staff information? No
+<br />Individual data: No
+<br />Can Members/Staff file online: UNKNOWN
+<br />Under what circumstances must they file?
+<br />Is there a trigger: Whenever the Member takes a foreign trip
+<br />Are filings required on a regular basis: Yes
+<br />If so, when: Must file report within 30 days after trip
+
+
+<br /><br />_**Post Employment Lobbying Restrictions Database**_
 Summary: Database regarding post-employment lobbying restrictions. Departing Members of Congress, Officers, and certain covered House employees are prohibited from lobbying and other activities for a period of time after they leave House employment. This database identifies the start and end dates of those restrictions. 
 
 Is information available online or offline?
