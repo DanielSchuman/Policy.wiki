@@ -14,6 +14,7 @@
 * Reps. Tom Reed and Josh Gottenheimer on behalf of Problem Solvers ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Reed%20Gottheimer.pdf)) -- H. Rules testimony
 * Rep. Kathleen Rice ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Rice.pdf)) -- H. Rules testimony
 * Rep. Jackie Speier ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Speier.pdf)) -- H. Rules testimony
+* Rep. Steny Hoyer ([2018-09-12](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)) -- Speech ([video here](https://www.facebook.com/WhipHoyer/videos/330640497683672/))
 
 
 ## News Stories
