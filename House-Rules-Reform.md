@@ -1,6 +1,6 @@
 ## Civil Society Proposals
-* Demand Progress white paper ([2018-09-12](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf)); Letter from 20 organizations and 8 congress experts [2018-09-12](https://s3.amazonaws.com/demandprogress/letters/Rules_Reform_Letter_2018-09-12.pdf))
-* No labels draft white paper ([2018-07](https://2o16qp9prbv3jfk0qb3yon1a-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/break_the_gridlock_packet.pdf))
+* **Demand Progress White Paper** ([2018-09-12](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf)); Letter from 20 organizations and 8 congress experts [2018-09-12](https://s3.amazonaws.com/demandprogress/letters/Rules_Reform_Letter_2018-09-12.pdf))
+* **No Labels draft white paper** ([2018-07](https://2o16qp9prbv3jfk0qb3yon1a-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/break_the_gridlock_packet.pdf))
 
 
 ## Congressional Proposals
@@ -20,20 +20,20 @@
 ## News Stories
 
 ### September
-* "15 Members Pledge to Withhold Speaker Vote Without Rule Changes," Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
-* "Government Overhaul Like ‘Caffeine’ for Economic Agenda, Dems Say," Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/government-overhaul-package-crucial-economic-agenda-hoyer-says))
-* "Good Government Groups Urge ‘Systematic Reform’ of House Rules," Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/good-government-groups-urge-systematic-reform-of-house-rules))
+* **15 Members Pledge to Withhold Speaker Vote Without Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
+* **Government Overhaul Like ‘Caffeine’ for Economic Agenda, Dems Say**, Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/government-overhaul-package-crucial-economic-agenda-hoyer-says))
+* **Good Government Groups Urge ‘Systematic Reform’ of House Rules,** Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/good-government-groups-urge-systematic-reform-of-house-rules))
 * "Time to Reform the House Rules," Daniel Schuman, Demand Progress ([2018-09-12](https://medium.com/demand-progress/time-to-reform-the-house-rules-984a80b6ebbc))
-* "Dems vow rules overhaul to empower members if House flips," Mike Lillis, the Hill ([2018-09-01](http://thehill.com/homenews/house/403531-dems-vow-rules-overhaul-empower-members-if-house-flips))
-* "Too Soon for Rules Talk, Uneasy House Members Say," Lindsey McPherson, Roll Call ([2018-09-11](https://www.rollcall.com/news/politics/house-members-uneasy-rules-discussion-ahead-midterm-decision))
+* **Dems vow rules overhaul to empower members if House flips,** Mike Lillis, the Hill ([2018-09-01](http://thehill.com/homenews/house/403531-dems-vow-rules-overhaul-empower-members-if-house-flips))
+* **Too Soon for Rules Talk, Uneasy House Members Say,** Lindsey McPherson, Roll Call ([2018-09-11](https://www.rollcall.com/news/politics/house-members-uneasy-rules-discussion-ahead-midterm-decision))
 
 ### August
 
 ### July
 
 ### June
-* "There’s a Right Way to Overhaul Congress," Jonathan Bernstein, Bloomberg ([2018-06-19](https://www.bloomberg.com/view/articles/2018-06-19/there-s-a-right-way-to-overhaul-congress))
-* "Can the House Speakership Be Saved? These Lawmakers Have an Idea," Carl Hulse, New York Times ([2018-06-16](https://www.nytimes.com/2018/06/16/us/politics/house-speaker-reform.html))
+* **There’s a Right Way to Overhaul Congress,** Jonathan Bernstein, Bloomberg ([2018-06-19](https://www.bloomberg.com/view/articles/2018-06-19/there-s-a-right-way-to-overhaul-congress))
+* **Can the House Speakership Be Saved? These Lawmakers Have an Idea,** Carl Hulse, New York Times ([2018-06-16](https://www.nytimes.com/2018/06/16/us/politics/house-speaker-reform.html))
 
 ## Other Resources
 * Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
