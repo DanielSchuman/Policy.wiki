@@ -4,7 +4,7 @@
 
 
 ## Congressional Proposals
-* Rep. Andy Bills ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
+* Rep. Andy Biggs ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
 * Rep. Suzanne Bonamici ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Bonamici.pdf)) -- H. Rules testimony
 * Rep. Mike Gallagher ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Gallagher.pdf)) -- H. Rules testimony
 * Rep. Griffith ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Griffith.pdf)) -- H. Rules testimony
