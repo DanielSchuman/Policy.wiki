@@ -5,6 +5,15 @@
 
 ## Congressional Proposals
 * Rep. Andy Bills ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
+* Rep. Suzanne Bonamici ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Bonamici.pdf)) -- H. Rules testimony
+* Rep. Mike Gallagher ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Gallagher.pdf)) -- H. Rules testimony
+* Rep. Griffith ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Griffith.pdf)) -- H. Rules testimony
+* Rep. Derek Kilmer ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Kilmer.pdf)) -- H. Rules testimony
+* Rep. Steve King ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/King.pdf)) -- H. Rules testimony
+* Rep. Scott Perry ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Perry.pdf)) -- H. Rules testimony
+* Reps. Tom Reed and Josh Gottenheimer on behalf of Problem Solvers ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Reed%20Gottheimer.pdf)) -- H. Rules testimony
+* Rep. Kathleen Rice ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Rice.pdf)) -- H. Rules testimony
+* Rep. Jackie Speier ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Speier.pdf)) -- H. Rules testimony
 
 
 ## News Stories
