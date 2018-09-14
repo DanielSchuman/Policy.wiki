@@ -4,7 +4,7 @@
 
 
 ## Congressional Proposals
-
+* Rep. Andy Bills ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
 
 
 ## News Stories
