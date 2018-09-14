@@ -15,6 +15,7 @@
 * Rep. Kathleen Rice ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Rice.pdf)) -- H. Rules testimony
 * Rep. Jackie Speier ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Speier.pdf)) -- H. Rules testimony
 * Rep. Steny Hoyer ([2018-09-12](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)) -- Speech ([video here](https://www.facebook.com/WhipHoyer/videos/330640497683672/))
+* Letter from 8 Democrats on HPSCI on Security Clearances for Staff ([2016-03-22](https://s3.amazonaws.com/demandprogress/documents/2016-03-22_House_Intel_Members_request_staff_designees.pdf))
 
 
 ## News Stories
@@ -35,12 +36,17 @@
 * **There’s a Right Way to Overhaul Congress,** Jonathan Bernstein, Bloomberg ([2018-06-19](https://www.bloomberg.com/view/articles/2018-06-19/there-s-a-right-way-to-overhaul-congress))
 * **Can the House Speakership Be Saved? These Lawmakers Have an Idea,** Carl Hulse, New York Times ([2018-06-16](https://www.nytimes.com/2018/06/16/us/politics/house-speaker-reform.html))
 
+### Previous
+
+* **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
+
 ## Other Resources
 * Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
 
 ## Proposals to reform House Rules in previous Congresses
 * **Strengthening Congressional Oversight Over the Intelligence Community**, released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
-* **Congressional Oversight of National Security: Reform Agenda**, released by a coalition of organizations. Daniel Schuman is the point of contact. [[2014-12](https://s3.amazonaws.com/demandprogress/reports/2014-12_Congressional_Oversight_Of_National_Security_White_Paper.pdf)]
+* ** Coalition letter in support of security clearances for HPSCI staff** ([2016-03-18](https://s3.amazonaws.com/demandprogress/letters/2016-03-18_Letter_Supporting_Funds_for_Clearances_for_HPSCI_Personal_Offices.pdf))
+* **Congressional Oversight of National Security: Reform Agenda**, released by a coalition of organizations. Daniel Schuman is the point of contact. ([2014-12](https://s3.amazonaws.com/demandprogress/reports/2014-12_Congressional_Oversight_Of_National_Security_White_Paper.pdf))
 * **Recommendations for Updating House Rules for the 114th Congress**, released by Citizens for Responsibility and Ethics in Washington, the Sunlight Foundation, and
 the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](https://s3.amazonaws.com/demandprogress/documents/10-7-14_114th_Congress_Updating_House_Rules.pdf))
 * **House Rules Changes: Sunlight's Proposals for the 113th Congress**. Daniel Schuman is the point of contact. ([2012](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Sunlight's%20Proposal%20for%20113th%20House%20Rules.pdf))
