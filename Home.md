@@ -1,6 +1,7 @@
 Welcome to the Policy wiki! This is where I keep resources on policy issues on which I'm working.
 
 ## Congress
+* [House Rules Reform](https://github.com/DanielSchuman/Policy/wiki/House-RulesReform)
 * [Congressional Oversight of National Security](https://github.com/DanielSchuman/Policy/wiki/Congressional-Oversight-of-National-Security)
 * [Congressional Research Service](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service)
 * [Congressional Staff Retention and Pay](https://github.com/DanielSchuman/Policy/wiki/Congressional-Staff-Retention-and-Pay)
