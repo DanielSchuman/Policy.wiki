@@ -36,4 +36,4 @@
 * "Can the House Speakership Be Saved? These Lawmakers Have an Idea," Carl Hulse, New York Times ([2018-06-16](https://www.nytimes.com/2018/06/16/us/politics/house-speaker-reform.html))
 
 ## Other Resources
-* Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0))
+* Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
