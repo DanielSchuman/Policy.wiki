@@ -39,6 +39,7 @@
 * Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
 
 ## Proposals to reform House Rules in previous Congresses
+* Strengthening Congressional Oversight Over the Intelligence Community, Released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
 * Recommendations for Updating House Rules for the 114th Congress, Released by Citizens for Responsibility and Ethics in Washington, the Sunlight Foundation, and
 the OpenGov Foundation. Daniel Schuman is the point of contact. [2014-10-07] (https://s3.amazonaws.com/demandprogress/documents/10-7-14_114th_Congress_Updating_House_Rules.pdf)
 * House Rules Changes: Sunlight's Proposals for the 113th Congress. Daniel Schuman is the point of contact. [[2012](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Sunlight's%20Proposal%20for%20113th%20House%20Rules.pdf)]
