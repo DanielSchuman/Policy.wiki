@@ -164,6 +164,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 
 ### Government Websites
 
+* **[U.S. Congress CRS Website](https://crsreports.congress.gov/)**
 * [U.S. Department of State](http://fpc.state.gov/c18185.htm)
 * [U.S. Department of Justice](http://www.it.ojp.gov/default.aspx?area=privacy&page=1264)
 * [Senate Committee on Rules & Administration](http://rules.senate.gov/public/index.cfm?p=CRSReports)
