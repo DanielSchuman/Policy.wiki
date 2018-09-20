@@ -22,6 +22,7 @@
 ## News Stories
 
 ### September
+* **A New Petition From House Democrats Could Complicate Nancy Pelosi’s Future**, Elaina Plott, The Atlantic ([2018-09-19](https://www.theatlantic.com/politics/archive/2018/09/nancy-pelosi-house-democrats/570781/))
 * **15 Members Pledge to Withhold Speaker Vote Without Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
 * **Government Overhaul Like ‘Caffeine’ for Economic Agenda, Dems Say**, Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/government-overhaul-package-crucial-economic-agenda-hoyer-says))
 * **Good Government Groups Urge ‘Systematic Reform’ of House Rules,** Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/good-government-groups-urge-systematic-reform-of-house-rules))
