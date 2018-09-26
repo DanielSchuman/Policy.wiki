@@ -2,7 +2,7 @@
 * **Demand Progress White Paper** ([2018-09-12](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf)); Letter from 20 organizations and 8 congressional experts [2018-09-12](https://s3.amazonaws.com/demandprogress/letters/Rules_Reform_Letter_2018-09-12.pdf))
 * **No Labels draft white paper** ([2018-07](https://2o16qp9prbv3jfk0qb3yon1a-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/break_the_gridlock_packet.pdf))
 * **Good Government Now recommendations on Civil Enforcement of Congressional Subpoenas** ([2018-07-31](https://goodgovernmentnow.org/2018/07/31/ggn-rule-on-civil-enforcement-of-congressional-subpoenas/))
-
+* **Good Government now: Proposed Inherent Contempt Enforcement Rule for the U.S. House -- [summary](https://s3.amazonaws.com/demandprogress/documents/Summary_Inherent_Contempt_Enforcement_Rule.pdf) and [rule text](https://s3.amazonaws.com/demandprogress/documents/House_rule_on_inherent_contempt_Rosenberg.pdf)**
 
 ## Congressional Proposals
 * Rep. Andy Biggs ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
@@ -26,7 +26,7 @@
 * **15 Members Pledge to Withhold Speaker Vote Without Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
 * **Government Overhaul Like ‘Caffeine’ for Economic Agenda, Dems Say**, Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/government-overhaul-package-crucial-economic-agenda-hoyer-says))
 * **Good Government Groups Urge ‘Systematic Reform’ of House Rules,** Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/good-government-groups-urge-systematic-reform-of-house-rules))
-* "Time to Reform the House Rules," Daniel Schuman, Demand Progress ([2018-09-12](https://medium.com/demand-progress/time-to-reform-the-house-rules-984a80b6ebbc))
+* **Time to Reform the House Rules,** Daniel Schuman, Demand Progress ([2018-09-12](https://medium.com/demand-progress/time-to-reform-the-house-rules-984a80b6ebbc))
 * **Dems vow rules overhaul to empower members if House flips,** Mike Lillis, the Hill ([2018-09-01](http://thehill.com/homenews/house/403531-dems-vow-rules-overhaul-empower-members-if-house-flips))
 * **Too Soon for Rules Talk, Uneasy House Members Say,** Lindsey McPherson, Roll Call ([2018-09-11](https://www.rollcall.com/news/politics/house-members-uneasy-rules-discussion-ahead-midterm-decision))
 
@@ -47,7 +47,7 @@
 
 ## Proposals to reform House Rules in previous Congresses
 * **Strengthening Congressional Oversight Over the Intelligence Community**, released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
-* ** Coalition letter in support of security clearances for HPSCI staff** ([2016-03-18](https://s3.amazonaws.com/demandprogress/letters/2016-03-18_Letter_Supporting_Funds_for_Clearances_for_HPSCI_Personal_Offices.pdf))
+* **Coalition letter in support of security clearances for HPSCI staff** ([2016-03-18](https://s3.amazonaws.com/demandprogress/letters/2016-03-18_Letter_Supporting_Funds_for_Clearances_for_HPSCI_Personal_Offices.pdf))
 * **Congressional Oversight of National Security: Reform Agenda**, released by a coalition of organizations. Daniel Schuman is the point of contact. ([2014-12](https://s3.amazonaws.com/demandprogress/reports/2014-12_Congressional_Oversight_Of_National_Security_White_Paper.pdf))
 * **Recommendations for Updating House Rules for the 114th Congress**, released by Citizens for Responsibility and Ethics in Washington, the Sunlight Foundation, and
 the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](https://s3.amazonaws.com/demandprogress/documents/10-7-14_114th_Congress_Updating_House_Rules.pdf))
