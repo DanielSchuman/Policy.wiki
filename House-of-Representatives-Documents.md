@@ -268,8 +268,7 @@ _Member and staff filing_
 <br/>Other information: If a Member files a recusal form, both the recusal and negotiation form must be filed with the Clerk of the House for public disclosure.
 
 **Filings/Documents That Are Not Publicly Available**
-
-_**Notification of Negotiations or Agreement for Future Employment**_
+<br/><br/>_**Notification of Negotiations or Agreement for Future Employment**_
 <br/>_Summary_: When Members of Congress or select staff negotiate for future (post-Congressional) employment, they are required to notify the House Ethics Committee that they have done so. 
 Is information available online or offline?
 <br/>Online: No
