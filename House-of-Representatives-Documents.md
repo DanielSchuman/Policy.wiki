@@ -197,7 +197,7 @@ _Lobbyist filing_
 
 **3. Filings/Documents Available at the Clerk's Office but Not Online**
 
-<br/><br/>_**Franked Materials (Mass Mailings)**_
+<br/>_**Franked Materials (Mass Mailings)**_
 <br/>_Summary_: Information on the contents of mass mailings sent by Members of the U.S. House of Representatives.
 
 _Is information available online or offline?_
