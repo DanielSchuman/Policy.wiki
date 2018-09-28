@@ -32,12 +32,12 @@ The following is a survey of publicly available information regarding the U.S. H
 **Filings/Documents Available at the Clerk's Office and Online**
 
 _**Financial Disclosure Forms and Reports**_
-<br/>Summary: 
-   <br/>Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
+<br/>_Summary_: 
+<br/>Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
 
 _Is information available online or offline?_
-   <br/>Online: http://clerk.house.gov/public_disc/financial.html
-   <br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+<br/>Online: http://clerk.house.gov/public_disc/financial.html
+<br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
 
 _Who is covered?_
 <br/>Member of Congress: Yes
