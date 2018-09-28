@@ -174,7 +174,7 @@ _Other_: Can search database by multiple criteria, including date, amount report
 <br/>Form is available online (PDF)
 
 <br/><br/>_**Lobbying Contribution**_
-</br>_Summary_: A database of lobbyist contributions.
+<br/>_Summary_: A database of lobbyist contributions.
 
 _Is information available online or offline?_
 <br/>Online: http://disclosures.house.gov/lc/lcsearch.aspx
@@ -197,7 +197,7 @@ _Lobbyist filing_
 Filings/Documents Available at the Clerk's Office but Not Online
 
 <br/><br/>_**Franked Materials (Mass Mailings)**_
-_Summary_: Information on the contents of mass mailings sent by Members of the U.S. House of Representatives.
+<br/>_Summary_: Information on the contents of mass mailings sent by Members of the U.S. House of Representatives.
 
 _Is information available online or offline?_
 <br/>Online: No
