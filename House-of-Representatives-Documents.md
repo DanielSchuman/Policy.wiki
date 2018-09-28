@@ -32,128 +32,155 @@ The following is a survey of publicly available information regarding the U.S. H
 **Filings/Documents Available at the Clerk's Office and Online**
 
 _**Financial Disclosure Forms and Reports**_
-<br/>Summary: Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
+<br/>Summary: 
+<br/>Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
 
 _Is information available online or offline?_
-<br/>*Online: http://clerk.house.gov/public_disc/financial.html
-<br/>*Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+<br/>Online: http://clerk.house.gov/public_disc/financial.html
+<br/*Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
 
 _Who is covered?_
-<br/>*Member of Congress: Yes
-<br/>*Congressional staff: Yes
+<br/>Member of Congress: Yes
+<br/>Congressional staff: Yes
 
 _Do all staff file?_
-<br/>*Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
+<br/>Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
 
 _In what formats is the data made available?_
-<br/>*Bulk/aggregate data: Yes
-<br/>*Format: .txt, .xls
-<br/>*Problems with data: Forms are rotated 90 degrees
-<br/>*Can you search by Member to get staff information? No
-<br/>*Individual data: Yes
-<br/>*Format: Web form
-<br/>*Years: 2008-2009
+<br/>Bulk/aggregate data: Yes
+<br/>Format: .txt, .xls
+<br/>Problems with data: Forms are rotated 90 degrees
+<br/>Can you search by Member to get staff information? No
+<br/>Individual data: Yes
+<br/>Format: Web form
+<br/>Years: 2008-2009
 
 _Member and staff filing_
-<br/>*Can you search by Member to get staff? No
-<br/>*Can Members/Staff file online: Yes
-<br/>*Under what circumstances must they file?
-<br/>*Is there a trigger: No
-<br/>*Are filings required on a regular basis: Yes
-<br/>*If so, when: Yearly, by May 15, but extensions are available
+<br/>Can you search by Member to get staff? No
+<br/>Can Members/Staff file online: Yes
+<br/>Under what circumstances must they file?
+<br/>Is there a trigger: No
+<br/>Are filings required on a regular basis: Yes
+<br/>If so, when: Yearly, by May 15, but extensions are available
 
-_Other_: Reports of Members are printed annually by the Clerk and distributed as a House Document. Individuals who want to review the records must fill out a form stating name, address, and occupation. These requests are retained and made public for 6 years from the date of the request.
+_Other_: 
+<br/>Reports of Members are printed annually by the Clerk and distributed as a House Document. Individuals who want to review the records must fill out a form stating name, address, and occupation. These requests are retained and made public for 6 years from the date of the request.
 
-<br/><br/>**Gift and Travel Filings**
-<br />Summary: Reports on travel-related expenses that are (1) incurred by Members and (2) are reimbursed by non­government sources. Reports also cover charitable contributions made in lieu of honoraria (a payment for services that does not have a set fee).
+<br/><br/>_**Gift and Travel Filings**_
+<br/>_Summary_: 
+<br/>Reports on travel-related expenses that are (1) incurred by Members and (2) are reimbursed by non­government sources. Reports also cover charitable contributions made in lieu of honoraria (a payment for services that does not have a set fee).
 
-<br />Is information available online or offline?
-<br />Online: http://clerk.house.gov/public_disc/giftTravel-search.html
-<br />Basic info from Clerk: http://clerk.house.gov/public_disc/giftTravel.html
-<br />Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-<br />Who is covered?
-<br />Member of Congress: Yes
-<br />Congressional staffers: Yes
-<br />Do all staff file? Yes
-<br />In what formats is the data made available?
-<br />Bulk/aggregate data:
-<br />Format: .xls, .txt
-<br />Years covered: 2007-2009
-<br />Can you search by Member to get staff information? No
-<br />Individual data:
-<br />Format: Online
-<br />Years: 2007-2009
-<br />Can you search by Member to get staff information? No
-<br />Can Members/Staff file online: No
-<br />Under what circumstances must they file? Members, officers, and staff must file reports which detail travel-related expenses reimbursed by non­government sources and charitable contributions made in lieu of honoraria (a payment for services that do not have a set fee).
-<br />Is there a trigger? Travel
-<br />Are filings required on a regular basis: No
-<br />Form is available online (PDF)
+_Is information available online or offline?_
+<br/>Online: http://clerk.house.gov/public_disc/giftTravel-search.html
+<br/>Basic info from Clerk: http://clerk.house.gov/public_disc/giftTravel.html
+<br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
 
+_Who is covered?_
+<br/>Member of Congress: Yes
+<br/>Congressional staffers: Yes
+<br/>Do all staff file? Yes
 
-<br /><br />_**Foreign Travel Reports and Expenditures**_
-<br />Summary: Reports of certain expenditures for all official foreign travel by Members and staff of the U.S. House of Representatives.
-<br />Is information available online or offline?
-<br />Online: http://clerk.house.gov/public_disc/foreign/index.html
-<br />Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-<br />Who is covered?
-<br />Member of Congress: Yes
-<br />Congressional staffers: Yes
-<br />Do all staff file? Yes
-<br />In what formats is the data made available?
-<br />Bulk/aggregate data: Yes
-<br />Format: .txt, .pdf
-<br />Years: 1994-2009
-<br />Can you search by Member to get staff information? No
-<br />Individual data: No
-<br />Can Members/Staff file online: UNKNOWN
-<br />Under what circumstances must they file?
-<br />Is there a trigger: Whenever the Member takes a foreign trip
-<br />Are filings required on a regular basis: Yes
-<br />If so, when: Must file report within 30 days after trip
+_In what formats is the data made available?_
+<br/>Bulk/aggregate data:
+<br/>Format: .xls, .txt
+<br/>Years covered: 2007-2009
+<br/>Can you search by Member to get staff information? No
+<br/>Individual data:
+<br/>Format: Online
+<br/>Years: 2007-2009
+<br/>Can you search by Member to get staff information? No
+
+_Member and staff filing_
+<br/>Can Members/Staff file online: No
+<br/>Under what circumstances must they file? Members, officers, and staff must file reports which detail travel-related expenses reimbursed by non­government sources and charitable contributions made in lieu of honoraria (a payment for services that do not have a set fee).
+<br/>Is there a trigger? Travel
+<br/>Are filings required on a regular basis: No
+<br/>Form is available online (PDF)
 
 
-<br /><br />_**Post Employment Lobbying Restrictions Database**_
-Summary: Database regarding post-employment lobbying restrictions. Departing Members of Congress, Officers, and certain covered House employees are prohibited from lobbying and other activities for a period of time after they leave House employment. This database identifies the start and end dates of those restrictions. 
+<br/><br/>_**Foreign Travel Reports and Expenditures**_
+<br/>_Summary_: 
+<br/>Reports of certain expenditures for all official foreign travel by Members and staff of the U.S. House of Representatives.
 
-Is information available online or offline?
-Online: http://clerk.house.gov/public_disc/employment.html
-Offline: Yes, at the Legislative Resource Center, B-106 Cannon House Office Building, Washington, D.C. 20515
-Who is covered?
-Member of Congress: Yes
-Congressional staffers: Yes
-Do all staff file? No
-In what formats is the data made available?
-Bulk/aggregate data: No
-Individual data: Yes
-Format: Webform
-Years: Last 6 years
-Can you search by Member to get staff? No
-Members of Congress are not listed in the database
-Can Members/Staff file online: N/A
-Under what circumstances must they file?
-Is there a trigger? When they leave government service
-Lobbying Disclosure Filing
-Summary: Filing required before a lobbyist is able to lobby the House.
+_Is information available online or offline?_
+<br/>Online: http://clerk.house.gov/public_disc/foreign/index.html
+<br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
 
-Is information available online or offline?
-Online: http://disclosures.house.gov/ld/ldsearch.aspx
-Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-Who is covered?
-Lobbyists
-In what formats is the data made available?
-Bulk/aggregate data: Yes
-Format: XML
-Individual data: By Lobbyist
-Format: XML, CSV
-Years: 2001-2009
-Can you search by Member to get lobbyist information?
-Can lobbyist file online: Yes
-Are filings required on a regular basis: Yes
-If so, when: 20 days past the end of the quarter, or April 20, July 20, October 20 and January 20
-Other: Can search database by multiple criteria, including date, amount reported, name, foreign country, client, issue and government entity
-Form is available online (PDF)
-Lobbying Contribution
+_Who is covered?_
+<br/>Member of Congress: Yes
+<br/>Congressional staffers: Yes
+<br/>Do all staff file? Yes
+
+_In what formats is the data made available?_
+<br/>Bulk/aggregate data: Yes
+<br/>Format: .txt, .pdf
+<br/>Years: 1994-2009
+<br/>Can you search by Member to get staff information? No
+<br/>Individual data: No
+
+_Member and staff filing_
+<br/>Can Members/Staff file online: UNKNOWN
+<br/>Under what circumstances must they file?
+<br/>Is there a trigger: Whenever the Member takes a foreign trip
+<br/>Are filings required on a regular basis: Yes
+<br/>If so, when: Must file report within 30 days after trip
+
+
+<br/><br/>_**Post Employment Lobbying Restrictions Database**_
+<br/>_Summary_: 
+<br/>Database regarding post-employment lobbying restrictions. Departing Members of Congress, Officers, and certain covered House employees are prohibited from lobbying and other activities for a period of time after they leave House employment. This database identifies the start and end dates of those restrictions. 
+
+_Is information available online or offline?_
+<br/>Online: http://clerk.house.gov/public_disc/employment.html
+<br/>Offline: Yes, at the Legislative Resource Center, B-106 Cannon House Office Building, Washington, D.C. 20515
+
+_Who is covered?_
+<br/>Member of Congress: Yes
+<br/>Congressional staffers: Yes
+<br/>Do all staff file? No
+
+_In what formats is the data made available?_
+<br/>Bulk/aggregate data: No
+<br/>Individual data: Yes
+<br/>Format: Webform
+<br/>Years: Last 6 years
+<br/>Can you search by Member to get staff? No
+<br/>Members of Congress are not listed in the database
+
+_Member and staff filing_
+<br/>Can Members/Staff file online: N/A
+<br/>Under what circumstances must they file?
+<br/>Is there a trigger? When they leave government service
+
+</br></br>_**Lobbying Disclosure Filing**_
+<br/>_Summary_: 
+<br/>Filing required before a lobbyist is able to lobby the House.
+
+_Is information available online or offline?_
+<br/>Online: http://disclosures.house.gov/ld/ldsearch.aspx
+<br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
+
+_Who is covered?_
+<br/>Lobbyists
+
+_In what formats is the data made available?_
+<br/>Bulk/aggregate data: Yes
+<br/>Format: XML
+<br/>Individual data: By Lobbyist
+<br/>Format: XML, CSV
+<br/>Years: 2001-2009
+<br/>Can you search by Member to get lobbyist information?
+
+_Lobbyist filing_
+<br/>Can lobbyist file online: Yes
+<br/>Are filings required on a regular basis: Yes
+<br/>If so, when: 20 days past the end of the quarter, or April 20, July 20, October 20 and January 20
+
+_Other_: 
+<br/>Can search database by multiple criteria, including date, amount reported, name, foreign country, client, issue and government entity
+<br/>Form is available online (PDF)
+
+<br/><br/>_**Lobbying Contribution**_
 Summary: A database of lobbyist contributions.
 
 Is information available online or offline?
