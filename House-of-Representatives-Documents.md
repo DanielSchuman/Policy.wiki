@@ -270,7 +270,7 @@ _Member and staff filing_
 
 **4. Filings/Documents That Are Not Publicly Available**
 
-<br/><br/>_**Notification of Negotiations or Agreement for Future Employment**_
+_**Notification of Negotiations or Agreement for Future Employment**_
 <br/>_Summary_: When Members of Congress or select staff negotiate for future (post-Congressional) employment, they are required to notify the House Ethics Committee that they have done so. 
 Is information available online or offline?
 <br/>Online: No
