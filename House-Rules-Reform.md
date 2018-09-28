@@ -15,6 +15,7 @@
 * Reps. Tom Reed and Josh Gottenheimer on behalf of Problem Solvers ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Reed%20Gottheimer.pdf)) -- H. Rules testimony
 * Rep. Kathleen Rice ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Rice.pdf)) -- H. Rules testimony
 * Rep. Jackie Speier ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Speier.pdf)) -- H. Rules testimony
+* Reps. Ed Perlmutter and Kathleen Rice ([2018-09-13](https://www.cbsnews.com/news/new-plan-from-some-house-democrats-aims-to-oust-nancy-pelosi/)) -- Letter to Democratic Caucus Chairs
 * Rep. Steny Hoyer ([2018-09-12](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)) -- Speech ([video here](https://www.facebook.com/WhipHoyer/videos/330640497683672/))
 * Letter from 8 Democrats on HPSCI on Security Clearances for Staff ([2016-03-22](https://s3.amazonaws.com/demandprogress/documents/2016-03-22_House_Intel_Members_request_staff_designees.pdf))
 
