@@ -29,7 +29,7 @@ The Office of the Clerk's main webpage is available at http://clerk.house.gov/ h
 
 The following is a survey of publicly available information regarding the U.S. House of Representatives from the Clerk's office.
 
-**Filings/Documents Available at the Clerk's Office and Online**
+**2. Filings/Documents Available at the Clerk's Office and Online**
 
 _**Financial Disclosure Forms and Reports**_
 <br/>_Summary_: Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
@@ -194,7 +194,8 @@ _Lobbyist filing_
 <br/>Can lobbyists file online: Yes
 <br/>Are filings required on a regular basis:
 <br/>If so, when: Quarterly, 20 days past the end of the quarter, or April 20, July 20, October 20 and January 20
-Filings/Documents Available at the Clerk's Office but Not Online
+
+**3. Filings/Documents Available at the Clerk's Office but Not Online**
 
 <br/><br/>_**Franked Materials (Mass Mailings)**_
 <br/>_Summary_: Information on the contents of mass mailings sent by Members of the U.S. House of Representatives.
@@ -267,7 +268,8 @@ _Member and staff filing_
 <br/>Is there a trigger: With respect to official conduct, when a Member or staff has a conflict of interest or the appearance of a conflict as to matters that would affect an outside party with whom the Member is negotiating or has accepted employment.
 <br/>Other information: If a Member files a recusal form, both the recusal and negotiation form must be filed with the Clerk of the House for public disclosure.
 
-**Filings/Documents That Are Not Publicly Available**
+**4. Filings/Documents That Are Not Publicly Available**
+
 <br/><br/>_**Notification of Negotiations or Agreement for Future Employment**_
 <br/>_Summary_: When Members of Congress or select staff negotiate for future (post-Congressional) employment, they are required to notify the House Ethics Committee that they have done so. 
 Is information available online or offline?
@@ -317,7 +319,7 @@ _Member and staff filing_
 
 _Other information_: Staff files are never publicly disclosed.
 
-**Filings/Documents That Are Publicly Available, But Not From the Clerk**
+**5. Filings/Documents That Are Publicly Available, But Not From the Clerk**
 
 _**Statement of Disbursements of the House**_
 <br/>_Summary_: The Statement of Disbursements of the House of Representatives is a quarterly publication that includes receipts and expenditures of appropriations and other funds by the U.S. House of Representatives
