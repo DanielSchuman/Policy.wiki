@@ -19,7 +19,7 @@
 <br/>5.2 Federal Election Campaign Reports
 <br/>5.3 House Ethics Committee Reports
 
-**Overview**
+**1. Overview**
 
 The Clerk of the United States House of Representatives makes available a number of public documents. Some are available online, however, many are only available in hardcopy at the Legislative Resource Center. Although many documents in the LRC are in electronic format, users may only print the documents at $0.10/page.
 
