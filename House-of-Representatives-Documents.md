@@ -34,13 +34,16 @@ The following is a survey of publicly available information regarding the U.S. H
 _**Financial Disclosure Forms and Reports**_
 <br/>Summary: Financial Disclosure Reports include information about the source, type, amount, or value of the incomes of Members, officers, certain employees of the U.S. House of Representatives and related offices, and candidates for the U.S. House of Representatives.
 
-Is information available online or offline?
-<br/>Online: URL: http://clerk.house.gov/public_disc/financial.html
+_**Is information available online or offline?**_
+<br/>Online: http://clerk.house.gov/public_disc/financial.html
 <br/>Offline: Documents are available from the Legislative Resource Center, B-106 Cannon House Office Building, Washington DC, 20515-6612
-<br/>Who is covered?
+
+<br/>_**Who is covered?**_
 <br/>Member of Congress: Yes
 <br/>Congressional staff: Yes
-<br/>Do all staff file? Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
+
+<br/>_**Do all staff file?**_
+<br/>Individuals compensated at or above 120 percent of the minimum pay for Executive Branch GS-15 (the “senior staff” rate) for at least 60 days in a calendar year. Also, a Member is required to designate at least one current employee as a principal assistant to file a Financial Disclosure Statement if the Member does not have an employee paid at or above the senior staff rate.
 <br/>In what formats is the data made available?
 <br/>Bulk/aggregate data: Yes
 <br/>Format: .txt, .xls
