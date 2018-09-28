@@ -22,6 +22,7 @@
 ## News Stories
 
 ### September
+* **More Problem Solvers Members Pledge to Tie Speaker Vote to Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-27](https://www.rollcall.com/news/politics/problem-solvers-members-pledge-tie-speaker-vote-rule-changes))
 * **A New Petition From House Democrats Could Complicate Nancy Pelosi’s Future**, Elaina Plott, The Atlantic ([2018-09-19](https://www.theatlantic.com/politics/archive/2018/09/nancy-pelosi-house-democrats/570781/))
 * **15 Members Pledge to Withhold Speaker Vote Without Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
 * **Government Overhaul Like ‘Caffeine’ for Economic Agenda, Dems Say**, Lindsey McPherson, Roll Call ([2018-09-12](https://www.rollcall.com/news/politics/government-overhaul-package-crucial-economic-agenda-hoyer-says))
