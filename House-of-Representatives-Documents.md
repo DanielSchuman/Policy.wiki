@@ -147,6 +147,7 @@ _Member and staff filing_
 <br/>Under what circumstances must they file?
 <br/>Is there a trigger? When they leave government service
 
+
 </br></br>_**Lobbying Disclosure Filing**_
 <br/>_Summary_: Filing required before a lobbyist is able to lobby the House.
 
