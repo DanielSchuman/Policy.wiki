@@ -4,8 +4,15 @@
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
 * The relevant statue whereby the Board can exempt some employees from coverage [2 USC 1351](https://www.law.cornell.edu/uscode/text/2/1351#f)
-* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) 5563 (May 23, 1996)
-* Where is the final rule???? It is published separately, but where?
+* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) H5563-68 S 5552-56 (May 23, 1996) 
+* [Notice of Adoption of Regulations and Submission for Approval: section 220(e)](https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH10019-4.pdf) H10019 (September 4, 1996)
+> Based on its analysis of the foregoing, on the present rulemaking record, the Board has determined that:
+> Under the terms of the CAA, the requirements and exemptions of chapter 71 shall apply to covered employees who are employed in section 220(e)(2) offices in the same manner and to the same extent as those requirements
+> and exemptions are applied to covered employees in all other employing offices;
+> No additional exclusions from coverage of any covered employees of section 220(e) offices because of (i) a conflict of interest or appearance of conflict of interest or (ii) Congress’ constitutional responsibilities are required; and
+> In accord with section 220(e)(2)(H) of the CAA, eight additional offices beyond those identified in the Board’s NPR perform ‘‘comparable functions’’ to those offices identified in section 220(e)(2).
+> The Board is adopting final regulations that effectuate these conclusions. The Board’s reasoning for its determinations, together with its analysis of the comments received, is as follows:
+
 
 ### Section 220(d)
 * [Notice of Adoption of Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
