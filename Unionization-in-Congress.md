@@ -11,4 +11,4 @@
 * [102b biennial reports, on the extent to which federal law applies to Congress](https://www.compliance.gov/regulations-reports/reports/section-102b-biennial-reports) 
 
 ## New stories and other resources
-* [Congress Staff May Not Gain Right to Union](Congress Staff May Not Gain Right to Union), New York Times (July 23, 1996)
+* [Congress Staff May Not Gain Right to Union](https://www.nytimes.com/1996/07/23/us/congress-staff-may-not-gain-right-to-union.html), New York Times (July 23, 1996)
