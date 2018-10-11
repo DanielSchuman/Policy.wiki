@@ -1,6 +1,7 @@
 ## Legislation and Regulations
 * [Congressional Accountability Act](https://www.congress.gov/bill/104th-congress/senate-bill/2) -- P.L. 104-1 (Jan. 23, 1995); codified at [2 USC 1383](https://www.law.cornell.edu/uscode/text/2/1383) 
 * [Concurrent resolution adopting recommendations of the office of compliance](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) -- H. Con Res. 207 (Sept. 28, 1996)
+* Note the above concurrent resolution does not address section 220(e). Here's the [House](https://www.congress.gov/crec/1996/08/02/CREC-1996-08-02-pt1-PgH9898-3.pdf) and [Senate](https://www.congress.gov/crec/1996/09/28/CREC-1996-09-28-pt1-PgS11642.pdf) debate. Here's the [actions page](https://www.congress.gov/bill/104th-congress/house-concurrent-resolution/207/all-actions) from Congress.gov. 
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
 * The relevant statue whereby the Board can exempt some employees from coverage [2 USC 1351](https://www.law.cornell.edu/uscode/text/2/1351#f)
