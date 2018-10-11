@@ -3,12 +3,14 @@
 * [Concurrent resolution adopting recommendations of the office of compliance](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) -- H. Con Res. 207 (Sept. 28, 1996)
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
-* [Notice of proposed rulemaking](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgH5153-2.pdf) H5153 (May 15, 1996)
+* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) 5563 (May 23, 1996)
 
 ### Section 220(d)
 * [Notice of Adoption of Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
 * [Advanced Notice of Rulemaking](https://www.congress.gov/crec/1996/03/06/CREC-1996-03-06-pt1-PgS1547-3.pdf) S1547 (March 6, 1996)
 * [Notice of Rulemaking](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgS5070-2.pdf) S5070 (May 15, 1996) -- note, we are looking for the regulation on section 220(e), which is under a different notice of rulemaking
+* [Notice of proposed rulemaking](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgH5153-2.pdf) H5153 (May 15, 1996)
+
 ### Rules of Procedure
 * [Adoption of Rules of Procedure](https://www.congress.gov/crec/1995/12/22/CREC-1995-12-22-pt1-PgS19239.pdf) S19239 (Dec. 22, 1995) 
 * [Notice of Proposed Rulemaking on Rules of Procedure](https://www.congress.gov/crec/1995/11/14/CREC-1995-11-14-pt1-PgS17012-2.pdf) S17012 (Nov. 14, 1995)
