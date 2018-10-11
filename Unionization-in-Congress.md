@@ -3,6 +3,7 @@
 * [Concurrent resolution adopting recommendations of the office of compliance](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) -- H. Con Res. 207 (Sept. 28, 1996)
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
+* The relevant statue whereby the Board can exempt some employees from coverage [2 USC 1351](https://www.law.cornell.edu/uscode/text/2/1351#f)
 * [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) 5563 (May 23, 1996)
 
 ### Section 220(d)
