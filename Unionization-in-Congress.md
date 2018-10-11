@@ -4,7 +4,8 @@
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
 * The relevant statue whereby the Board can exempt some employees from coverage [2 USC 1351](https://www.law.cornell.edu/uscode/text/2/1351#f)
-* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) H5563-68 S 5552-56 (May 23, 1996) 
+* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) H5563-68 S 5552-56 (May 23, 1996)
+* [NPRM extenion of period for comment](https://www.govinfo.gov/content/pkg/CREC-1996-06-10/pdf/CREC-1996-06-10-pt1-PgH6114-6.pdf) H6114 (June 10, 1996) 
 * [Notice of Adoption of Regulations and Submission for Approval: section 220(e)](https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH10019-4.pdf) H10019 (September 4, 1996)
 > Based on its analysis of the foregoing, on the present rulemaking record, the Board has determined that:
 > Under the terms of the CAA, the requirements and exemptions of chapter 71 shall apply to covered employees who are employed in section 220(e)(2) offices in the same manner and to the same extent as those requirements
