@@ -4,7 +4,7 @@
 * [Notice of Proposed Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7450 (July 11, 1996)
 * [Notice of Adoption of Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
 * [Adoption of Rules of Procedure](https://www.congress.gov/crec/1995/12/22/CREC-1995-12-22-pt1-PgS19239.pdf) S19239 (Dec. 22, 1995) 
-** [Notice of Proposed Rulemaking](https://www.congress.gov/crec/1995/11/14/CREC-1995-11-14-pt1-PgS17012-2.pdf) S17012 (Nov. 14, 1995)
+* [Notice of Proposed Rulemaking](https://www.congress.gov/crec/1995/11/14/CREC-1995-11-14-pt1-PgS17012-2.pdf) S17012 (Nov. 14, 1995)
 
 ## Office of Compliance
 * [Main website](https://www.compliance.gov/)
