@@ -15,9 +15,10 @@
 * 108th Congress [H. Rept 108-816](https://www.govinfo.gov/content/pkg/CRPT-108hrpt816/pdf/CRPT-108hrpt816.pdf)
 * 107th Congress [H. Rept. 107-810](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 * 106th Congress [H. Rept 106-1056](https://www.govinfo.gov/content/pkg/CRPT-106hrpt1056/pdf/CRPT-106hrpt1056.pdf)
+* 105th Congress
 * 104th Congress
 * 103rd Congress
-* 102nd Congress
+* 102nd Congress [H. Rpt 102-1083](https://s3.amazonaws.com/demandprogress/reports/Report_on_Activities_of_Committee_on_House_Administration_102_Congress.pdf)
 * 101st Congress
 * 100th Congress
 
