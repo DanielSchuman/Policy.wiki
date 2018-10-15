@@ -17,7 +17,7 @@
 * 106th Congress [H. Rept 106-1056](https://www.govinfo.gov/content/pkg/CRPT-106hrpt1056/pdf/CRPT-106hrpt1056.pdf)
 * 105th Congress
 * 104th Congress
-* 103rd Congress
+* 103rd Congress [H. Rpt 103-893](https://s3.amazonaws.com/demandprogress/reports/Report_on_Activities_of_Committee_on_House_Administration_103_Congress.pdf)
 * 102nd Congress [H. Rpt 102-1083](https://s3.amazonaws.com/demandprogress/reports/Report_on_Activities_of_Committee_on_House_Administration_102_Congress.pdf)
 * 101st Congress
 * 100th Congress
