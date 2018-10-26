@@ -32,5 +32,9 @@
 * [Annual reports](https://www.compliance.gov/regulations-reports/reports/annual-reports)
 * [102b biennial reports, on the extent to which federal law applies to Congress](https://www.compliance.gov/regulations-reports/reports/section-102b-biennial-reports) 
 
+## Scholarship
+* "[Congressional Accountability and Denial: Speech or Debate Clause and Conflict of Interest Challenges to Unionization of Congressional Employees](https://ir.lawnet.fordham.edu/cgi/viewcontent.cgi?article=1143&context=faculty_scholarship)," James Brudney (1999)
+* "[Practicing What We Preach: A Legislative History of the Congressional Accountability Act](https://heinonline.org/HOL/LandingPage?handle=hein.journals/hjl35&div=8&id=&page=)," Sen. Charles Grassley and Jennifer Shaw Schmidt (1998)
+
 ## New stories and other resources
 * [Congress Staff May Not Gain Right to Union](https://www.nytimes.com/1996/07/23/us/congress-staff-may-not-gain-right-to-union.html), New York Times (July 23, 1996)
