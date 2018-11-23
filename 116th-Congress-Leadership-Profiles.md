@@ -1,8 +1,8 @@
-==House Democrats==
+## House Democrats
 
-==House Republicans==
+## House Republicans
 
-==Senate Democrats==
+## Senate Democrats
 
-==Senate Republicans==
+## Senate Republicans
 * Majority Whip John Thune. Politico, [Nov. 2018](https://www.politico.com/story/2018/11/21/john-thune-congress-senate-republicans-profile-1004725)
