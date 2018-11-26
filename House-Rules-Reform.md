@@ -1,4 +1,5 @@
 ## Civil Society Proposals
+* **Coalition Proposals to Strengthening Congressional Oversight of the Intelligence Community** ([2018-11-16](https://s3.amazonaws.com/demandprogress/letters/Oversight_of_the_IC_2018-11-16.pdf))
 * **Demand Progress White Paper** ([2018-09-12](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf)); Letter from 20 organizations and 8 congressional experts [2018-09-12](https://s3.amazonaws.com/demandprogress/letters/Rules_Reform_Letter_2018-09-12.pdf))
 * **No Labels draft white paper** ([2018-07](https://2o16qp9prbv3jfk0qb3yon1a-wpengine.netdna-ssl.com/wp-content/uploads/2018/07/break_the_gridlock_packet.pdf))
 * **Good Government Now recommendations on Civil Enforcement of Congressional Subpoenas** ([2018-07-31](https://goodgovernmentnow.org/2018/09/22/ggn-rule-on-civil-enforcement-of-congressional-subpoenas/))
