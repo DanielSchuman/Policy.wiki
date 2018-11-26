@@ -46,7 +46,7 @@
 * **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
 
 ## Other Resources
-* Get The House In Order ([A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage))
+* GetTheHouseInOrder.com ([A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage))
 * Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
 
 ## Proposals to reform House Rules in previous Congresses
