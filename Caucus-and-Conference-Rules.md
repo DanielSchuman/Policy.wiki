@@ -41,6 +41,12 @@
 * Senate Democrats
 * Senate Republicans
 
+## 94th Congress
+* [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dem-94.pdf)
+* House Republicans
+* Senate Democrats
+* Senate Republicans
+
 # Caucus and Conference Links
 * [House Democratic Caucus](https://www.dems.gov/)
 * [House Republican Conference](https://www.gop.gov/)
@@ -49,4 +55,5 @@
 
 # Letters & Blogs on Availability of Conference and Caucus Rules
 * The Rules That Rule the Rules ([2016-04-14](https://medium.com/demand-progress/the-rules-that-rule-the-rules-cf9eb2fb3c63))
+* Letters to: [House Dems](https://s3.amazonaws.com/demandprogress/documents/2014-09-19_Ltr_to_Dems.pdf); [Senate Dems](https://s3.amazonaws.com/demandprogress/documents/2014-09-19_Senate_Dems.pdf); [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/2014-09-19_Senate_Rs.pdf); [House Republicans](https://s3.amazonaws.com/demandprogress/documents/2014-09-19_House_Rs.pdf)
 * House Republican Conference Has Most Transparent Rules in Congress ([2013-02-28](https://sunlightfoundation.com/2013/02/28/house-republican-conference-has-most-transparent-rules-in-congress/))
