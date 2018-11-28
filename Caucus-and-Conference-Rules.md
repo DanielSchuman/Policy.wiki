@@ -11,6 +11,18 @@
 * Senate Democrats
 * [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/rules-senate-gop-114.pdf)
 
+## 113th Congress
+* House Democrats
+* [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-113.pdf)
+* Senate Democrats
+* Senate Republicans
+
+## 112th Congress
+* House Democrats
+* [House Republicans, as adopted](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-adopted.pdf) ([as amended\(https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-amended-2-15-2011.pdf)]
+* Senate Democrats
+* Senate Republicans
+
 ## 110th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-110.pdf)
 * [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-110.pdf)
