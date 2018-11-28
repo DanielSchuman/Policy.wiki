@@ -15,13 +15,13 @@
 * House Democrats
 * [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-113.pdf)
 * Senate Democrats
-* Senate Republicans
+* [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/2013_S_R_Conference_Rules_113th.pdf)
 
 ## 112th Congress
 * House Democrats
 * [House Republicans, as adopted](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-adopted.pdf) ([as amended](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-amended-2-15-2011.pdf))
 * Senate Democrats
-* Senate Republicans
+* [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/2010_S_R_Conference_rules_112th.pdf)
 
 ## 110th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-110.pdf)
@@ -34,6 +34,12 @@
 * [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-105.pdf)
 * Senate Democrats
 * Senate Republicans
+
+## 104th Congress
+* House Democrats
+* House Republicans
+* Senate Democrats
+* [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/1995_S_Republican_Conference_Rules_104th.pdf)
 
 ## 100th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-100.pdf)
