@@ -8,7 +8,25 @@
 * House Democrats
 * House Republicans
 * Senate Democrats
-* Senate Republicans [link](https://s3.amazonaws.com/demandprogress/documents/rules-senate-gop-114.pdf)
+* [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/rules-senate-gop-114.pdf)
+
+## 110th Congress
+* [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-110.pdf)
+* [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-110.pdf)
+* Senate Democrats
+* Senate Republicans
+
+## 105th Congress
+* [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-105.pdf)
+* [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-105.pdf)
+* Senate Democrats
+* Senate Republicans
+
+## 100th Congress
+* [House Democrats](https://s3.amazonaws.com/demandprogress/documents/House-Dems-100.pdf)
+* [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-100.pdf)
+* Senate Democrats
+* Senate Republicans
 
 ## Caucuses
 * [House Democratic Caucus](https://www.dems.gov/)
