@@ -1,3 +1,4 @@
+# Caucus and Conference Rules
 ## 115th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/115th_Dem_Caucus_Rules.pdf)
 * [House Republicans](https://s3.amazonaws.com/demandprogress/documents/House-GOP-115.pdf)
@@ -28,8 +29,10 @@
 * Senate Democrats
 * Senate Republicans
 
-## Caucuses
+# Caucus and Conference Links
 * [House Democratic Caucus](https://www.dems.gov/)
 * [House Republican Conference](https://www.gop.gov/)
 * [Senate Democratic Caucus](https://www.democrats.senate.gov/)
 * [Senate Republican Conference](https://www.republican.senate.gov/public/)
+
+# Letters on Availability of Conference and Caucus Rules
