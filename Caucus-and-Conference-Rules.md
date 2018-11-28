@@ -6,7 +6,7 @@
 
 ## 114th Congress
 * House Democrats
-* House Republicans
+* House Republicans (see also [protocols](https://rules.house.gov/sites/republicans.rules.house.gov/files/114/PDF/114-Protocols-Post.pdf))
 * Senate Democrats
 * [Senate Republicans](https://s3.amazonaws.com/demandprogress/documents/rules-senate-gop-114.pdf)
 
