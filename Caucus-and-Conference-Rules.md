@@ -19,7 +19,7 @@
 
 ## 112th Congress
 * House Democrats
-* [House Republicans, as adopted](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-adopted.pdf) ([as amended\(https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-amended-2-15-2011.pdf)]
+* [House Republicans, as adopted](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-adopted.pdf) ([as amended](https://s3.amazonaws.com/demandprogress/documents/112th-Conference-Rules-As-amended-2-15-2011.pdf))
 * Senate Democrats
 * Senate Republicans
 
