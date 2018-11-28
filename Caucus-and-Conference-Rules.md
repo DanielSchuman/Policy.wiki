@@ -48,5 +48,5 @@
 * [Senate Republican Conference](https://www.republican.senate.gov/public/)
 
 # Letters & Blogs on Availability of Conference and Caucus Rules
-* The Rules That Rule the Rules ([2016-04-14](https://medium.com/demand-progress/the-rules-that-rule-the-rules-cf9eb2fb3c63)
+* The Rules That Rule the Rules ([2016-04-14](https://medium.com/demand-progress/the-rules-that-rule-the-rules-cf9eb2fb3c63))
 * House Republican Conference Has Most Transparent Rules in Congress ([2013-02-28](https://sunlightfoundation.com/2013/02/28/house-republican-conference-has-most-transparent-rules-in-congress/))
