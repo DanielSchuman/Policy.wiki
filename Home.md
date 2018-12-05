@@ -1,24 +1,32 @@
 Welcome to the Policy wiki! This is where I keep resources on policy issues on which I'm working.
 
-## Reform Proposals
+## Topical Research
 * [House Rules Reform](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform)
 * [Congressional Oversight of National Security](https://github.com/DanielSchuman/Policy/wiki/Congressional-Oversight-of-National-Security)
+* [Unionization in Congress](https://github.com/DanielSchuman/Policy/wiki/Unionization-in-Congress)
 
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
 * [House Disbursements and Senate Expenditures](https://github.com/DanielSchuman/Policy/wiki/House-Disbursements-and-Senate-Expenditures)
 * [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
+* [Senate Rules Committee docs](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Committee)
 
-
-## Research Into Congress
+## Resources on Congress
+* [Caucus and Conference Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules)
 * [Congressional Staff Retention and Pay](https://github.com/DanielSchuman/Policy/wiki/Congressional-Staff-Retention-and-Pay)
 * [Statutes at Large](https://github.com/DanielSchuman/Policy/wiki/Statutes-at-Large)
 * [Dear Colleagues](https://github.com/DanielSchuman/Policy/wiki/Dear-Colleagues)
 * [Congressional Committee Transparency](https://github.com/DanielSchuman/Policy/wiki/Congressional-Committee-Transparency)
-
-## Legislative Support Offices and Agencies
+* [Press Galleries](https://github.com/DanielSchuman/Policy/wiki/Congressional-Press-Galleries)
 * [Congressional Research Service](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service)
 
+## Politician Profiles
+* [Congressional leadership profiles](https://github.com/DanielSchuman/Policy/wiki/116th-Congress-Leadership-Profiles)
+* [2020 presidential candidates](https://github.com/DanielSchuman/Policy/wiki/2020-Presidential-Candidate-Profiles)
 
 ## Executive Branch
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
+* [Foreign Agent Registration Act](https://github.com/DanielSchuman/Policy/wiki/Foreign-Agents-Registration-Act-(FARA))
+
+## Other
+* [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
