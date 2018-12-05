@@ -1,7 +1,9 @@
 The House of Representatives has a central office responsible for clearances/ classified matters in the House, and it's known as the Office of House Security, located under the Sergeant at Arms. [1] Its director is William McFarland and the Assistant Director is Richard Wilson. [2] It was established in 2003 via two letters -- one dated February 25, 2003 from the Sergeant at Arms to the Chairman of CHA, and a second in response dated March 28, 2003, granting approval to establish the office; however, those letters do not appear to be publicly available.[3] 
 
 [1] Multiple CRS reports.
+
 [2] House Statement of Disbursements, https://disbursements.house.gov/
+
 [3] CRS Report RS20748 (August 2011), footnote 6, https://www.everycrsreport.com/reports/RS20748.html#ifn6
 
 There are two websites, available to House staff only, that contain significant information about the Office of House Security, potentially including a staff security manual that explains how the office operates. [4] The OHS website is available at http://saa.house.gov/ohs, and their explainer on security clearances, available at http://saa.house.gov/ohs/security-clearances. 
@@ -11,6 +13,7 @@ There are two websites, available to House staff only, that contain significant 
 While we do not know that much about the Office of House Security, we can infer some from its Senate equivalent, the Office of Senate Security, housed inside the Secretary of the Senate. [5] Fortunately, this office was created by a Senate Rules, S. Res 243 (100th Congress), and the text of that, including a description of its roles and purposes, is available in the Congressional Record.[6] 
 
 [5] https://www.congress.gov/bill/100th-congress/senate-resolution/243
+
 [6] Debate on S. Res. 243, Congressional Record, vol. 133, July 1, 1987, pp. 18506-18507, https://www.gpo.gov/fdsys/pkg/GPO-CRECB-1987-pt14/pdf/GPO-CRECB-1987-pt14-1-1.pdf
 
 
