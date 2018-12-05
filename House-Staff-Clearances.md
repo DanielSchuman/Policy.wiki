@@ -10,6 +10,8 @@ There are two websites, available to House staff only, that contain significant 
 
 [4] CRS Report RS20748 (August 2011), footnote 7 https://www.everycrsreport.com/reports/RS20748.html#ifn7
 
+The was a 2003 report by the House IG on the House Information Security Function, although only the cover letter from the report is [publicly available](https://web.archive.org/web/20040626125830/http://www.house.gov/IG/03cao04.pdf), so it is not clear what the substance was. 
+
 While we do not know that much about the Office of House Security, we can infer some from its Senate equivalent, the Office of Senate Security, housed inside the Secretary of the Senate. [5] Fortunately, this office was created by a Senate Rules, S. Res 243 (100th Congress), and the text of that, including a description of its roles and purposes, is available in the Congressional Record.[6] 
 
 [5] https://www.congress.gov/bill/100th-congress/senate-resolution/243
