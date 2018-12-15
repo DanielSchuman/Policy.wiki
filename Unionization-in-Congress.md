@@ -15,6 +15,25 @@
 > In accord with section 220(e)(2)(H) of the CAA, eight additional offices beyond those identified in the Board’s NPR perform ‘‘comparable functions’’ to those offices identified in section 220(e)(2).
 > The Board is adopting final regulations that effectuate these conclusions. The Board’s reasoning for its determinations, together with its analysis of the comments received, is as follows:
 
+### Implementation of a resolution
+
+VI. Method of Approval
+The Board received no comments on the
+method of approval for these regulations.
+Therefore, the Board continues to recommend
+that (1) the version of the regulations
+that shall apply to the Senate and employees
+of the Senate should be approved by
+the Senate by resolution; (2) the version of
+the regulations that shall apply to the House
+of Representatives and employees of the
+House of Representatives should be approved
+by the House of Representatives by resolution;
+and (3) the version of the regulations
+that apply to other covered employees and
+employing offices should be approved by concurrent
+resolution.
+
 
 ### Section 220(d)
 * [Notice of Adoption of Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
