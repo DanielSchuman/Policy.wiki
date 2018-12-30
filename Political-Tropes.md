@@ -28,8 +28,8 @@ While grassroots tactics can support progressive causes (such as civil rights), 
 
 ## Bipartisan is a Tactic, Not a Goal
 
-It's common for initiatives to be described as "bipartisan" as a proxy to suggest they have broad support or reflect a common-sense approach to solving a problem. But bipartisan support does not necessarily indicate any of these things, and the absence of bipartisan support should not be understood to suggest a measure lacks broad support or does not reflect a common-sense solution. For certain provisions, bipartisan support can reflect the ability of special interests to influence both sides but does not have anything to do with the substance.
+It's common for initiatives to be described as "bipartisan" as a proxy to suggest they have broad support or reflect a common-sense approach to solving a problem. But bipartisan support does not necessarily indicate any of these things, and the absence of bipartisan support should not be understood to suggest a measure lacks broad support or does not reflect a common-sense solution. 
 
-Obtaining bipartisan support for a measure is a tactic to move a proposal and try to make it more likely to be put into effect. A fair number of issues have 70%+ support among the American people but are supported or opposed by one party. 
+Obtaining bipartisan support for a measure is a tactic to move a proposal and try to make it more likely to be put into effect. A fair number of issues have 70%+ support among the American people but are supported or opposed by one party. Similarly, for certain proposals, bipartisan support can reflect the ability of special interests to influence both sides even when a majority of people would oppose the provision.
 
-Organizations that view bipartisanship as an ends instead of a means confuse tactics with goals.
+It is not uncommon for organization to view bipartisanship as an ends instead of a means, thus confusing tactics with goals. Journalists and opinion writers often cite bipartisanship as a way to maintain the appearance of objectivity while tacitly or directly supporting a measure.
