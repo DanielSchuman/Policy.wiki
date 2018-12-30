@@ -31,3 +31,4 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 
 ## Other
 * [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
+* [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
