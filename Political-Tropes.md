@@ -12,6 +12,8 @@ Journalists and politicians often cast pragmatism as a centrist ideology and con
 
 Pragmatism seeks to accomplish goals by making necessary accommodations to the current political reality, such as taking incremental steps or making compromises. The antonym of a pragmatist is an ideologue, which is a person who is incapable of making a compromise.
 
+By contrast, progressivism, conservatism, centrism, etc., are political philosophies that aim to create a political reality around certain values.
+
 It can be pragmatic to agree to interim steps while still calling for the attainment of one's goal. 
 
 ### Examples
