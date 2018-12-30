@@ -4,7 +4,7 @@ A **political trope** is a cliche used to describe an aspect of politics, usuall
 
 # Political Tropes
 
-## Pragmatism as Ideology
+## Confusing Pragmatism and Ideology
 
 ### Description
 
@@ -17,3 +17,10 @@ It can be pragmatic to agree to interim steps while still calling for the attain
 ### Examples
 
 * Hillary Clinton often described herself as a "progressive who gets things done" as a way to contrast her more centrist ideology with her political opponent Bernie Sanders. In fact, Hillary Clinton was far to Bernie Sanders political right and often spoke about these compromises as the end goal. By comparison, Bernie Sanders articulated  a deeply progressive view of the world, but an examination of his behavior showed that he was willing to make compromises to move the needle in the right direction.
+
+## Confusing Grassroots Tactics with Progressivism
+
+Grassroots tactics are the mobilization of individual citizens to directly engage in the political system through direct communications with political leaders, political rallies and marches, and civil disobedience. 
+
+While grassroots tactics can support progressive causes (such as civil rights), the Tea Party movement is an example of where such tactics are used by political conservatives. 
+
