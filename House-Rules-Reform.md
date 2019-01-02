@@ -7,7 +7,7 @@
 * **Good Government now: Proposed Inherent Contempt Enforcement Rule for the U.S. House -- [summary](https://s3.amazonaws.com/demandprogress/documents/Summary_Inherent_Contempt_Enforcement_Rule.pdf) and [rule text](https://s3.amazonaws.com/demandprogress/documents/House_rule_on_inherent_contempt_Rosenberg.pdf)**
 
 ## Congressional Proposals
-* Section-By-Section Analysis of H. Res 6 Adopting the Rules for the 116th Congress ([2019-01-01] (https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS.pdf))
+* Section-By-Section Analysis of H. Res 6 Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS.pdf))
 * Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/BILLS-116hresPIH-hres6.pdf)) -- H. Res 6
 * Rep. Andy Biggs ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
 * Rep. Suzanne Bonamici ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Bonamici.pdf)) -- H. Rules testimony
