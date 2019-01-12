@@ -3,3 +3,4 @@
 * Beto O'Rourke is the new Obama. And that's the last thing we need [2018-12-22](https://www.theguardian.com/commentisfree/2018/dec/22/beto-orourke-voting-record-2020-election-democrats)
 * Jay Inslee Is Betting He Can Win the Presidency on Climate Change [2019-01-03](https://www.theatlantic.com/politics/archive/2019/01/washington-governor-jay-inslee-running-president/579217/)
 * What Does Tulsi Gabbard Believe? [2017-11-16](https://www.newyorker.com/magazine/2017/11/06/what-does-tulsi-gabbard-believe); Tulsi Gabbard Is Not Your Friend [2017-06-26](https://www.jacobinmag.com/2017/05/tulsi-gabbard-president-sanders-democratic-party)
+* 9 THINGS TO KNOW ABOUT JULIÁN CASTRO [Public Integrity](https://publicintegrity.org/federal-politics/elections/9-things-julian-castro-president/)
