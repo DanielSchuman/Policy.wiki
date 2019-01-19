@@ -62,4 +62,4 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * **House Rules Changes: Sunlight’s Proposals for the 112th Congress**. Daniel Schuman is the point of contact. ([2010-09-16](https://s3.amazonaws.com/demandprogress/documents/2010-09-16_Sunlight_Proposal_for_House_Rules_Changes_for_112th_Congress.pdf))
 
 ## Historic Reports
-* Final Report on the Organization of Congress by the Joint Committee on the Organization of Congress ([December 1993](https://s3.amazonaws.com/demandprogress/documents/H_Rpt_103-413_Final_Report_JCOG.pdf)
+* Final Report on the Organization of Congress by the Joint Committee on the Organization of Congress ([December 1993](https://s3.amazonaws.com/demandprogress/documents/H_Rpt_103-413_Final_Report_JCOG.pdf))
