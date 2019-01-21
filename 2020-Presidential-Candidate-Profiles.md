@@ -16,3 +16,4 @@
 ## Kamala Harris
 * Kamala Harris Was Not a ‘Progressive Prosecutor’ [2019-01-17](https://www.nytimes.com/2019/01/17/opinion/kamala-harris-criminal-justice.html)
 * At minimum, Kamala Harris should’ve known key staff member was accused of harassment [2018-12-10](https://www.fresnobee.com/opinion/editorials/article222813470.html)
+* Kamala Harris was shaped by the crucible of San Francisco politics [2019-1-21](https://www.latimes.com/politics/la-na-pol-kamala-harris-san-francisco-20190121-story.html)
