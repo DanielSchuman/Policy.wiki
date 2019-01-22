@@ -11,7 +11,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [House Disbursements and Senate Expenditures](https://github.com/DanielSchuman/Policy/wiki/House-Disbursements-and-Senate-Expenditures)
 * [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 * [Senate Rules Committee docs](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Committee)
-* [Leg Branch Committee prints](https://github.com/DanielSchuman/Policy/wiki/Leg-Branch-Committee-Prints)
+* [Committee prints](https://github.com/DanielSchuman/Policy/wiki/Committee-Prints)
 
 ## Resources on Congress
 * [Caucus and Conference Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules)
