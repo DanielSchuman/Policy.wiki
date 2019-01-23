@@ -9,16 +9,16 @@
 ## Congressional Proposals
 * Section-By-Section Analysis of H. Res 6 Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS.pdf))
 * Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/BILLS-116hresPIH-hres6.pdf)) -- H. Res 6
-* Rep. Andy Biggs ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Biggs.pdf)) -- H. Rules testimony
-* Rep. Suzanne Bonamici ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Bonamici.pdf)) -- H. Rules testimony
-* Rep. Mike Gallagher ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Gallagher.pdf)) -- H. Rules testimony
-* Rep. Griffith ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Griffith.pdf)) -- H. Rules testimony
-* Rep. Derek Kilmer ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Kilmer.pdf)) -- H. Rules testimony
-* Rep. Steve King ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/King.pdf)) -- H. Rules testimony
-* Rep. Scott Perry ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Perry.pdf)) -- H. Rules testimony
-* Reps. Tom Reed and Josh Gottenheimer on behalf of Problem Solvers ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Reed%20Gottheimer.pdf)) -- H. Rules testimony
-* Rep. Kathleen Rice ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Rice.pdf)) -- H. Rules testimony
-* Rep. Jackie Speier ([2018-09-13](https://rules.house.gov/sites/republicans.rules.house.gov/files/115-2/Members%20Day/Speier.pdf)) -- H. Rules testimony
+* Rep. Andy Biggs ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Andy_Biggs_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Suzanne Bonamici ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Suzanne_Bonamici_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Mike Gallagher ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Mike_Gallagher_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Griffith ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Griffith_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Derek Kilmer ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Derek_Kilmer_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Steve King ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Steve_King_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Scott Perry ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Scott_Perry_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Reps. Tom Reed and Josh Gottenheimer on behalf of Problem Solvers ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Reps._Tom_Reed_and_Josh_Gottenheimer_on_behalf_of_Problem_Solvers_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Kathleen Rice ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Kathleen_Rice_--_H._Rules_testimony.pdf)) -- H. Rules testimony
+* Rep. Jackie Speier ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Jackie_Speier_--_H._Rules_testimony.pdf)) -- H. Rules testimony
 * Reps. Ed Perlmutter and Kathleen Rice ([2018-09-13](https://www.cbsnews.com/news/new-plan-from-some-house-democrats-aims-to-oust-nancy-pelosi/)) -- Letter to Democratic Caucus Chairs
 * Rep. Steny Hoyer ([2018-09-12](https://www.democraticwhip.gov/content/hoyer-delivers-speech-returning-government-and-people)) -- Speech ([video here](https://www.facebook.com/WhipHoyer/videos/330640497683672/))
 * Letter from 8 Democrats on HPSCI on Security Clearances for Staff ([2016-03-22](https://s3.amazonaws.com/demandprogress/documents/2016-03-22_House_Intel_Members_request_staff_designees.pdf))
