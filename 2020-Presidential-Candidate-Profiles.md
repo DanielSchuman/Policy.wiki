@@ -17,3 +17,10 @@
 * Kamala Harris Was Not a ‘Progressive Prosecutor’ [2019-01-17](https://www.nytimes.com/2019/01/17/opinion/kamala-harris-criminal-justice.html)
 * At minimum, Kamala Harris should’ve known key staff member was accused of harassment [2018-12-10](https://www.fresnobee.com/opinion/editorials/article222813470.html)
 * Kamala Harris was shaped by the crucible of San Francisco politics [2019-1-21](https://www.latimes.com/politics/la-na-pol-kamala-harris-san-francisco-20190121-story.html)
+* S.F. mayor blasts prostitution referendum [2008-11-01](https://www.upi.com/SF-mayor-blasts-prostitution-referendum/65921225549952/)
+
+## Kirsten Gillibrand
+* Gillibrand on defensive in first presidential push [2019-01-20](https://www.timesunion.com/news/article/Gillibrand-on-defensive-in-first-presidential-push-13548263.php)
+
+## Michael Bloomberg
+* How Bloomberg plans to create his own lane in 2020 [2019-01-21](https://www.politico.com/story/2019/01/21/michael-bloomberg-2020-election-1116071)
