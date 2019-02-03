@@ -18,6 +18,7 @@
 * At minimum, Kamala Harris should’ve known key staff member was accused of harassment [2018-12-10](https://www.fresnobee.com/opinion/editorials/article222813470.html)
 * Kamala Harris was shaped by the crucible of San Francisco politics [2019-1-21](https://www.latimes.com/politics/la-na-pol-kamala-harris-san-francisco-20190121-story.html)
 * S.F. mayor blasts prostitution referendum [2008-11-01](https://www.upi.com/SF-mayor-blasts-prostitution-referendum/65921225549952/)
+* Kamala Harris’ Crusade Against ‘Revenge Porn’ [2019-02-01](https://www.politico.com/magazine/story/2019/02/01/kamala-harris-porn-california-attorney-general-facebook-twitter-silicon-valley-224534)
 
 ## Kirsten Gillibrand
 * Gillibrand on defensive in first presidential push [2019-01-20](https://www.timesunion.com/news/article/Gillibrand-on-defensive-in-first-presidential-push-13548263.php)
