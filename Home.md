@@ -5,7 +5,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Congressional Oversight of National Security](https://github.com/DanielSchuman/Policy/wiki/Congressional-Oversight-of-National-Security)
 * [Unionization in Congress](https://github.com/DanielSchuman/Policy/wiki/Unionization-in-Congress)
 * [House Clearances](https://github.com/DanielSchuman/Policy/wiki/House-Staff-Clearances)
-* [Congressional Reports and Investigations]
+* [Congressional Reports and Investigations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Reports-and-Investigations)
 
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
