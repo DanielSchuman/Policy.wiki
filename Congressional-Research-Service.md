@@ -346,6 +346,7 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 
 *Note: CRS releases to the public a truncated version of its annual report after it has been voted upon by Congress. CRS removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources.*
 
+* CRS Annual Report Fiscal Year 2018 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2018.pdf))
 * CRS Annual Report Fiscal Year 2017 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2017.pdf))
 * CRS Annual Report Fiscal Year 2016 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2016.pdf)) ([truncated](https://s3.amazonaws.com/demandprogress/documents/crs16_annrpt.pdf))
 * CRS Annual Report Fiscal Year 2015 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2015.pdf)) ([truncated](https://s3.amazonaws.com/demandprogress/documents/crs15_annrpt.pdf))
