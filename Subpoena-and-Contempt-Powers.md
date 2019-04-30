@@ -1,0 +1,12 @@
+Members of the House are exploring whether and how to vindicate Congress's subpoena and contempt powers. The following three proposals address this issue.
+
+1. This [proposal from Good Government now](https://goodgovernmentnow.org/2018/09/22/ggn-inherent-contempt-enforcement-rule/) would use the inherent contempt powers to create a process whereby the House would conduct trials of, convict, and directly sanction executive branch officials who obstruct the legislative information gathering process. Here is [video from a panel discussion](https://www.youtube.com/watch?v=z1dt3798idI) hosted by POGO that delved into the proposal.
+
+2. This [proposal from former House Counsel Mike Stern](https://goodgovernmentnow.org/wp-content/uploads/2018/08/rule-on-information-requests-and-subpoenas-to-the-executive-branch-rev-2-8-18.pdf) would amend the House rules to empower the House counsel to bring an enforcement action in federal court, and would allow for the zeroing out of the salary of the senior responsible official resisting the request through the approps process. It would also lay the groundwork for impeachment of the senior responsible official. Here is [video of a panel discussion](https://www.youtube.com/watch?v=tewfBRvTGzs) hosted by the R Street institute that delved into the proposal. (This proposal did not address the thorny issue of when executive privilege is asserted).
+
+3. This set of recommendations from the [The Select Committee on Benghazi](https://www.webharvest.gov/congress114th/20170111235309/http://benghazi.house.gov/NewInfo) (see [p. 399](https://s3.amazonaws.com/demandprogress/documents/Benghazi_Committee_Recs_on_Congressional_Oversight_Power.pdf)) make the following recommendations:
+* House and Senate rules should be amended to provide for mandatory reductions in appropriations to the salaries of federal officials held in contempt of Congress.
+* The criminal contempt statute should be amended to require the appointment of a special counsel to handle criminal contempt proceedings upon the certification of a contempt citation against an Executive Branch official by the House or Senate.
+* Expedited procedures for the civil enforcement of congressional
+subpoenas should be enacted to provide timely judicial resolution
+of disputes. 
