@@ -1,4 +1,4 @@
-Members of the House are exploring whether and how to vindicate Congress's subpoena and contempt powers. The following three proposals address this issue.
+## Members of the House are exploring whether and how to vindicate Congress's subpoena and contempt powers. The following three proposals address this issue.
 
 1. This [proposal from Good Government now](https://goodgovernmentnow.org/2018/09/22/ggn-inherent-contempt-enforcement-rule/) would **use the inherent contempt powers **to create a process whereby the House would conduct trials of, convict, and directly sanction executive branch officials who obstruct the legislative information gathering process. Here is [video from a panel discussion](https://www.youtube.com/watch?v=z1dt3798idI) hosted by POGO that delved into the proposal.
 
@@ -8,3 +8,9 @@ Members of the House are exploring whether and how to vindicate Congress's subpo
 * House and Senate rules should be amended to provide for **mandatory reductions in appropriations to the salaries** of federal officials held in contempt of Congress.
 * The criminal contempt statute should be amended to **require the appointment of a special counsel to handle criminal contempt proceedings** upon the certification of a contempt citation against an Executive Branch official by the House or Senate.
 * **Expedited procedures for the civil enforcement** of congressional subpoenas should be enacted to provide timely judicial resolution of disputes. 
+
+## Additional Resources
+
+* [When Congress Comes Calling](https://constitutionproject.org/wp-content/uploads/2017/05/WhenCongressComesCalling.pdf), 2nd edition, Mort Rosenberg.
+* [The Art of Congressional Oversight](http://www.pogoarchives.org/m/coi/pogo-the-art-of-congressional-oversight-handbook.pdf), POGO.
+* [House Rules Reform Recommendations](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf), Daniel Schuman, Demand Progress.
