@@ -18,3 +18,6 @@
 * [CRS: Congressional Oversight Manual](https://www.everycrsreport.com/reports/RL30240.html)
 * [CRS: Congressional Investigations and Subpoena Power(https://www.everycrsreport.com/reports/RL31836.html)
 * [CRS: Congressional Investigations of the Department of Justice, 1920-2012: History, Law, and Practice](https://www.everycrsreport.com/reports/R42811.html) 
+
+# Legislation
+*  [Congressional Subpoena Compliance and Enforcement Act of 2017](https://www.congress.gov/bill/115th-congress/house-bill/4010), HR 4010, passed the House in the 115th Congress. 
