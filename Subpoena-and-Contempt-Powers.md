@@ -16,8 +16,16 @@
 * [House Rules Reform Recommendations](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf), Daniel Schuman, Demand Progress.
 * [Wayne Law Review](http://waynelawreview.org/64-no-1/). See in particular [Congressional Law Enforcement](http://waynelawreview.org/congressional-law-enforcement/). (Summary [here](https://www.legbranch.org/2018-10-8-on-congressional-law-enforcement/))
 * [CRS: Congressional Oversight Manual](https://www.everycrsreport.com/reports/RL30240.html)
-* [CRS: Congressional Investigations and Subpoena Power(https://www.everycrsreport.com/reports/RL31836.html)
+* [CRS: Congressional Investigations and Subpoena Power](https://www.everycrsreport.com/reports/RL31836.html)
 * [CRS: Congressional Investigations of the Department of Justice, 1920-2012: History, Law, and Practice](https://www.everycrsreport.com/reports/R42811.html) 
+* OLC's History of Refusals by Executive Branch Officials to Provide Information Demanded by Congress, [Part One](https://www.justice.gov/file/23246/download) and [Part Two](https://www.justice.gov/file/23251/download)
+* Georgetown Law Library's [Congressional Investigations Research Page](http://guides.ll.georgetown.edu/c.php?g=316512&p=2114373)
+* Bipartisan Legal Advisory Group's [Amicus in Waxman v. Evans](https://www.pointoforder.com/2019/05/21/resources-on-congressional-oversight-and-executive-legislative-information-disputes/) 
+
+### Additional Notes
+Thanks to Mike Stern, who writes at Point of Order, for [recommending several of these items](https://www.pointoforder.com/2019/05/21/resources-on-congressional-oversight-and-executive-legislative-information-disputes/).
+
 
 # Legislation
 *  [Congressional Subpoena Compliance and Enforcement Act of 2017](https://www.congress.gov/bill/115th-congress/house-bill/4010), HR 4010, passed the House in the 115th Congress. 
+
