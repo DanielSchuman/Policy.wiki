@@ -23,6 +23,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Congressional Committee Transparency](https://github.com/DanielSchuman/Policy/wiki/Congressional-Committee-Transparency)
 * [Press Galleries](https://github.com/DanielSchuman/Policy/wiki/Congressional-Press-Galleries)
 * [Congressional Research Service](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service)
+* [Demand Progress Datasets](https://github.com/DanielSchuman/demand-progress/wiki/Demand-Progress-Data-Sets)
 
 ## Politician Profiles
 * [Congressional leadership profiles](https://github.com/DanielSchuman/Policy/wiki/116th-Congress-Leadership-Profiles)
