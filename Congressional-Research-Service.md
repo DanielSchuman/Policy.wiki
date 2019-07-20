@@ -393,8 +393,10 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 * CRS Annual Report Fiscal Year 1977 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1977.pdf))
 * CRS Annual Report Fiscal Year 1976 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1976.pdf))
 * CRS Annual Report Fiscal Year 1975 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1975.pdf))
-
-
+* CRS Annual Report Fiscal Year 1974 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=umn.31951d00832451a&view=1up&seq=3))
+* CRS Annual Report Fiscal Year 1973 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=msu.31293017606157&view=1up&seq=3))
+* CRS Annual Report Fiscal Year 1972 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=msu.31293017606140&view=1up&seq=3))
+* CRS Annual Report Fiscal Year 1971 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=uc1.b4163399&view=1up&seq=7))
 
 ### Library of Congress Annual Reports
 
