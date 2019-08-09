@@ -7,6 +7,11 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 # Blog Posts
 
 
+* [Finally, The Constitution (Annotated) In Your Virtual Pocket](https://firstbranchforecast.com/2018/09/17/finally-the-constitution-annotated-in-your-virtual-pocket/) (September 17, 2018)
+
+* [Happy Birthday, U.S. Constitution. Can We Talk about the Constitution Annotated?](https://firstbranchforecast.com/2017/09/18/happy-birthday-u-s-constitution-can-we-talk-about-the-constitution-annotated/) (September 18, 2017)
+
+* [The Constitution (Annotated) In Your Pocket](https://firstbranchforecast.com/2016/08/02/the-constitution-annotated-in-your-pocket/) (August 2, 2016)
 
 * "Public the Constitution Annotated As Data" (September 17, 2014) [
 http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data](http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data)
@@ -15,31 +20,22 @@ http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-a
 
 * "Looking for the 'Constitution Annotated' on Constitution Day" (September 17, 2012) [http://sunlightfoundation.com/blog/2012/09/17/looking-for-the-constitution-annotated-on-constitution-day/](http://sunlightfoundation.com/blog/2012/09/17/looking-for-the-constitution-annotated-on-constitution-day/)
 
-
 * "After 578 Days, Where's the Constitution Annotated?" (July 17, 2012) [http://sunlightfoundation.com/blog/2012/07/17/after-578-days-wheres-the-constitution-annotated/](http://sunlightfoundation.com/blog/2012/07/17/after-578-days-wheres-the-constitution-annotated/)
-
 
 * "A Year Later, Little Progress on Digitizing Legislative Documents (Nov. 16, 2011) [http://sunlightfoundation.com/blog/2011/11/16/a-year-later-little-progress-on-digitizing-legislative-documents/](http://sunlightfoundation.com/blog/2011/11/16/a-year-later-little-progress-on-digitizing-legislative-documents/)
 
-
 * "O Conan! Where art thou? Legal Treatise a No-Show" (Jun. 21, 2011) [http://sunlightfoundation.com/blog/2011/06/21/o-conan-where-art-thou-legal-treatise-a-no-show/](http://sunlightfoundation.com/blog/2011/06/21/o-conan-where-art-thou-legal-treatise-a-no-show/)
-
 
 * "JCP directs enhanced access to 3 of 'our nation's vital legislative and legal documents'" (February 14, 2011) [http://sunlightfoundation.com/blog/2011/02/14/jcp-directs-enhanced-access-to-3-of-our-nations-vital-legislative-and-legal-documents/](http://sunlightfoundation.com/blog/2011/02/14/jcp-directs-enhanced-access-to-3-of-our-nations-vital-legislative-and-legal-documents/)
 
-
 * "20+ Orgs Ask For Better Access to the 'Constitution Annotated'" (September 17, 2010) [http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/](http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/)
-
 
 * "Where’s CONAN? 6 months later, still no sign of legal treatise" (March 17, 2010) [http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/](http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/)
 * Senator Feingold Urges Posting of Constitution Annotated Online (Nov. 5, 2009) [http://blog.sunlightfoundation.com/2009/11/05/senator-feingold-urges-posting-of-constitution-annotated-online/](http://blog.sunlightfoundation.com/2009/11/05/senator-feingold-urges-posting-of-constitution-annotated-online/)
 
-
 * Federal Register XML Release (Oct. 5, 2009) [http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/](http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/)
 
-
 * CRS On Making the Constitution Annotated Available in XML (Sept. 21, 2009) [http://blog.sunlightfoundation.com/taxonomy/term/Government-Printing-Office/](http://blog.sunlightfoundation.com/taxonomy/term/Government-Printing-Office/)
-
 
 * 220+ Years Later, It’s Time to Publish the Constitution Annotated Online in XML (Sept. 17, 2009) [http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/](http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/)
 
