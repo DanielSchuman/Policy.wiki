@@ -6,6 +6,8 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 # Blog Posts
 
+
+
 * "Public the Constitution Annotated As Data" (September 17, 2014) [
 http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data](http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data)
 
@@ -46,17 +48,11 @@ http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-a
 
 * Prepared Remarks from Robert C. Tapella , Public Printer of the United States (July 27, 2009) [http://www.gpo.gov/pdfs/news-media/PrepRe_072709](http://www.gpo.gov/pdfs/news-media/PrepRe_072709)
 
+* [Letter from the Sunlight Foundation to Public Printer Robert Tapella](http://www.scribd.com/doc/19847259/Constitution-Annotated-Letter) Concerning the Constitution Annotated (Sep. 17, 2009) 
 
-* Constitution Annotated letter [http://www.scribd.com/doc/19847259/Constitution-Annotated-Letter](http://www.scribd.com/doc/19847259/Constitution-Annotated-Letter)
+* [Letter from Sen. Russell Feingold to Public Printer Robert Tapella](https://s3.amazonaws.com/demandprogress/documents/2009-10-28_Feingold_to_Tapella_on_CONAN.pdf) Concerning Publication of the Constitution Annotated (Oct. 28, 2009).
 
-
-* Open House Project [http://www.theopenhouseproject.com/2007/11/29/large-update/](http://www.theopenhouseproject.com/2007/11/29/large-update/)
-
-
-* Sign the petition (to GPO) [http://act.ly/kg](http://act.ly/kg)  
-
-* Sign the petition (asking Conan O'Brien to support CONAN) [http://act.ly/1tq](http://act.ly/1tq)
-
+* [Letter from Sen. Charles Schumer, Chair, Joint Committee on Printing](https://s3.amazonaws.com/demandprogress/documents/2010-11-17_JCP_to_GPO_on_CONAN.pdf) to Public Printer Robert Tabella concerning the Constitution Annotated (Nov. 17, 2010)
 
 # CONAN Online
 
