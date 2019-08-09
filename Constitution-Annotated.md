@@ -29,11 +29,11 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [20+ Orgs Ask For Better Access to the 'Constitution Annotated'"](http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/) (September 17, 2010) 
 
-* [Where’s CONAN? 6 months later, still no sign of legal treatise((http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/)) (March 17, 2010)
+* [Where’s CONAN? 6 months later, still no sign of legal treatise](http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/)) (March 17, 2010)
 
 * [Senator Feingold Urges Posting of Constitution Annotated Online](http://blog.sunlightfoundation.com/2009/11/05/senator-feingold-urges-posting-of-constitution-annotated-online/) (Nov. 5, 2009) 
 
-* Federal Register XML Release (Oct. 5, 2009) [http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/](http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/)
+* [Federal Register XML Release](http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/)) (Oct. 5, 2009)
 
 * [CRS On Making the Constitution Annotated Available in XML](https://web.archive.org/web/20090924181348/http://blog.sunlightfoundation.com/2009/09/21/crs-on-conan/) (Sept. 21, 2009) 
 
