@@ -13,31 +13,31 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [The Constitution (Annotated) In Your Pocket](https://firstbranchforecast.com/2016/08/02/the-constitution-annotated-in-your-pocket/) (August 2, 2016)
 
-* "Public the Constitution Annotated As Data" (September 17, 2014) [
-http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data](http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data)
+* [Publish the Constitution Annotated As Data](http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data) (September 17, 2014)
 
-* "The U.S. Constitution as Open Data? Not this Constitution Day" (September 17, 2013) [http://sunlightfoundation.com/blog/2013/09/17/the-u-s-constitution-as-open-data-not-this-constitution-day/](http://sunlightfoundation.com/blog/2013/09/17/the-u-s-constitution-as-open-data-not-this-constitution-day/)
+* [The U.S. Constitution as Open Data? Not this Constitution Day](http://sunlightfoundation.com/blog/2013/09/17/the-u-s-constitution-as-open-data-not-this-constitution-day/) (September 17, 2013)
 
-* "Looking for the 'Constitution Annotated' on Constitution Day" (September 17, 2012) [http://sunlightfoundation.com/blog/2012/09/17/looking-for-the-constitution-annotated-on-constitution-day/](http://sunlightfoundation.com/blog/2012/09/17/looking-for-the-constitution-annotated-on-constitution-day/)
+* [Looking for the 'Constitution Annotated' on Constitution Day](http://sunlightfoundation.com/blog/2012/09/17/looking-for-the-constitution-annotated-on-constitution-day/) (September 17, 2012)
 
-* "After 578 Days, Where's the Constitution Annotated?" (July 17, 2012) [http://sunlightfoundation.com/blog/2012/07/17/after-578-days-wheres-the-constitution-annotated/](http://sunlightfoundation.com/blog/2012/07/17/after-578-days-wheres-the-constitution-annotated/)
+* [After 578 Days, Where's the Constitution Annotated?](http://sunlightfoundation.com/blog/2012/07/17/after-578-days-wheres-the-constitution-annotated/) (July 17, 2012) 
 
-* "A Year Later, Little Progress on Digitizing Legislative Documents (Nov. 16, 2011) [http://sunlightfoundation.com/blog/2011/11/16/a-year-later-little-progress-on-digitizing-legislative-documents/](http://sunlightfoundation.com/blog/2011/11/16/a-year-later-little-progress-on-digitizing-legislative-documents/)
+* [A Year Later, Little Progress on Digitizing Legislative Documents](http://sunlightfoundation.com/blog/2011/11/16/a-year-later-little-progress-on-digitizing-legislative-documents/) (Nov. 16, 2011)
 
-* "O Conan! Where art thou? Legal Treatise a No-Show" (Jun. 21, 2011) [http://sunlightfoundation.com/blog/2011/06/21/o-conan-where-art-thou-legal-treatise-a-no-show/](http://sunlightfoundation.com/blog/2011/06/21/o-conan-where-art-thou-legal-treatise-a-no-show/)
+* [O Conan! Where art thou? Legal Treatise a No-Show](http://sunlightfoundation.com/blog/2011/06/21/o-conan-where-art-thou-legal-treatise-a-no-show/) (Jun. 21, 2011)
 
-* "JCP directs enhanced access to 3 of 'our nation's vital legislative and legal documents'" (February 14, 2011) [http://sunlightfoundation.com/blog/2011/02/14/jcp-directs-enhanced-access-to-3-of-our-nations-vital-legislative-and-legal-documents/](http://sunlightfoundation.com/blog/2011/02/14/jcp-directs-enhanced-access-to-3-of-our-nations-vital-legislative-and-legal-documents/)
+* [JCP directs enhanced access to 3 of 'our nation's vital legislative and legal documents'](http://sunlightfoundation.com/blog/2011/02/14/jcp-directs-enhanced-access-to-3-of-our-nations-vital-legislative-and-legal-documents/) (February 14, 2011) 
 
-* "20+ Orgs Ask For Better Access to the 'Constitution Annotated'" (September 17, 2010) [http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/](http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/)
+* [20+ Orgs Ask For Better Access to the 'Constitution Annotated'"](http://blog.sunlightfoundation.com/2010/09/17/20-orgs-ask-for-better-access-to-the-%E2%80%9Cconstitution-annotated%E2%80%9D/) (September 17, 2010) 
 
 * "Where’s CONAN? 6 months later, still no sign of legal treatise" (March 17, 2010) [http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/](http://blog.sunlightfoundation.com/2010/03/17/wheres-conan-6-months-later-still-no-sign-of-legal-treatise/)
+
 * Senator Feingold Urges Posting of Constitution Annotated Online (Nov. 5, 2009) [http://blog.sunlightfoundation.com/2009/11/05/senator-feingold-urges-posting-of-constitution-annotated-online/](http://blog.sunlightfoundation.com/2009/11/05/senator-feingold-urges-posting-of-constitution-annotated-online/)
 
 * Federal Register XML Release (Oct. 5, 2009) [http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/](http://blog.sunlightfoundation.com/2009/10/05/federal-register-xml-release/)
 
-* CRS On Making the Constitution Annotated Available in XML (Sept. 21, 2009) [http://blog.sunlightfoundation.com/taxonomy/term/Government-Printing-Office/](http://blog.sunlightfoundation.com/taxonomy/term/Government-Printing-Office/)
+* [CRS On Making the Constitution Annotated Available in XML](https://web.archive.org/web/20090924181348/http://blog.sunlightfoundation.com/2009/09/21/crs-on-conan/) (Sept. 21, 2009) 
 
-* 220+ Years Later, It’s Time to Publish the Constitution Annotated Online in XML (Sept. 17, 2009) [http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/](http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/)
+*[220+ Years Later, It’s Time to Publish the Constitution Annotated Online in XML](http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/) (Sept. 17, 2009) 
 
 
 # CONAN Correspondence and Public Statements
@@ -52,16 +52,15 @@ http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-a
 
 # CONAN Online
 
-* Cornell University CRS Annotated Constitution [http://www.gpoaccess.gov/constitution/](http://www.gpoaccess.gov/constitution/)
+* [Cornell University CRS Annotated Constitution](https://www.law.cornell.edu/constitution-conan)
 
+* [GovInfo.gov](https://www.govinfo.gov/collection/constitution-annotated?path=/GPO/Constitution%20of%20the%20United%20States%20of%20America%253A%20Analysis%20and%20Interpretation)
 
-* GPO Access [http://www.gpoaccess.gov/constitution/](http://www.gpoaccess.gov/constitution/)
+* [Justia.us](https://law.justia.com/constitution/us/)
 
-
-* Justia.us [http://supreme.justia.com/constitution/](http://supreme.justia.com/constitution/)
-
+* [Congress.gov](https://www.congress.gov/constitution-annotated/)
 
 # Statutory Authority
-* Cornell University U.S. Code Title 2, Chapter 5 § 168 [http://www.law.cornell.edu/uscode/2/usc_sec_02_00000168----000-.html](http://www.law.cornell.edu/uscode/2/usc_sec_02_00000168----000-.html) Constitution of the United States; preparation and publication of revised edition; annotations; supplements; decennial editions and supplements
+* Cornell University U.S. Code [Title 2, Chapter 5 § 168](http://www.law.cornell.edu/uscode/2/usc_sec_02_00000168----000-.html) Constitution of the United States; preparation and publication of revised edition; annotations; supplements; decennial editions and supplements
 
 * Legislation that codified CONAN (S. J. Res. 236 enacted December 24, 1970) is available [here](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Legislation%20statutizing%20Conan.pdf).
