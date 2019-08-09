@@ -37,7 +37,7 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [CRS On Making the Constitution Annotated Available in XML](https://web.archive.org/web/20090924181348/http://blog.sunlightfoundation.com/2009/09/21/crs-on-conan/) (Sept. 21, 2009) 
 
-*[220+ Years Later, It’s Time to Publish the Constitution Annotated Online in XML](http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/) (Sept. 17, 2009) 
+* [220+ Years Later, It’s Time to Publish the Constitution Annotated Online in XML](http://blog.sunlightfoundation.com/2009/09/17/220-years-later-its-time-to-publish-the-constitution-annotated-online-in-xml/) (Sept. 17, 2009) 
 
 
 # CONAN Correspondence and Public Statements
