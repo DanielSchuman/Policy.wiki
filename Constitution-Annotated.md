@@ -63,4 +63,4 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 # Statutory Authority
 * Cornell University U.S. Code [Title 2, Chapter 5 § 168](http://www.law.cornell.edu/uscode/2/usc_sec_02_00000168----000-.html) Constitution of the United States; preparation and publication of revised edition; annotations; supplements; decennial editions and supplements
 
-* Legislation that codified CONAN (S. J. Res. 236 enacted December 24, 1970) is available [here](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Legislation%20statutizing%20Conan.pdf).
+* Legislation that codified CONAN (S. J. Res. 236, enacted December 24, 1970, as [P.L. 91-589](https://www.govinfo.gov/content/pkg/STATUTE-84/pdf/STATUTE-84-Pg1585.pdf).
