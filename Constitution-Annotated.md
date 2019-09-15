@@ -50,7 +50,11 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [Letter from Sen. Charles Schumer, Chair, Joint Committee on Printing](https://s3.amazonaws.com/demandprogress/documents/2010-11-17_JCP_to_GPO_on_CONAN.pdf) to Public Printer Robert Tabella concerning the Constitution Annotated (Nov. 17, 2010)
 
+* [Letter from Sens. Portman and King to Librarian of Congress](https://s3.amazonaws.com/demandprogress/documents/Portman_and_King_on_CONAN_2019-09-12.pdf) concerning online publication of the Constitution Annotated (Sept. 12, 2019).
+
 # CONAN Online
+
+* [Library of Congress's Constitution Annotated Webpage](https://constitution.congress.gov/)
 
 * [Cornell University CRS Annotated Constitution](https://www.law.cornell.edu/constitution-conan)
 
