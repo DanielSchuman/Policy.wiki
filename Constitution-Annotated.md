@@ -53,6 +53,8 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [Letter from Sens. Portman and King to Librarian of Congress](https://s3.amazonaws.com/demandprogress/documents/Portman_and_King_on_CONAN_2019-09-12.pdf) concerning online publication of the Constitution Annotated (Sept. 12, 2019).
 
+* [Library of Congress Blogpost: The Constitution Annotated Is Now Easier to Search and Browse](https://blogs.loc.gov/law/2019/09/the-constitution-annotated-is-now-easier-to-search-and-browse/) (September 16, 2019)
+
 # CONAN Online
 
 * [Library of Congress's Constitution Annotated Webpage](https://constitution.congress.gov/)
@@ -64,6 +66,8 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 * [Justia.us](https://law.justia.com/constitution/us/)
 
 * [Congress.gov](https://www.congress.gov/constitution-annotated/)
+
+
 
 # Statutory Authority
 * Cornell University U.S. Code [Title 2, Chapter 5 § 168](http://www.law.cornell.edu/uscode/2/usc_sec_02_00000168----000-.html) Constitution of the United States; preparation and publication of revised edition; annotations; supplements; decennial editions and supplements
