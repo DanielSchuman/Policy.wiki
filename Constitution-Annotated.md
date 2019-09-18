@@ -6,6 +6,7 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 # Blog Posts
 
+* [Best Wishes for the Constitution Annotated on the Constitution’s 232rd Birthday](https://firstbranchforecast.com/2019/09/16/best-wishes-for-the-constitution-annotated-on-the-constitutions-232rd-birthday/) (September 16, 2019)
 
 * [Finally, The Constitution (Annotated) In Your Virtual Pocket](https://firstbranchforecast.com/2018/09/17/finally-the-constitution-annotated-in-your-virtual-pocket/) (September 17, 2018)
 
