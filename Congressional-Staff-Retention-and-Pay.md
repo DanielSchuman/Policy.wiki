@@ -21,6 +21,7 @@ An examination of congressional staff salaries and turnover over time.
 
 
 ## House Surveys
+**2019 House Compensation and Diversity Study**: [Summary}(https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_executive_summary.pdf), [House Overall Results](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_finalreport_house_overall.pdf), [House Officers](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_final_report_officers.pdf) 
 **[ICF International](http://www.icfi.com/) (Fairfax Office) -- Report team leader: Dr. Candace Blair Cronin**
 
 
