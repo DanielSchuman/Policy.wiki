@@ -15,7 +15,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
 * [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
-* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)_(formerly the Office of Compliance)_
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * Secretary of the Senate - _unable to locate_
@@ -35,7 +35,7 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
 * Government Publishing Office - _unable to locate_
 * Library of Congress - _unable to locate_
-* Office of Congressional Workplace Rights - _unable to locate_
+* Office of Congressional Workplace Rights _(formerly the Office of Compliance)_ - _unable to locate_
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 * Secretary of the Senate - _unable to locate_
@@ -55,7 +55,7 @@ Fiscal Year 2018 Legislative Branch Appropriations Requests for the:
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
 * [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
 * [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104769/pdf/CHRG-115shrg79104769.pdf)
-* Office of Congressional Workplace Rights - _unable to locate_
+* Office of Congressional Workplace Rights _(formerly the Office of Compliance)_ - _unable to locate_
 * Open World Leadership Center - _unable to locate_
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
 * [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
@@ -70,16 +70,17 @@ Part 2: [Fiscal Year 2017 Legislative Branch Appropriations Requests](https://ww
 
 ## Senate
 Fiscal Year 2017 Legislative Branch Appropriations Requests for the:
-* Architect of the Capitol - _unable to locate_
-* [Congressional Budget Office]()
-* [Government Accountability Office]()
-* Government Publishing Office - _unable to locate_
-* Library of Congress - _unable to locate_
-* Office of Congressional Workplace Rights - _unable to locate_
-* [Open World Leadership Center]()
-* [Public Witnesses]()
-* [Senate Sergeant at Arms and Doorkeeper]()
-* [U.S. Capitol Police]()
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104677/pdf/CHRG-114shrg69104677.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104676/pdf/CHRG-114shrg69104676.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104676/pdf/CHRG-114shrg69104676.pdf)
+* [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104667/pdf/CHRG-114shrg69104667.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104677/pdf/CHRG-114shrg69104677.pdf)
+* [Office of Compliance](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104667/pdf/CHRG-114shrg69104667.pdf)
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104667/pdf/CHRG-114shrg69104667.pdf)
+* Public Witnesses - _unable to locate_
+* [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104667/pdf/CHRG-114shrg69104667.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104675/pdf/CHRG-114shrg69104675.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104675/pdf/CHRG-114shrg69104675.pdf)
 
 # 114th Congress, First Session
 ## House
@@ -88,6 +89,18 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2016 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-114hhrg94245/pdf/CHRG-114hhrg94245.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2016 Legislative Branch Appropriations Requests for the:
+* Architect of the Capitol
+* Congressional Budget Office
+* Government Accountability Office
+* Government Publishing Office
+* Library of Congress
+* Office of Compliance
+* Open World Leadership Center
+* Public Witnesses
+* Secretary of the Senate - _unable to locate_
+* Senate Sergeant at Arms and Doorkeeper
+* U.S. Capitol Police
 
 # 113th Congress, Second Session
 ## House
@@ -96,6 +109,18 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2015 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg87540/pdf/CHRG-113hhrg87540.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2015 Legislative Branch Appropriations Requests for the:
+* Architect of the Capitol
+* Congressional Budget Office
+* Government Accountability Office
+* Government Publishing Office
+* Library of Congress
+* Office of Compliance
+* Open World Leadership Center
+* Public Witnesses
+* Secretary of the Senate - unable to locate
+* Senate Sergeant at Arms and Doorkeeper
+* U.S. Capitol Police
 
 # 113th Congress, First Session
 ## House
