@@ -9,6 +9,17 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 Part 2: [Fiscal Year 2020 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2020 Legislative Branch Appropriations Requests for:
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
+* [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
+* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 
 # 115th Congress, Second Session
 ## House
