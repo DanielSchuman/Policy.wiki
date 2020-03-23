@@ -44,7 +44,7 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 
 # 115th Congress, First Session
 ## House
-Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
 
 Part 2: [Fiscal Year 2018 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
