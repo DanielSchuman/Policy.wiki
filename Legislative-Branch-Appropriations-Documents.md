@@ -30,11 +30,11 @@ Part 2: [Fiscal Year 2019 Legislative Branch Appropriations Requests](https://ww
 
 ## Senate
 Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
-* Architect of the Capitol - _unable to locate_
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104823/pdf/CHRG-115shrg89104823.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
 * Government Publishing Office - _unable to locate_
-* Library of Congress - _unable to locate_
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104823/pdf/CHRG-115shrg89104823.pdf)
 * Office of Congressional Workplace Rights _(formerly the Office of Compliance)_ - _unable to locate_
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
