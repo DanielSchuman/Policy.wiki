@@ -9,7 +9,7 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 Part 2: [Fiscal Year 2020 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
-Fiscal Year 2020 Legislative Branch Appropriations Requests for:
+Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
@@ -18,6 +18,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for:
 * [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* Secretary of the Senate - _unable to locate_
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 
@@ -28,6 +29,18 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2019 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
+* Architect of the Capitol - _unable to locate_
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
+* Government Publishing Office - _unable to locate_
+* Library of Congress - _unable to locate_
+* Office of Congressional Workplace Rights - _unable to locate_
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
+* [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
+* Secretary of the Senate - _unable to locate_
+* [Senate Sergeant at Arms](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
 
 # 115th Congress, First Session
 ## House
@@ -36,6 +49,18 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 Part 2: [Fiscal Year 2018 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2018 Legislative Branch Appropriations Requests for the:
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104769/pdf/CHRG-115shrg79104769.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
+* [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104769/pdf/CHRG-115shrg79104769.pdf)
+* Office of Congressional Workplace Rights - _unable to locate_
+* Open World Leadership Center - _unable to locate_
+* [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
+* [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
 
 # 114th Congress, Second Session
 ## House
@@ -44,6 +69,17 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 Part 2: [Fiscal Year 2017 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-114hhrg99994/pdf/CHRG-114hhrg99994.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2017 Legislative Branch Appropriations Requests for the:
+* Architect of the Capitol - _unable to locate_
+* [Congressional Budget Office]()
+* [Government Accountability Office]()
+* Government Publishing Office - _unable to locate_
+* Library of Congress - _unable to locate_
+* Office of Congressional Workplace Rights - _unable to locate_
+* [Open World Leadership Center]()
+* [Public Witnesses]()
+* [Senate Sergeant at Arms and Doorkeeper]()
+* [U.S. Capitol Police]()
 
 # 114th Congress, First Session
 ## House
