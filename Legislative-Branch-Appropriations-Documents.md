@@ -65,3 +65,12 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+[Record of Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf) _(including written responses to questions for the record)_ for the: 
+* Architect of the Capitol (except House items)
+* Congressional Budget Office
+* Government Accountability Office
+* Government Printing Office
+* Library of Congress
+* Office of Compliance
+* U.S. Senate
+* United States Capitol Police
