@@ -122,17 +122,17 @@ Part 2: [Fiscal Year 2015 Legislative Branch Appropriations Requests](https://ww
 
 ## Senate
 Fiscal Year 2015 Legislative Branch Appropriations Requests for the:
-* Architect of the Capitol
-* Congressional Budget Office
-* Government Accountability Office
-* Government Publishing Office
-* Library of Congress
-* Office of Compliance
-* Open World Leadership Center
-* Public Witnesses
-* Secretary of the Senate - unable to locate
-* Senate Sergeant at Arms and Doorkeeper
-* U.S. Capitol Police
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104578/pdf/CHRG-113shrg49104578.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104583/pdf/CHRG-113shrg49104583.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104583/pdf/CHRG-113shrg49104583.pdf)
+* [Government Printing Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104584/pdf/CHRG-113shrg49104584.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104578/pdf/CHRG-113shrg49104578.pdf)
+* [Office of Compliance](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104584/pdf/CHRG-113shrg49104584.pdf)
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104578/pdf/CHRG-113shrg49104578.pdf)
+* Public Witnesses - _unable to locate_
+* [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
 
 # 113th Congress, First Session
 ## House
@@ -141,6 +141,18 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2014 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+Fiscal Year 2014 Legislative Branch Appropriations Requests for the:
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104538/pdf/CHRG-113shrg39104538.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104537/pdf/CHRG-113shrg39104537.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104537/pdf/CHRG-113shrg39104537.pdf)
+* [Government Printing Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104537/pdf/CHRG-113shrg39104537.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104536/pdf/CHRG-113shrg39104536.pdf)
+* Office of Compliance - _unable to locate_
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104536/pdf/CHRG-113shrg39104536.pdf)
+* Public Witnesses - _unable to locate_
+* [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104538/pdf/CHRG-113shrg39104538.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104538/pdf/CHRG-113shrg39104538.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104538/pdf/CHRG-113shrg39104538.pdf)
 
 # 112th Congress, Second Session
 ## House
