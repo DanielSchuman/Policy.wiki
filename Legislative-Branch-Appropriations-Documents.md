@@ -41,3 +41,27 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 Part 2: [Fiscal Year 2016 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-114hhrg94245/pdf/CHRG-114hhrg94245.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ##Senate
+
+# 113th Congress, Second Session
+## House
+Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+
+Part 2: [Fiscal Year 2015 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg87540/pdf/CHRG-113hhrg87540.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+
+##Senate
+
+# 113th Congress, First Session
+## House
+Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+
+Part 2: [Fiscal Year 2014 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+
+##Senate
+
+# 112th Congress, Second Session
+## House
+Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_112_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+
+Part 2: [Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+
+##Senate
