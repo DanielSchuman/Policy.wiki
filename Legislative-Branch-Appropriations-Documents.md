@@ -90,17 +90,29 @@ Part 2: [Fiscal Year 2016 Legislative Branch Appropriations Requests](https://ww
 
 ## Senate
 Fiscal Year 2016 Legislative Branch Appropriations Requests for the:
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104629/pdf/CHRG-114shrg59104629.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104628/pdf/CHRG-114shrg59104628.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104628/pdf/CHRG-114shrg59104628.pdf)
+* [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104635/pdf/CHRG-114shrg59104635.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104629/pdf/CHRG-114shrg59104629.pdf)
+* [Office of Compliance](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104635/pdf/CHRG-114shrg59104635.pdf)
+* Open World Leadership Center
+* [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104635/pdf/CHRG-114shrg59104635.pdf)
+* [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104644/pdf/CHRG-114shrg59104644.pdf)
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104644/pdf/CHRG-114shrg59104644.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-114shrg59104644/pdf/CHRG-114shrg59104644.pdf)
+
+[Record of Hearings for the Fiscal Year 2016 Legislative Branch Appropriations Bill H.R. 2250](https://www.govinfo.gov/content/pkg/CHRG-114shrg93127/pdf/CHRG-114shrg93127.pdf) _including testimony of the:_ 
 * Architect of the Capitol
 * Congressional Budget Office
 * Government Accountability Office
 * Government Publishing Office
 * Library of Congress
 * Office of Compliance
-* Open World Leadership Center
 * Public Witnesses
-* Secretary of the Senate - _unable to locate_
+* Secretary of the Senate
 * Senate Sergeant at Arms and Doorkeeper
-* U.S. Capitol Police
+* U.S. Capitol Police 
 
 # 113th Congress, Second Session
 ## House
