@@ -24,7 +24,7 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 
 Part 2: [Fiscal Year 2018 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
 
 # 114th Congress, Second Session
 ## House
@@ -32,7 +32,7 @@ Part 1: [Justification of the Budget Estimates - LINK COMING SOON](link). _This 
 
 Part 2: [Fiscal Year 2017 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-114hhrg99994/pdf/CHRG-114hhrg99994.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
 
 # 114th Congress, First Session
 ## House
@@ -40,7 +40,7 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 
 Part 2: [Fiscal Year 2016 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-114hhrg94245/pdf/CHRG-114hhrg94245.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
 
 # 113th Congress, Second Session
 ## House
@@ -48,7 +48,7 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 
 Part 2: [Fiscal Year 2015 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg87540/pdf/CHRG-113hhrg87540.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
 
 # 113th Congress, First Session
 ## House
@@ -56,7 +56,7 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 
 Part 2: [Fiscal Year 2014 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
 
 # 112th Congress, Second Session
 ## House
@@ -64,4 +64,4 @@ Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandp
 
 Part 2: [Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-##Senate
+## Senate
