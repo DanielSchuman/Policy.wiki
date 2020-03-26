@@ -10,27 +10,76 @@ A hyperlinked report indicates that it was released to the public.
 
 [Report on the Increase Female Representation in the CVC and Capitol Ground](link), Due date: March 19, 2020. 
 
-[Report Name](link), reporting entity, Due date/turned in on. 
+[Study to choose locations for Indian Nation and Pueblo Flags in the Capitol Complex](link), Due date: April 18, 2020.  
 
-[Report Name](link), reporting entity, Due date/turned in on.
+[Accessibility of Capitol Tours Study](link), Due date: June 17, 2020. 
 
-[Report Name](link), reporting entity, Due date/turned in on.
 
-[Report Name](link), reporting entity, Due date/turned in on.
+**Chief Administrative Officer**
+[Study of Member and Committee Office Salaries](link), with the Office of Diversity and Inclusion, Due date: September 01, 2019.
 
-_italics_
-**bold**
-* bullet point list
-* bullet point list
+[Study on Congressional Staff Family and Medical Leave Policies](link), Due date: January 15, 2020. 
+
+[Study on Accessibility Services](link), Due date: June 20, 2020.
+
+[Congressional Staff Tuition Assistance Program](link),  Due date: June 17, 2020.
+
+
+**Clerk of the House**
+[Lobbyist Disclosure Unique Identifier](link), Due date: February 18, 2020
+
+[Immediate Roll Call Vote Availability](link), Due date: February 18, 2020
+
+
+**Congressional Research Service**
+[Study of CRS Unfilled Analyst Positions], Due date: March 19, 2020
+
+**Library of Congress**
+[LOC Primary Computing Facility Report], with the Librarian of Congress, Due date: January 19, 2020
+
+[Study of LOC's Outreach to Minority Serving Institutions], Due date: March 19, 2020
+
+**Sergeant at Arms**
+[Security Clearance Report], Dude date: March 1, 2020, and March 1, 2021. 
+
 
 ## [Senate Leg. Branch Appropriations Bill](https://www.appropriations.senate.gov/imo/media/doc/FY2020%20Legislative%20Branch%20Appropriations%20Act,%20Report%20116-124.pdf)
 
 **Architect of the Capitol**
-[](link), Due date:/turned in on.
+[OIG Report on Sexual Harassment](link), Due date: February 18, 2020.
 
-[Report Name](link), due date/turned in on.
+[Study to Choose Locations for Indian Tribe Flags in the Capitol Complex](link), Due date: April 18, 2020. 
 
-[Report Name](link),  due date/turned in on.
+[Accessbility of Capitol Tours Study](link),  Due date: June 17, 2020.
+
+**Congressional Budget Office**
+[Report on CBO Transpareny](link),  Due date: March 19, 2020.
+
+**Copyright Office**
+[Pathway Report on IT Modernization], Due date: January 19, 2020.
+
+**Congressional Research Service**
+[Senate Oral History Project], Due date: June 17, 2020.
+
+**Government Accountability Office-IG**
+[Good Accounting Obligation in Government Act], Due date: Report from each agency in FY2021.
+
+**Library of Congress**
+[Pathway Report on IT Modernization], Due date: January 19, 2020. 
+
+[Plan for the 'Meeting the Frontiers' Project], Due date: February 02, 2020.
+
+**Register of Copyrights**
+[Report Satellite Subsidy Expiration](link), Due date: June 17, 2020.
+
+**Senate Sergeant at Arms**
+[Report on Feasibility of Implementing an e-Signature Platform](link),  Due date: March 19, 2020. 
+
+[Updates on Unified the Communications Platform], Due date: Semi-annual updates
+
+**United States Capitol Police**
+[USCP Wellness Program Report], Due date: February 2, 2020. 
+
 
 ## [Joint Explanatory Statement](https://docs.house.gov/billsthisweek/20191216/BILLS-116HR1865SA-JES-DIVISION-E.pdf)
 
@@ -39,6 +88,12 @@ _italics_
 [Report Name](link), reporting entity, due date/turned in on.
 
 [Report Name](link), reporting entity, due date/turned in on.
+
+
+_italics_
+**bold**
+* bullet point list
+* bullet point list
 
 [Report Name](link), reporting entity, due date/turned in on.
 
