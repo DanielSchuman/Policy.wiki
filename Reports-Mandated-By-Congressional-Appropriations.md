@@ -6,6 +6,7 @@ A hyperlinked report indicates that it was released to the public.
 ## [House Leg. Branch Appropriations Bill](https://www.govinfo.gov/content/pkg/CRPT-116hrpt64/pdf/CRPT-116hrpt64.pdf)
 
 **Architect of the Capitol**
+
 [Cannon Building Costs](link), Due date: February 20, 2020, with quarterly reports thereafter.
 
 [Report on the Increase Female Representation in the CVC and Capitol Ground](link), Due date: March 19, 2020. 
@@ -16,6 +17,7 @@ A hyperlinked report indicates that it was released to the public.
 
 
 **Chief Administrative Officer**
+
 [Study of Member and Committee Office Salaries](link), with the Office of Diversity and Inclusion, Due date: September 01, 2019.
 
 [Study on Congressional Staff Family and Medical Leave Policies](link), Due date: January 15, 2020. 
@@ -26,26 +28,31 @@ A hyperlinked report indicates that it was released to the public.
 
 
 **Clerk of the House**
+
 [Lobbyist Disclosure Unique Identifier](link), Due date: February 18, 2020
 
 [Immediate Roll Call Vote Availability](link), Due date: February 18, 2020
 
 
 **Congressional Research Service**
+
 [Study of CRS Unfilled Analyst Positions](link), Due date: March 19, 2020
 
 **Library of Congress**
+
 [LOC Primary Computing Facility Report](link), with the Librarian of Congress, Due date: January 19, 2020
 
 [Study of LOC's Outreach to Minority Serving Institutions](link), Due date: March 19, 2020
 
 **Sergeant at Arms**
+
 [Security Clearance Report](link), Dude date: March 1, 2020, and March 1, 2021. 
 
 
 ## [Senate Leg. Branch Appropriations Bill](https://www.appropriations.senate.gov/imo/media/doc/FY2020%20Legislative%20Branch%20Appropriations%20Act,%20Report%20116-124.pdf)
 
 **Architect of the Capitol**
+
 [OIG Report on Sexual Harassment](link), Due date: February 18, 2020.
 
 [Study to Choose Locations for Indian Tribe Flags in the Capitol Complex](link), Due date: April 18, 2020. 
@@ -53,48 +60,60 @@ A hyperlinked report indicates that it was released to the public.
 [Accessbility of Capitol Tours Study](link),  Due date: June 17, 2020.
 
 **Congressional Budget Office**
+
 [Report on CBO Transpareny](link),  Due date: March 19, 2020.
 
 **Copyright Office**
+
 [Pathway Report on IT Modernization](link), Due date: January 19, 2020.
 
 **Congressional Research Service**
+
 [Senate Oral History Project](link), Due date: June 17, 2020.
 
 **Government Accountability Office-IG**
+
 [Good Accounting Obligation in Government Act](link), Due date: Report from each agency in FY2021.
 
 **Library of Congress**
+
 [Pathway Report on IT Modernization](link), Due date: January 19, 2020. 
 
 [Plan for the 'Meeting the Frontiers' Project](link), Due date: February 02, 2020.
 
 **Register of Copyrights**
+
 [Report Satellite Subsidy Expiration](link), Due date: June 17, 2020.
 
 **Senate Sergeant at Arms**
+
 [Report on Feasibility of Implementing an e-Signature Platform](link),  Due date: March 19, 2020. 
 
 [Updates on Unified the Communications Platform](link), Due date: Semi-annual updates
 
 **United States Capitol Police**
+
 [USCP Wellness Program Report](link), Due date: February 2, 2020. 
 
 
 ## [Joint Explanatory Statement](https://docs.house.gov/billsthisweek/20191216/BILLS-116HR1865SA-JES-DIVISION-E.pdf)
 
-[Report Name](link), reporting entity, due date/turned in on.
+**Architect of the Capitol**
 
-[Report Name](link), reporting entity, due date/turned in on.
+[Report on AOC Implementation of OIG's Report on Sexual Harassment Management Advisories](link), Due date: February 18, 2020. 
 
-[Report Name](link), reporting entity, due date/turned in on.
+[Plan and Cost Estimate of AOC Report on Senate Employee Child Care Center](link), Due date: March 31, 2020 to match the Senate Report. 
 
+[Report Describing Scope and Display Methods of Flags of Federally Recognized Indian Tribes](link), Due date: April 18, 2020.
 
-_italics_
-**bold**
-* bullet point list
-* bullet point list
+[Briefing and Report on Incorporating Technology into the Capitol Visitor Center](link), Due date: June 17, 2020. 
 
-[Report Name](link), reporting entity, due date/turned in on.
+[Annual Reports of Improved Coordination of Leg. Branch Data Centers](link), In consultation with CIO of AOC, Due date: Annually Beginning on January 30, 2021.
 
-[Report Name](link), reporting entity, due date/turned in on.
+**Leg. Branch Financial Managers Council**
+
+[Findings on Congressional Budget Justification Standardization](link), Due date: June 17, 2020. 
+
+**House Sargeant at Arms**
+
+[House Annunciator Project](link), Due Date: June 17, 2020. 
