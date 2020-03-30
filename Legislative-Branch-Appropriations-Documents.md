@@ -1,13 +1,16 @@
 This page consolidates Legislative Branch appropriations documents for Fiscal Years 2013-2020, such as budget requests and hearing records, in one place.
  
-# Fiscal Year 2021 -- 116th Congress, Second Session
+# Fiscal Year 2021 — 116th Congress, Second Session
 
-# Fiscal Year 2020 -- 116th Congress, First Session
+# Fiscal Year 2020 — 116th Congress, First Session
 ## Enacted Legislative Branch Appropriations Bill
 ### Regular Appropriations Bill
 Enacted Law: [FY2020 Further Consolidated Appropriations Act, P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text)
-Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E.
+
+Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E
+
 House Introduced Bill:[H.R.277](https://www.congress.gov/bill/116th-congress/house-bill/2779)
+
 Senate Introduced Bill:[S.2581](https://www.congress.gov/bill/116th-congress/senate-bill/2581)
 
 ### Bill Reports
