@@ -3,6 +3,25 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 # Fiscal Year 2021 -- 116th Congress, Second Session
 
 # Fiscal Year 2020 -- 116th Congress, First Session
+## Enacted Legislative Branch Appropriations Bill
+### Regular Appropriations Bill
+Enacted Law: [FY2020 Further Consolidated Appropriations Act, P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text)
+Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E.
+House Introduced Bill:[H.R.277](https://www.congress.gov/bill/116th-congress/house-bill/2779)
+Senate Introduced Bill:[S.2581](https://www.congress.gov/bill/116th-congress/senate-bill/2581)
+
+### Bill Reports
+House Report: [H. Rept. 116-64](https://www.congress.gov/116/crpt/hrpt64/CRPT-116hrpt64.pdf)
+Senate Report: [S. Rept. 116-124](https://www.congress.gov/116/crpt/srpt124/CRPT-116srpt124.pdf)
+Joint Explanatory Statement: [Division E](https://docs.house.gov/billsthisweek/20191216/BILLS-116HR1865SA-JES-DIVISION-E.pdf); [Full Text](https://www.govinfo.gov/content/pkg/CPRT-116HPRT38679/pdf/CPRT-116HPRT38679.pdf#page737)
+
+### Supplemental Appropriations
+Public Law [XX](link)
+Bill: [H.R. 1865](link) Div. E.
+House Report: [H. Rept. 116-64](link)
+Senate Report: [S. Rept. 116-124](link)
+Explanatory Statement:
+
 ## House
 Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
 
