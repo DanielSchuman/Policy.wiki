@@ -3,41 +3,15 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 # Fiscal Year 2021 — Second Session of the 116th Congress
 
 # Fiscal Year 2020 — First Session of the 116th Congress
-## Enacted Legislative Branch Appropriations Bill
-### Regular Appropriations Bill
-House Introduced Bill: [H.R.277](https://www.congress.gov/bill/116th-congress/house-bill/2779)
+## Requests & Deliberations
+### House
+* Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
 
-Senate Introduced Bill: [S.2581](https://www.congress.gov/bill/116th-congress/senate-bill/2581)
+* Part 2: [Fiscal Year 2020 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
-Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E
+* Subcommittee Print - _not available_
 
-Enacted Law: [FY2020 Further Consolidated Appropriations Act, P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text)
-
-#### Bill Reports
-House Report: [H. Rept. 116-64](https://www.congress.gov/116/crpt/hrpt64/CRPT-116hrpt64.pdf)
-
-Senate Report: [S. Rept. 116-124](https://www.congress.gov/116/crpt/srpt124/CRPT-116srpt124.pdf)
-
-Joint Explanatory Statement: [Leg. Branch Section here](https://docs.house.gov/billsthisweek/20191216/BILLS-116HR1865SA-JES-DIVISION-E.pdf) or [Full Text here](https://www.govinfo.gov/content/pkg/CPRT-116HPRT38679/pdf/CPRT-116HPRT38679.pdf#page737)
-
-### Continuing Resolutions & Supplemental Appropriations
-FY2020 Continuing Appropriations Resolution, [H.R. 4378, (P.L. 116-59)](https://www.congress.gov/116/plaws/publ59/PLAW-116publ59.pdf). Effective through November 21, 2019.
-
-Second FY2020 Continuing Appropriations Resolution, [H.R. 3055 (P.L. 116-69)](https://www.congress.gov/116/plaws/publ69/PLAW-116publ69.pdf). Enacted November 21, 2019; effective through December 20, 2019.
-
-
-Coronavirus Preparedness and Response Supplemental Appropriations Act, [H.R. 6074, (P.L. 116-123)](https://www.congress.gov/116/plaws/publ123/PLAW-116publ123.pdf), no division devoted to Leg. Branch specifically, enacted March 6, 2020. No Legislative Branch specific section.
-
-Second Coronavirus Supplemental Appropriations Act, [H.R. 6201 (P.L. 116-127)](https://www.congress.gov/bill/116th-congress/house-bill/6201), enacted March 18,2020. No Legislative Branch specific section.
-
-Third Coronavirus Supplemental Appropriations Act, [H.R. 748 (P.L. 116-136)](https://www.congress.gov/bill/116th-congress/house-bill/748), Division B, Title IX. Enacted March 27, 2020.
-
-## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
-
-Part 2: [Fiscal Year 2020 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
-
-## Senate
+### Senate
 Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
@@ -50,6 +24,34 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * Secretary of the Senate - _unable to locate_
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
+
+## Legislative Branch Appropriations Bill(s)
+### Regular Appropriations Bill
+* House Introduced Bill: [H.R.277](https://www.congress.gov/bill/116th-congress/house-bill/2779)
+
+* Senate Introduced Bill: [S.2581](https://www.congress.gov/bill/116th-congress/senate-bill/2581)
+
+* Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E
+
+* Enacted Law: [FY2020 Further Consolidated Appropriations Act, P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text)
+
+#### Bill Reports
+* House Report: [H. Rept. 116-64](https://www.congress.gov/116/crpt/hrpt64/CRPT-116hrpt64.pdf)
+
+* Senate Report: [S. Rept. 116-124](https://www.congress.gov/116/crpt/srpt124/CRPT-116srpt124.pdf)
+
+* Joint Explanatory Statement: [Leg. Branch Section here](https://docs.house.gov/billsthisweek/20191216/BILLS-116HR1865SA-JES-DIVISION-E.pdf) or [Full Text here](https://www.govinfo.gov/content/pkg/CPRT-116HPRT38679/pdf/CPRT-116HPRT38679.pdf#page737)
+
+### Continuing Resolutions & Supplemental Appropriations
+* FY2020 Continuing Appropriations Resolution, [H.R. 4378, (P.L. 116-59)](https://www.congress.gov/116/plaws/publ59/PLAW-116publ59.pdf). Effective through November 21, 2019.
+
+* Second FY2020 Continuing Appropriations Resolution, [H.R. 3055 (P.L. 116-69)](https://www.congress.gov/116/plaws/publ69/PLAW-116publ69.pdf). Enacted November 21, 2019; effective through December 20, 2019.
+
+* Coronavirus Preparedness and Response Supplemental Appropriations Act, [H.R. 6074, (P.L. 116-123)](https://www.congress.gov/116/plaws/publ123/PLAW-116publ123.pdf), no division devoted to Leg. Branch specifically, enacted March 6, 2020. No Legislative Branch specific section.
+
+* Second Coronavirus Supplemental Appropriations Act, [H.R. 6201 (P.L. 116-127)](https://www.congress.gov/bill/116th-congress/house-bill/6201), enacted March 18,2020. No Legislative Branch specific section.
+
+* Third Coronavirus Supplemental Appropriations Act, [H.R. 748 (P.L. 116-136)](https://www.congress.gov/bill/116th-congress/house-bill/748), Division B, Title IX. Enacted March 27, 2020.
 
 # Fiscal Year 2019 -- 115th Congress, Second Session
 ## House
