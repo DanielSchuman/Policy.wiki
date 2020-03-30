@@ -58,14 +58,17 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * Third Coronavirus Supplemental Appropriations Act, [H.R. 748 (P.L. 116-136)](https://www.congress.gov/bill/116th-congress/house-bill/748), Division B, Title IX. Enacted March 27, 2020.
 
 # Fiscal Year 2019 -- 115th Congress, Second Session
-## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+## Requests & Deliberations
+### House
+* Subcommittee Print - _not available_
 
-Part 2: [Fiscal Year 2019 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+* Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
 
- FY2019 Supplemental Appropriations Acts, H.R. 2157, H.R. 268, S. 1900, H.R. 3401. See entries on the Supplementals tab on the FY2019 Appropriations Status Table.
+* Part 2: [Fiscal Year 2019 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
+* Subcommittee Print - _not available_
+
 Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104823/pdf/CHRG-115shrg89104823.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
@@ -78,6 +81,35 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 * Secretary of the Senate - _unable to locate_
 * [Senate Sergeant at Arms](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
+
+## Legislative Branch Appropriations Bill(s)
+ FY2019 Supplemental Appropriations Acts, H.R. 2157, H.R. 268, S. 1900, H.R. 3401. See entries on the Supplementals tab on the FY2019 Appropriations Status Table.
+### Regular Appropriations Bill
+* House Introduced Bill: [H.R.5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
+
+* Senate Introduced Bill: [S.3071](https://www.congress.gov/bill/115th-congress/senate-bill/3071)
+
+* Final Bill: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, 2019 [H.R.5895](https://www.congress.gov/bill/115th-congress/house-bill/5895). 
+
+* Enacted Law: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, P.L. 115-244](https://www.congress.gov/115/plaws/publ244/PLAW-115publ244.pdf), Division B.
+
+#### Bill Reports
+* House Report: [H. Rept. 115-696](https://www.govinfo.gov/content/pkg/CRPT-115hrpt696/pdf/CRPT-115hrpt696.pdf).
+
+* Senate Report: [S. Rept. 115–274](https://www.govinfo.gov/content/pkg/CRPT-115srpt274/pdf/CRPT-115srpt274.pdf)
+
+* Conference Report:[H.R. 5895](https://www.congress.gov/115/crpt/hrpt929/CRPT-115hrpt929.pdf), Division B
+
+* [Joint Explanatory Statement](https://www.appropriations.senate.gov/imo/media/doc/Joint%20Explanatory%20Statement%20H.R.%205895.pdf)
+
+### Continuing Resolutions & Supplemental Appropriations
+#### Continuing Resolution(s)
+* 
+
+#### Supplemental(s)
+* FY2019 Additional Supplemental Appropriations for Disaster Relief Act (116th Congress), [H.R. 2157, Public Law 116-20](https://www.congress.gov/116/plaws/publ20/PLAW-116publ20.pdf), Title IX. Enacted June 6, 2019.
+
+* Introduced in the House: FY2019 Supplemental Appropriations Act (116th Congress), [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), Title VIII
 
 # Fiscal Year 2018 -- 115th Congress, First Session
 ## House
