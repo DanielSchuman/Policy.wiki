@@ -83,7 +83,6 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
 
 ## Legislative Branch Appropriations Bill(s)
- FY2019 Supplemental Appropriations Acts, H.R. 2157, H.R. 268, S. 1900, H.R. 3401. See entries on the Supplementals tab on the FY2019 Appropriations Status Table.
 ### Regular Appropriations Bill
 * House Introduced Bill: [H.R.5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
 
@@ -98,7 +97,7 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 
 * Senate Report: [S. Rept. 115–274](https://www.govinfo.gov/content/pkg/CRPT-115srpt274/pdf/CRPT-115srpt274.pdf)
 
-* Conference Report:[H.R. 5895](https://www.congress.gov/115/crpt/hrpt929/CRPT-115hrpt929.pdf), Division B
+* Conference Report: [H.R. 5895](https://www.congress.gov/115/crpt/hrpt929/CRPT-115hrpt929.pdf), Division B
 
 * [Joint Explanatory Statement](https://www.appropriations.senate.gov/imo/media/doc/Joint%20Explanatory%20Statement%20H.R.%205895.pdf)
 
