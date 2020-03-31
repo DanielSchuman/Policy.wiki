@@ -5,27 +5,27 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 # Fiscal Year 2020 — First Session of the 116th Congress
 ## Requests & Deliberations
 ### House
-* Subcommittee Print - _not available_
+Subcommittee Print - _not available_
 
-* Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf)
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf)
 
-* Part II: [Record of the Fiscal Year 2020 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf).
+Part II: [Record of the Fiscal Year 2020 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf).
 
 ### Senate
-* Subcommittee Print - _not available_
+Subcommittee Print - _not available_
 
-* Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
-** [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
-** [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
-** [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
-** [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
-** [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
-** [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)_(formerly the Office of Compliance)_
-** [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
-** [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
-** Secretary of the Senate - _unable to locate_
-** [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
-** [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
+Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
+* [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
+* [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
+* [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
+* [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
+* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)_(formerly the Office of Compliance)_
+* [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+* Secretary of the Senate - _unable to locate_
+* [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
+* [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 
 ## Legislative Branch Appropriations Bill(s)
 ### Regular Appropriations
@@ -62,16 +62,16 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 # Fiscal Year 2019 -- 115th Congress, Second Session
 ## Requests & Deliberations
 ### House
-* Subcommittee Print - _not available_
+Subcommittee Print - _not available_
 
-* Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_2.pdf)
 
-* Part 2: [Fiscal Year 2019 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+* Part II: [Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf).
 
 ## Senate
-* Subcommittee Print - _not available_
+Subcommittee Print - _not available_
 
-Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
+Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearings for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104823/pdf/CHRG-115shrg89104823.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
@@ -86,16 +86,16 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 
 ## Legislative Branch Appropriations Bill(s)
 ### Regular Appropriations Bill
-* House Introduced Bill: [H.R.5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
+* Introduced in the House: [H.R.5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
 
-* Senate Introduced Bill: [S.3071](https://www.congress.gov/bill/115th-congress/senate-bill/3071)
+* Introduced in the Senate: [S.3071](https://www.congress.gov/bill/115th-congress/senate-bill/3071)
 
-* Final Bill: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, 2019 [H.R.5895](https://www.congress.gov/bill/115th-congress/house-bill/5895). 
+* Final Bill: [H.R.5895](https://www.congress.gov/bill/115th-congress/house-bill/5895) 
 
-* Enacted Law: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act, P.L. 115-244](https://www.congress.gov/115/plaws/publ244/PLAW-115publ244.pdf), Division B.
+* Enacted Law: [P.L. 115-244](https://www.congress.gov/115/plaws/publ244/PLAW-115publ244.pdf), Division B: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act.
 
 #### Bill Reports
-* House Report: [H. Rept. 115-696](https://www.govinfo.gov/content/pkg/CRPT-115hrpt696/pdf/CRPT-115hrpt696.pdf).
+* House Report: [H. Rept. 115-696](https://www.govinfo.gov/content/pkg/CRPT-115hrpt696/pdf/CRPT-115hrpt696.pdf)
 
 * Senate Report: [S. Rept. 115–274](https://www.govinfo.gov/content/pkg/CRPT-115srpt274/pdf/CRPT-115srpt274.pdf)
 
@@ -105,21 +105,26 @@ Fiscal Year 2019 Legislative Branch Appropriations Requests for the:
 
 ### Continuing Resolutions & Supplemental Appropriations
 #### Continuing Resolution(s)
-* 
+_None_
 
 #### Supplemental(s)
-* FY2019 Additional Supplemental Appropriations for Disaster Relief Act (116th Congress), [H.R. 2157, Public Law 116-20](https://www.congress.gov/116/plaws/publ20/PLAW-116publ20.pdf), Title IX. Enacted June 6, 2019.
+* [P.L. 116-20](https://www.congress.gov/116/plaws/publ20/PLAW-116publ20.pdf), Title IX: FY2019 Additional Supplemental Appropriations for Disaster Relief Act (116th Congress), H.R. 2157. Enacted June 6, 2019.
 
-* Introduced in the House: FY2019 Supplemental Appropriations Act (116th Congress), [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), Title VIII
+* Introduced in the House: [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), FY2019 Supplemental Appropriations Act (116th Congress 
 
 # Fiscal Year 2018 -- 115th Congress, First Session
-## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+## Requests & Deliberations
+### House
+Subcommittee Print - _not available_
 
-Part 2: [Fiscal Year 2018 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_1.pdf)
 
-## Senate
-Fiscal Year 2018 Legislative Branch Appropriations Requests for the:
+* Part II: [Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf).
+
+### Senate
+Subcommittee Print - _not available_
+
+Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearings for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104769/pdf/CHRG-115shrg79104769.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
@@ -131,6 +136,42 @@ Fiscal Year 2018 Legislative Branch Appropriations Requests for the:
 * [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
+
+## Legislative Branch Appropriations Bill(s)
+### Regular Appropriations
+* Introduced in the House: [H.R. 3162](https://www.congress.gov/bill/115th-congress/house-bill/3162)
+
+* Introduced in the Senate: [S. 1648](https://www.congress.gov/bill/115th-congress/senate-bill/1648)
+
+* Final Bill: [H.R. 1625](https://www.congress.gov/bill/115th-congress/house-bill/1625)
+
+* Enacted Law: [P.L. 115–141](https://www.congress.gov/115/plaws/publ141/PLAW-115publ141.pdf), Consolidated Appropriations Act, 2018
+
+#### Bill Reports
+* House Report: [H. Rept. 115-199](https://www.govinfo.gov/content/pkg/CRPT-115hrpt199/pdf/CRPT-115hrpt199.pdf)
+
+* Senate Report: [S. Rept. 115-137](https://www.govinfo.gov/content/pkg/CRPT-115srpt137/pdf/CRPT-115srpt137.pdf)
+
+* Conference Report: _not available_
+
+* Joint Explanatory Statement: [Division I](https://www.congress.gov/crec/2018/03/22/CREC-2018-03-22-bk3.pdf#page88)
+
+### Continuing Resolutions & Supplemental Appropriations
+#### Continuing Resolution(s)
+* [P. L. 115-56](https://www.govinfo.gov/content/pkg/PLAW-115publ56/pdf/PLAW-115publ56.pdf): Continuing Appropriations Act,
+2018 and Supplemental Appropriations for Disaster Relief Requirements Act, 2017 (H.R. 601). Enacted September 8, 2017; effective through December 8, 2017.
+
+* [P. L. 115-90](https://www.govinfo.gov/content/pkg/PLAW-115publ90/pdf/PLAW-115publ90.pdf): Second Continuing Appropriations Act,
+2018 (H.J. Res. 123). Enacted December 8, 2017; effective through December 22, 2017.
+
+* [P. L. 115-96](https://www.govinfo.gov/content/pkg/PLAW-115publ96/pdf/PLAW-115publ96.pdf): Third Continuing Appropriations Fiscal Year 2018 (H.R. 1370). Enacted December 22, 2017; effective through January 19, 2018.
+
+* [P. L. 115-120](https://www.congress.gov/115/plaws/publ120/PLAW-115publ120.pdf): Fourth Continuing Appropriations Fiscal Year 2018 (H.R. 195). Enacted January 22, 2018; effective through February 8, 2018.
+
+* [P. L. 115-123](https://www.congress.gov/115/plaws/publ123/PLAW-115publ123.pdf): Bipartisan Budget Act of 2018 (H.R. 1892), Enacted February 9, 2018; effective through March 23, 2018.
+
+#### Supplemental Appropriations
+* [P. L. 115-123](https://www.congress.gov/115/plaws/publ123/PLAW-115publ123.pdf): Further Additional Supplemental Appropriations for Disaster Relief Requirements Act (H.R. 1892), Enacted February 9, 2018; effective through March 23, 2018.
 
 # Fiscal Year 2017 -- 114th Congress, Second Session
 ## House
@@ -151,6 +192,30 @@ Fiscal Year 2017 Legislative Branch Appropriations Requests for the:
 * [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104667/pdf/CHRG-114shrg69104667.pdf)
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104675/pdf/CHRG-114shrg69104675.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-114shrg69104675/pdf/CHRG-114shrg69104675.pdf)
+
+## Legislative Branch Appropriations Bill(s)
+### Regular Appropriations
+* Introduced in the House: [H.R.]()
+
+* Introduced in the Senate: [S.]()
+
+* Final Bill: [H.R. ]()
+
+* Enacted Law: [P.L. ]()Appropriations Act
+
+#### Bill Reports
+* House Report: [H. Rept. ]()
+
+* Senate Report: [S. Rept. ]()
+
+* Conference Report:
+
+* [Joint Explanatory Statement]()
+
+### Continuing Resolutions & Supplemental Appropriations
+#### Continuing Resolution(s)
+
+#### Supplemental Appropriations
 
 # Fiscal Year 2016 -- 114th Congress, First Session
 ## House
@@ -184,6 +249,30 @@ Fiscal Year 2016 Legislative Branch Appropriations Requests for the:
 * Senate Sergeant at Arms and Doorkeeper
 * U.S. Capitol Police 
 
+## Legislative Branch Appropriations Bill(s)
+### Regular Appropriations
+* Introduced in the House: [H.R.]()
+
+* Introduced in the Senate: [S.]()
+
+* Final Bill: [H.R. ]()
+
+* Enacted Law: [P.L. ]()Appropriations Act
+
+#### Bill Reports
+* House Report: [H. Rept. ]()
+
+* Senate Report: [S. Rept. ]()
+
+* Conference Report:
+
+* [Joint Explanatory Statement]()
+
+### Continuing Resolutions & Supplemental Appropriations
+#### Continuing Resolution(s)
+
+#### Supplemental Appropriations
+
 # Fiscal Year 2015 -- 113th Congress, Second Session
 ## House
 Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
@@ -203,6 +292,30 @@ Fiscal Year 2015 Legislative Branch Appropriations Requests for the:
 * [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104582/pdf/CHRG-113shrg49104582.pdf)
+
+## Legislative Branch Appropriations Bill(s)
+### Regular Appropriations
+* Introduced in the House: [H.R.]()
+
+* Introduced in the Senate: [S.]()
+
+* Final Bill: [H.R. ]()
+
+* Enacted Law: [P.L. ]()Appropriations Act
+
+#### Bill Reports
+* House Report: [H. Rept. ]()
+
+* Senate Report: [S. Rept. ]()
+
+* Conference Report:
+
+* [Joint Explanatory Statement]()
+
+### Continuing Resolutions & Supplemental Appropriations
+#### Continuing Resolution(s)
+
+#### Supplemental Appropriations
 
 # Fiscal Year 2014 -- 113th Congress, First Session
 ## House
