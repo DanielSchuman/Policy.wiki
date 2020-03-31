@@ -294,12 +294,16 @@ Record of the Fiscal Year 2016 Legislative Branch Appropriations Requests Hearin
 
 # Fiscal Year 2015 -- 113th Congress, Second Session
 ## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Subcommittee Print - _Not Available_
 
-Part 2: [Fiscal Year 2015 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg87540/pdf/CHRG-113hhrg87540.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_2.pdf)
+
+Part II: [Record of the Fiscal Year 2015 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-113hhrg87540/pdf/CHRG-113hhrg87540.pdf)
 
 ## Senate
-Fiscal Year 2015 Legislative Branch Appropriations Requests for the:
+Subcommittee Print - _Not Available_
+
+Record of the Fiscal Year 2015 Legislative Branch Appropriations Requests Hearings for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104578/pdf/CHRG-113shrg49104578.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104583/pdf/CHRG-113shrg49104583.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg49104583/pdf/CHRG-113shrg49104583.pdf)
@@ -314,35 +318,49 @@ Fiscal Year 2015 Legislative Branch Appropriations Requests for the:
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House: [H.R.]()
+* Introduced in the House: [H.R. 4487](https://www.congress.gov/bill/113th-congress/house-bill/4487)
 
-* Introduced in the Senate: [S.]()
+* Introduced in the Senate: _None_
 
-* Final Bill: [H.R. ]()
+* Final Bill: [H.R. 83](https://www.congress.gov/bill/113th-congress/house-bill/83)
 
-* Enacted Law: [P.L. ]()Appropriations Act
+* Enacted Law: [P.L. 113-235](https://www.govinfo.gov/content/pkg/PLAW-113publ235/pdf/PLAW-113publ235.pdf), Consolidated and Further Appropriations Act of 2015, Division H. Enacted December 16, 2014.
 
 #### Bill Reports
-* House Report: [H. Rept. ]()
+* House Report: [H. Rept. 113-417](https://www.govinfo.gov/content/pkg/CRPT-113hrpt417/pdf/CRPT-113hrpt417.pdf)
 
-* Senate Report: [S. Rept. ]()
+* Senate Report: [S. Rept. 113-196](https://www.govinfo.gov/content/pkg/CRPT-113srpt196/pdf/CRPT-113srpt196.pdf)
 
-* Conference Report:
+* Conference Report: _Not Available_
 
-* [Joint Explanatory Statement]()
+* Joint Explanatory Statement: [Division H](https://www.govinfo.gov/content/pkg/CREC-2014-12-11/pdf/CREC-2014-12-11-house-bk2.pdf#page=600)
 
 #### Continuing Resolution(s)
+* [P. L. 114-3](https://www.govinfo.gov/content/pkg/PLAW-114publ3/pdf/PLAW-114publ3.pdf): FY2015 Further Continuing Resolution Act (H.R. 33), Enacted February 27, 2015; effective through March 6, 2015.
+
+* [P. L. 113-235](https://www.govinfo.gov/content/pkg/PLAW-113publ235/pdf/PLAW-113publ235.pdf): Consolidated and Further Continuing Appropriations Act of 2015 (H.R. 83), Enacted December 16, 2014; effective through February 27, 2015.
+
+* [P. L. 113-203](https://www.govinfo.gov/content/pkg/PLAW-113publ203/pdf/PLAW-113publ203.pdf): Continuing Appropriations Resolution FY2015 (H.J.Res. 131), Enacted December 13, 2014; effective through December 17, 2014.
+
+* [P. L. 113-202](https://www.govinfo.gov/content/pkg/PLAW-113publ202/pdf/PLAW-113publ202.pdf): Continuing Appropriations Resolution FY2015 (H.J.Res. 130), Enacted December 12, 2014; effective through December 13, 2014.
+
+* [P. L. 113-164](https://www.govinfo.gov/content/pkg/PLAW-113publ164/pdf/PLAW-113publ164.pdf): Continuing Appropriations Resolution FY2015 (H.J.Res. 124), Enacted September 19, 2014; effective through December 11, 2014.
 
 #### Supplemental Appropriations
+_None_
 
 # Fiscal Year 2014 -- 113th Congress, First Session
 ## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Subcommittee Print - _Not Available_
 
-Part 2: [Fiscal Year 2014 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+
+Part II: [Record of the Fiscal Year 2014 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
-Fiscal Year 2014 Legislative Branch Appropriations Requests for the:
+Subcommittee Print - _Not Available_
+
+Record of the Fiscal Year 2014 Legislative Branch Appropriations Requests Hearings for the:
 * [Architect of the Capitol](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104538/pdf/CHRG-113shrg39104538.pdf)
 * [Congressional Budget Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104537/pdf/CHRG-113shrg39104537.pdf)
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-113shrg39104537/pdf/CHRG-113shrg39104537.pdf)
@@ -357,35 +375,43 @@ Fiscal Year 2014 Legislative Branch Appropriations Requests for the:
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House: [H.R.]()
+* Introduced in the House: [H.R. 2792](https://www.congress.gov/bill/113th-congress/house-bill/2792)
 
-* Introduced in the Senate: [S.]()
+* Introduced in the Senate: [S. 1283](https://www.congress.gov/bill/113th-congress/senate-bill/1283)
 
-* Final Bill: [H.R. ]()
+* Final Bill: [H.R. 3547](https://www.congress.gov/bill/113th-congress/house-bill/3547)
 
-* Enacted Law: [P.L. ]()Appropriations Act
+* Enacted Law: [P.L. 113-76](https://www.govinfo.gov/content/pkg/PLAW-113publ76/pdf/PLAW-113publ76.pdf), Division I of the Consolidated Appropriations Act, 2014. Enacted January 17, 2014.
 
 #### Bill Reports
-* House Report: [H. Rept. ]()
+* House Report: [H. Rept. 113-173](https://www.govinfo.gov/content/pkg/CRPT-113hrpt173/pdf/CRPT-113hrpt173.pdf)
 
-* Senate Report: [S. Rept. ]()
+* Senate Report: [S. Rept. 113-70](https://www.govinfo.gov/content/pkg/CRPT-113srpt70/pdf/CRPT-113srpt70.pdf)
 
-* Conference Report:
+* Conference Report: _Not Available_
 
-* [Joint Explanatory Statement]()
+* Joint Explanatory Statement: [Division I](https://www.govinfo.gov/content/pkg/CREC-2014-01-15/pdf/CREC-2014-01-15-bk2.pdf#page=645)
 
 #### Continuing Resolution(s)
+* [P. L. 113-73](https://www.govinfo.gov/content/pkg/PLAW-113publ73/pdf/PLAW-113publ73.pdf): FY2014 Continuing Resolution (H.J.Res. 106), Enacted January 15, 2014; effective through January 18, 2014.
+
+* [P. L. 113-46](https://www.govinfo.gov/content/pkg/PLAW-113publ46/pdf/PLAW-113publ46.pdf): Continuing Appropriations Act, 2014 (H.R. 2775), Enacted October 17, 2013; effective through January 15, 2014.
 
 #### Supplemental Appropriations
+_Not Applicable_
 
 # Fiscal Year 2013 -- 112th Congress, Second Session
 ## House
-Part 1: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_112_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Subcommittee Print - _Not Available_
 
-Part 2: [Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_112_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+
+Part II: [Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
 
 ## Senate
-[Record of Fiscal Year 2013 Legislative Branch Appropriations Requests](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf) _(including written responses to questions for the record) of the:_ 
+Subcommittee Print - _Not Available_
+
+[Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf) of the:_ 
 * Architect of the Capitol (except House items)
 * Congressional Budget Office
 * Government Accountability Office
@@ -404,25 +430,31 @@ Part 2: [Fiscal Year 2013 Legislative Branch Appropriations Requests](https://ww
 * Office of Compliance
 * U.S. Senate (Office of the Secretary & Sergeant at Arms and Doorkeeper)
 * United States Capitol Police
+
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House: [H.R.]()
+* Introduced in the House: [H.R. 5882](https://www.congress.gov/bill/112th-congress/house-bill/5882)
 
-* Introduced in the Senate: [S.]()
+* Introduced in the Senate: _None_
 
-* Final Bill: [H.R. ]()
+* Final Bill: [H.R. 933](https://www.congress.gov/bill/113th-congress/house-bill/933)
 
-* Enacted Law: [P.L. ]()Appropriations Act
+* Enacted Law: [P.L. 113-6](https://www.govinfo.gov/content/pkg/PLAW-113publ6/pdf/PLAW-113publ6.pdf), Division F of the Consolidated and Further Continuing Appropriations Act, 2013. Enacted March 26, 2013.
 
 #### Bill Reports
-* House Report: [H. Rept. ]()
+* House Report: [H. Rept. 112-511](https://www.govinfo.gov/content/pkg/CRPT-112hrpt511/pdf/CRPT-112hrpt511.pdf)
 
-* Senate Report: [S. Rept. ]()
+* Senate Report: [S. Rept. 112-197](https://www.govinfo.gov/content/pkg/CRPT-112srpt197/pdf/CRPT-112srpt197.pdf)
 
-* Conference Report:
+* Conference Report: _Not Available_
 
-* [Joint Explanatory Statement]()
+* Joint Explanatory Statement: Chambers issued explanatory statements separately this year. Here's the [House Version](https://www.congress.gov/congressional-record/2013/03/06/house-section/article/H997-3), and here is the [Senate version](https://www.congress.gov/congressional-record/2013/03/11/senate-section/article/S1287-1).
 
 #### Continuing Resolution(s)
+* [P. L. 113-6](https://www.govinfo.gov/content/pkg/PLAW-113publ6/pdf/PLAW-113publ6.pdf): Consolidated and Further Continuing Appropriations Act, 2013 (H.R. 933), Enacted March 26, 2013; effective through September 30, 2013.
+
+* [P. L. 112-175](https://www.govinfo.gov/content/pkg/PLAW-112publ175/pdf/PLAW-112publ175.pdf): Continuing
+Appropriations Resolution, 2013. (H.J.Res. 117), Enacted September 28, 2012; effective through March 27, 2013.
 
 #### Supplemental Appropriations
+_Not Applicable_
