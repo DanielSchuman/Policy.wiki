@@ -113,7 +113,7 @@ _None_
 # Fiscal Year 2018 -- 115th Congress, First Session
 ## Requests & Deliberations
 ### House
-Subcommittee Print - _not available_
+Subcommittee [Print](https://s3.amazonaws.com/demandprogress/documents/FY2018_Legislative_Branch_Committee_Print.pdf)
 
 Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_1.pdf)
 
