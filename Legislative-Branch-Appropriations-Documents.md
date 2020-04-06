@@ -117,7 +117,7 @@ Subcommittee [Print](https://s3.amazonaws.com/demandprogress/documents/FY2018_Le
 
 Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_1.pdf)
 
-Part II: [Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf).
+Part II: [Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg26276/pdf/CHRG-115hhrg26276.pdf)
 
 ### Senate
 Subcommittee Print - _not available_
@@ -128,7 +128,7 @@ Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearin
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104770/pdf/CHRG-115shrg79104770.pdf)
 * [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
 * [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104769/pdf/CHRG-115shrg79104769.pdf)
-* Office of Congressional Workplace Rights _(formerly the Office of Compliance)_ - _unable to locate_
+* Office of Congressional Workplace Rights (formerly the Office of Compliance) - _unable to locate_
 * Open World Leadership Center - _unable to locate_
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
 * [Secretary of the Senate](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104768/pdf/CHRG-115shrg79104768.pdf)
@@ -174,9 +174,9 @@ Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearin
 ## House
 Subcommittee Print - _not available_
 
-Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_114_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_114_2.pdf)
 
-Part II: [Record of the Fiscal Year 2017 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-114hhrg99994/pdf/CHRG-114hhrg99994.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part II: [Record of the Fiscal Year 2017 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-114hhrg99994/pdf/CHRG-114hhrg99994.pdf)
 
 ## Senate
 Subcommittee Print - _not available_
@@ -212,9 +212,7 @@ Act, 2017 (H.R. 244). Enacted May 5, 2017.
 
 * Conference Report: _not available_
 
-* Joint Explanatory Statement: [Division I](https://www.congress.gov/crec/2017/05/03/CREC-2017-05-03-bk3.pdf#page=83)
-
-* [Committee Print](https://www.govinfo.gov/content/pkg/CPRT-115HPRT25289/pdf/CPRT-115HPRT25289.pdf) of the House Committee on Appropriations for the 2017 Consolidated Appropriations Act.
+* Joint Explanatory Statement: [Division I](https://www.congress.gov/crec/2017/05/03/CREC-2017-05-03-bk3.pdf#page=83); [House version](https://www.govinfo.gov/content/pkg/CPRT-115HPRT25289/pdf/CPRT-115HPRT25289.pdf)
 
 #### Continuing Resolution(s)
 * [P. L. 114-223](https://www.govinfo.gov/content/pkg/PLAW-114publ223/pdf/PLAW-114publ223.pdf): Continuing Appropriations and
@@ -353,9 +351,9 @@ _None_
 ## House
 Subcommittee Print - _Not Available_
 
-Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_1.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_113_1.pdf)
 
-Part II: [Record of the Fiscal Year 2014 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part II: [Record of the Fiscal Year 2014 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-113hhrg81322/pdf/CHRG-113hhrg81322.pdf)
 
 ## Senate
 Subcommittee Print - _Not Available_
@@ -404,14 +402,14 @@ _Not Applicable_
 ## House
 Subcommittee Print - _Not Available_
 
-Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_112_2.pdf). _This document contains the plain language budget requests submitted to the Subcommittee_.
+Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_112_2.pdf)
 
-Part II: [Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf). _This document is the record of proceedings and includes written responses to questions for the record_.
+Part II: [Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf)
 
 ## Senate
 Subcommittee Print - _Not Available_
 
-[Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf) of the:_ 
+[Record of the Fiscal Year 2013 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-112hhrg73545/pdf/CHRG-112hhrg73545.pdf) of the: 
 * Architect of the Capitol (except House items)
 * Congressional Budget Office
 * Government Accountability Office
@@ -421,7 +419,7 @@ Subcommittee Print - _Not Available_
 * U.S. Senate (Office of the Secretary & Sergeant at Arms and Doorkeeper)
 * United States Capitol Police
 
-[Record of Hearings for the Fiscal Year 2013 Legislative Branch Appropriations Bill H.R. 5882](https://www.govinfo.gov/content/pkg/CHRG-112shrg72334/pdf/CHRG-112shrg72334.pdf) _including testimony of the:_ 
+[Record of Hearings for the Fiscal Year 2013 Legislative Branch Appropriations Bill H.R. 5882](https://www.govinfo.gov/content/pkg/CHRG-112shrg72334/pdf/CHRG-112shrg72334.pdf) including testimony of the: 
 * Architect of the Capitol (except House items)
 * Congressional Budget Office
 * Government Accountability Office
