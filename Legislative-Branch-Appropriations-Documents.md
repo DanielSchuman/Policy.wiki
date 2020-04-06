@@ -9,7 +9,7 @@ Subcommittee Print - _not available_
 
 Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf)
 
-Part II: [Record of the Fiscal Year 2020 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf).
+Part II: [Record of the Fiscal Year 2020 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf)
 
 ### Senate
 Subcommittee Print - _not available_
@@ -20,7 +20,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104855/pdf/CHRG-116shrg89104855.pdf)
 * [Government Publishing Office](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104854/pdf/CHRG-116shrg89104854.pdf)
-* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)_(formerly the Office of Compliance)_
+* [Office of Congressional Workplace Rights](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf) (formerly the Office of Compliance)
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
 * Secretary of the Senate - _unable to locate_
@@ -35,7 +35,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 
 * Final Bill: [H.R. 1865](https://www.congress.gov/bill/116th-congress/house-bill/1865) Div. E
 
-* Enacted Law: [P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text)FY2020 Further Consolidated Appropriations Act
+* Enacted Law: [P.L. 116-94](https://www.congress.gov/bill/116th-congress/house-bill/1865/text) FY2020 Further Consolidated Appropriations Act
 
 #### Bill Reports
 * House Report: [H. Rept. 116-64](https://www.congress.gov/116/crpt/hrpt64/CRPT-116hrpt64.pdf)
@@ -54,7 +54,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 #### Supplemental(s)
 * [P.L. 116-123](https://www.congress.gov/116/plaws/publ123/PLAW-116publ123.pdf), Coronavirus Preparedness and Response Supplemental Appropriations Act, H.R. 6074. Enacted March 6, 2020.
 
-* [P.L. 116-127](https://www.congress.gov/bill/116th-congress/house-bill/6201), Second Coronavirus Supplemental Appropriations Act, H.R. 6201. Enacted March 18,2020.
+* [P.L. 116-127](https://www.congress.gov/bill/116th-congress/house-bill/6201), Second Coronavirus Supplemental Appropriations Act, H.R. 6201. Enacted March 18, 2020.
 
 * [P.L. 116-136](https://www.congress.gov/bill/116th-congress/house-bill/748), Division B, Title IX: Third Coronavirus Supplemental Appropriations Act, H.R. 748. Enacted March 27, 2020.
 
@@ -65,7 +65,7 @@ Subcommittee Print - _not available_
 
 Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_115_2.pdf)
 
-Part II: [Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf).
+Part II: [Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-115hhrg30357/pdf/CHRG-115hhrg30357.pdf)
 
 ## Senate
 Subcommittee Print - _not available_
@@ -76,7 +76,7 @@ Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearin
 * [Government Accountability Office](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104822/pdf/CHRG-115shrg89104822.pdf)
 * Government Publishing Office - _unable to locate_
 * [Library of Congress](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104823/pdf/CHRG-115shrg89104823.pdf)
-* Office of Congressional Workplace Rights _(formerly the Office of Compliance)_ - _unable to locate_
+* Office of Congressional Workplace Rights (formerly the Office of Compliance) - _unable to locate_
 * [Open World Leadership Center](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 * [Public Witnesses](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 * Secretary of the Senate - _unable to locate_
@@ -85,13 +85,13 @@ Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearin
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations Bill
-* Introduced in the House: [H.R.5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
+* Introduced in the House: [H.R. 5894](https://www.congress.gov/bill/115th-congress/house-bill/5894)
 
 * Introduced in the Senate: [S.3071](https://www.congress.gov/bill/115th-congress/senate-bill/3071)
 
-* Final Bill: [H.R.5895](https://www.congress.gov/bill/115th-congress/house-bill/5895) 
+* Final Bill: [H.R. 5895](https://www.congress.gov/bill/115th-congress/house-bill/5895) 
 
-* Enacted Law: [P.L. 115-244](https://www.congress.gov/115/plaws/publ244/PLAW-115publ244.pdf), Division B: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act.
+* Enacted Law: [P.L. 115-244](https://www.congress.gov/115/plaws/publ244/PLAW-115publ244.pdf), Division B: Energy and Water, Legislative Branch, and Military Construction and Veterans Affairs Appropriations Act
 
 #### Bill Reports
 * House Report: [H. Rept. 115-696](https://www.govinfo.gov/content/pkg/CRPT-115hrpt696/pdf/CRPT-115hrpt696.pdf)
@@ -108,7 +108,7 @@ _None_
 #### Supplemental(s)
 * [P.L. 116-20](https://www.congress.gov/116/plaws/publ20/PLAW-116publ20.pdf), Title IX: FY2019 Additional Supplemental Appropriations for Disaster Relief Act (116th Congress), H.R. 2157. Enacted June 6, 2019.
 
-* Introduced in the House: [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), FY2019 Supplemental Appropriations Act (116th Congress 
+* Introduced in the House: [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), FY 2019 Supplemental Appropriations Act
 
 # Fiscal Year 2018 -- 115th Congress, First Session
 ## Requests & Deliberations
