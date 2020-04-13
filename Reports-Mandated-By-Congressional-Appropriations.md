@@ -7,7 +7,7 @@ The passage of the FY2020 Legislative Branch Appropriations bill requires entiti
 
 Report on Cannon Building Costs, Due date: February 20, 2020, with quarterly reports thereafter.
 
-Report on the Increase Female Representation in the CVC and Capitol Ground, Due date: March 19, 2020. 
+Report on the Increase Female Representation in the CVC and Capitol Grounds, Due date: March 19, 2020. 
 
 Study to choose locations for Indian Nation and Pueblo Flags in the Capitol Complex, Due date: April 18, 2020.  
 
