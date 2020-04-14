@@ -1,5 +1,7 @@
 # Introduction
-The Legislative Branch includes the House of Representatives, the Senate and support agencies like the Architect of the Capitol (AOC), US Capitol Police (USCP), Government Publishing Office (GPO), Library of Congress (LOC) and others.  For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. In 2009 the House started publishing statements online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. Federal law requires the USCP and AOC to submit a Statement of Disbursements to the House Clerk, but these documents are not always publicly available. The following provides background and resources regarding these publications. None of these documents take advantage of spreadsheets, instead publishing the tables as a large PDF file which makes analyzing this information time consuming and difficult.
+The Legislative Branch includes the House of Representatives, the Senate and support agencies like the Architect of the Capitol (AOC), US Capitol Police (USCP), Government Publishing Office (GPO), Library of Congress (LOC) and others.  For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. In 2009 the House started publishing statements online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. Federal law requires the USCP and AOC to submit a Statement of Disbursements to the House Clerk, but these documents are not always publicly available. 
+
+The following provides background and resources regarding these publications. None of these documents take advantage of spreadsheets, instead publishing the tables as a large PDF file which makes analyzing this information time consuming and difficult.
 
 [page in process of being restructured and updated - April 14, 2020]
 
@@ -57,7 +59,15 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 
 ## Primary Sources for Statement of Disbursements
 
+These are filed with the House but not available there.  Some prior years can be found at govinfo.gov but there is no consistent source for these statements.
+
+[STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD OCTOBER 1, 2017 THROUGH MARCH 31, 2018](https://www.govinfo.gov/content/pkg/CDOC-115hdoc126/pdf/CDOC-115hdoc126.pdf)
+
 ## Legislative Authorization
+[2 U.S. Code § 1910](https://www.law.cornell.edu/uscode/text/2/1910). **Report of disbursements**
+(a) In general
+Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
+
 
 # Possible Types of Disbursement Stories
 
