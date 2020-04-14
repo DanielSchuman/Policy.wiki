@@ -46,7 +46,20 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 > shall issue each report required under this section in electronic form; and `(3) may issue each report required
 > under this section in other forms at the discretion of the Secretary of the Senate.'.
 
-## Possible Types of Disbursement Stories
+# Architect of the Capitol Statement of Disbursements
+
+## Primary Sources for Statement of Disbursements
+
+## Legislative Authorization
+
+
+# US Capitol Police Statement of Disbursements
+
+## Primary Sources for Statement of Disbursements
+
+## Legislative Authorization
+
+# Possible Types of Disbursement Stories
 
 ### Introduction
 The following is a list of subject matter on which disbursement data-driven stories could be told. A contextualization of some of these items can lead to greater understanding of the workings of congress; other can be confusing or misleading.
