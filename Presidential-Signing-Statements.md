@@ -1,4 +1,4 @@
-**Legislation**:
+## **Legislation**:
 
 _Note: None had activity beyond being introduced and referred to committee._
 
@@ -66,7 +66,7 @@ H.R.3362: 111th Congress (2009-2010)
 Sponsor: Rep. Miller, Brad [D-NC-13] (Introduced 07/28/2009) Cosponsors: (6)
 Checks and Balances Restoration and Revitalization Act
 
-**Hearings:**   
+## **Hearings:**   
 
 June 27, 2006: “Presidential Signing Statements” 
 Senate Judiciary Committee.  Written record (no video found).  NPR story and NBC article.  
@@ -83,13 +83,13 @@ House Committee on Armed Services.  Video and written record.
 July 25, 2008: “Executive Power and Its Constitutional Limitations” 
 House Judiciary Committee. Video and written record. 
 
-Members still serving who were on those committees:  
+## Members still serving who were on those committees:  
  
 Senators:  Baldwin (in House), Cornyn, Durbin, Feinstein, Graham, Grassley, Leahy, Moore Capito (in House), Schumer. 
 
 Representatives: Chabot, Clay, Cleaver, Cohen, Conaway, Cooper, Davis, Gohmert, Green, Jackson Lee, Johnson (Hank), Jordan, King (Peter), King (Steve), Lofgren, Lucas, Lynch, Maloney, Marchant, McCarthy, McHenry, Meeks, Moore, Nadler, Perlmetter, Sanchez, Scott (Bobbie), Scott (David), Sensenbrenner, Schiff, Sherman, Velazquez, Wasserman-Schultz, Waters. 
 
-**Resources:** 
+## **Resources:** 
 
 2012 CRS Report (original report in 2006; updated in 2007 and 2012)
 
