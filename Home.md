@@ -11,9 +11,9 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
 * [Legislative Branch Disbursements and Expenditures](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures)
-* [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 * [Legislative Branch Appropriations Documents](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents)
 * [Reports Mandated By Congressional Appropriations](https://github.com/DanielSchuman/Policy/wiki/Reports-Mandated-By-Congressional-Appropriations)
+* [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 * [Senate Rules Committee docs](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Committee)
 * [Committee prints](https://github.com/DanielSchuman/Policy/wiki/Committee-Prints)
 
