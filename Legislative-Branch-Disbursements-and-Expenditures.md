@@ -52,6 +52,22 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 
 ## Primary Sources for Statement of Disbursements
 
+These are filed with the House but not available on their website.  Most prior years can be found at govinfo.gov (AOC has more statements available than USCP).
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2019 THROUGH DECEMBER 31, 2019](https://www.govinfo.gov/content/pkg/CDOC-116hdoc100/pdf/CDOC-116hdoc100.pdf) 
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JANUARY 1, 2019 THROUGH JUNE 30, 2019](https://www.govinfo.gov/content/pkg/CDOC-116hdoc51/pdf/CDOC-116hdoc51.pdf)
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2018 THROUGH DECEMBER 31, 2018](https://www.govinfo.gov/content/pkg/CDOC-116hdoc14/pdf/CDOC-116hdoc14-pt1.pdf)
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2017 THROUGH DECEMBER 31, 2017](https://www.govinfo.gov/content/pkg/CDOC-115hdoc97/pdf/CDOC-115hdoc97.pdf)
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JANUARY 1, 2017 THROUGH JUNE 30, 2017](https://www.govinfo.gov/content/pkg/CDOC-115hdoc56/pdf/CDOC-115hdoc56.pdf)
+
+[STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2016 THROUGH DECEMBER 31, 2016](https://www.govinfo.gov/content/pkg/CDOC-115hdoc17/pdf/CDOC-115hdoc17.pdf)
+
+
+
 ## Legislative Authorization
 
 
@@ -59,7 +75,7 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 
 ## Primary Sources for Statement of Disbursements
 
-These are filed with the House but not available there.  Some prior years can be found at govinfo.gov but there is no consistent source for these statements.
+These are filed with the House but not available on a House website.  Two prior years were found at govinfo.gov and one on Google Books.  There is no consistent source for these statements.
 
 [A letter from the Director, Office of Financial Management, United States Capitol Police, transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019, pursuant to 2 U.S.C. 1910(a)](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094)
 
