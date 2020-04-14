@@ -69,7 +69,9 @@ These are filed with the House but not available on their website.  Most prior y
 
 
 ## Legislative Authorization
-
+[2 U.S. Code § 1868a](https://www.law.cornell.edu/uscode/text/2/1868a). **Semiannual report of disbursements**
+(a) In general    
+Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
 
 # US Capitol Police Statement of Disbursements
 
