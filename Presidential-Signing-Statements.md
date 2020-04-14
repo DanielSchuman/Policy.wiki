@@ -66,7 +66,8 @@ H.R.3362: 111th Congress (2009-2010)
 Sponsor: Rep. Miller, Brad [D-NC-13] (Introduced 07/28/2009) Cosponsors: (6)
 Checks and Balances Restoration and Revitalization Act
 
-Hearings:
+**Hearings:**   
+
 June 27, 2006: “Presidential Signing Statements” 
 Senate Judiciary Committee.  Written record (no video found).  NPR story and NBC article.  
 
@@ -83,14 +84,17 @@ July 25, 2008: “Executive Power and Its Constitutional Limitations”
 House Judiciary Committee. Video and written record. 
 
 Members still serving who were on those committees:  
+ 
 Senators:  Baldwin (in House), Cornyn, Durbin, Feinstein, Graham, Grassley, Leahy, Moore Capito (in House), Schumer. 
 
 Representatives: Chabot, Clay, Cleaver, Cohen, Conaway, Cooper, Davis, Gohmert, Green, Jackson Lee, Johnson (Hank), Jordan, King (Peter), King (Steve), Lofgren, Lucas, Lynch, Maloney, Marchant, McCarthy, McHenry, Meeks, Moore, Nadler, Perlmetter, Sanchez, Scott (Bobbie), Scott (David), Sensenbrenner, Schiff, Sherman, Velazquez, Wasserman-Schultz, Waters. 
 
-Resources:
+**Resources:** 
+
 2012 CRS Report (original report in 2006; updated in 2007 and 2012)
 
 2006 ABA Report  (unanimous recommendations for legislation)
 
-Urge Congress to enact legislation requiring the President promptly to submit to Congress an official copy of all signing statements, and to report to Congress the reasons and legal basis for any instance in which he claims the authority, or states the intention, to disregard or decline to enforce all or part of a law he has signed, or to interpret such a law in a manner inconsistent with the clear intent of Congress, and to make all such submissions be available in a publicly accessible database. 
-Urge Congress to enact legislation enabling the President, Congress, or other entities or individuals, to seek judicial review of such signing statements to the extent constitutionally permissible, and urge Congress and the President to support a judicial resolution of the President’s claim or interpretation. 
+* Urge Congress to enact legislation requiring the President promptly to submit to Congress an official copy of all signing statements, and to report to Congress the reasons and legal basis for any instance in which he claims the authority, or states the intention, to disregard or decline to enforce all or part of a law he has signed, or to interpret such a law in a manner inconsistent with the clear intent of Congress, and to make all such submissions be available in a publicly accessible database.
+
+* Urge Congress to enact legislation enabling the President, Congress, or other entities or individuals, to seek judicial review of such signing statements to the extent constitutionally permissible, and urge Congress and the President to support a judicial resolution of the President’s claim or interpretation. 
