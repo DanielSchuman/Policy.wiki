@@ -61,11 +61,19 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 
 These are filed with the House but not available there.  Some prior years can be found at govinfo.gov but there is no consistent source for these statements.
 
+[A letter from the Director, Office of Financial Management, United States Capitol Police, transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019, pursuant to 2 U.S.C. 1910(a)](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094)
+
 [STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD OCTOBER 1, 2017 THROUGH MARCH 31, 2018](https://www.govinfo.gov/content/pkg/CDOC-115hdoc126/pdf/CDOC-115hdoc126.pdf)
+
+[STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD OCTOBER 1, 2010 THROUGH MARCH 31, 2011](https://books.google.com/books?id=6ofEx5Iu644C&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)
+
+[STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD APRIL 1, 2008 THROUGH SEPTEMBER 30, 2008](https://www.govinfo.gov/app/details/CDOC-110hdoc150/CDOC-110hdoc150)
+
+[STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD APRIL 1, 2007 THROUGH SEPTEMBER 30, 2007](https://www.govinfo.gov/content/pkg/CDOC-110hdoc73/pdf/CDOC-110hdoc73.pdf)
 
 ## Legislative Authorization
 [2 U.S. Code § 1910](https://www.law.cornell.edu/uscode/text/2/1910). **Report of disbursements**
-(a) In general
+(a) In general  
 Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
 
 
