@@ -1,6 +1,7 @@
 # Introduction
-For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. In 2009 the House started publishing statements online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. The following provides background and resources regarding these publications. Neither takes advantage of spreadsheets, instead publishing the tables as a large PDF file.
+The Legislative Branch includes the House of Representatives, the Senate and support agencies like the Architect of the Capitol (AOC), US Capitol Police (USCP), Government Publishing Office (GPO), Library of Congress (LOC) and others.  For years the House has published quarterly statements and Senate has published semiannual statements that report internal statements. In 2009 the House started publishing statements online, albeit in an abbreviated format, and the Senate reports started to be published online in 2011. Federal law requires the USCP and AOC to submit a Statement of Disbursements to the House Clerk, but these documents are not always publicly available. The following provides background and resources regarding these publications. None of these documents take advantage of spreadsheets, instead publishing the tables as a large PDF file which makes analyzing this information time consuming and difficult.
 
+[page in process of being restructured and updated - April 14, 2020]
 
 # House Statement of Disbursements
 
