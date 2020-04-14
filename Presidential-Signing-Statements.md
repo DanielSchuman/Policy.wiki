@@ -1,9 +1,10 @@
-**Legislation: **
+**Legislation**:
 
-_Note: None had activity beyond being introduced and referred to committee_
+_Note: None had activity beyond being introduced and referred to committee._
 
 **[H.J.Res.87](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87) — 109th Congress (2005-2006)**
-Sponsor: Rep. Frank, Barney [D-MA-4] (Introduced 05/25/2006) Cosponsors: ([7](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87/cosponsors))
+Sponsor: Rep. Frank, Barney [D-MA-4] (Introduced 05/25/2006) Cosponsors: ([7](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87/cosponsors))  
+
 Requiring the President to notify Congress if the President makes a determination at the time of signing a bill into law to ignore a duly enacted provision of such newly enacted law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
 
 H.J.Res.89 — 109th Congress (2005-2006)
