@@ -66,12 +66,10 @@ These are filed with the House but not available on their website.  Most prior y
 
 [STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2016 THROUGH DECEMBER 31, 2016](https://www.govinfo.gov/content/pkg/CDOC-115hdoc17/pdf/CDOC-115hdoc17.pdf)
 
-
-
 ## Legislative Authorization
 [2 U.S. Code § 1868a](https://www.law.cornell.edu/uscode/text/2/1868a). **Semiannual report of disbursements**
-(a) In general    
-Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
+(a) Reports required   
+Not later than 60 days after the last day of each semiannual period, the Architect of the Capitol shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the Office of the Architect of the Capitol.
 
 # US Capitol Police Statement of Disbursements
 
