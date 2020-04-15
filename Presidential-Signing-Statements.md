@@ -5,15 +5,15 @@ _Note: None had activity beyond being introduced and referred to committee._
 ### 109th Congress (2005-2006)
 
 **[H.J.Res.87](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87)**
-* _Sponsor_: Rep. Frank, Barney [D-MA-4] 
-* _Cosponsors_: [7](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87/cosponsors)   
+* _Sponsor(s)_: Rep. Frank, Barney [D-MA-4]; [7 cosponsors](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87/cosponsors)   
 * _Introduced_: 05/25/2006
 * _Description_:
 Requiring the President to notify Congress if the President makes a determination at the time of signing a bill into law to ignore a duly enacted provision of such newly enacted law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
 
-H.J.Res.89 — 109th Congress (2005-2006)
-Sponsor: Rep. Frank, Barney [D-MA-4] (Introduced 06/16/2006) Cosponsors: (9)
-Requiring the President to notify Congress if the President makes a determination to ignore a duly enacted provision of law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
+**[H.J.Res.89](link)**
+* _Sponsor(s)_: Rep. Frank, Barney [D-MA-4]; [9 cosponsors](link)   
+* _Introduced_: 06/16/2006
+* _Description_: Requiring the President to notify Congress if the President makes a determination to ignore a duly enacted provision of law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
 
 S.3731: 109th Congress (2005-2006) 
 Sponsor: Sen. Specter, Arlen [R-PA] (Introduced 07/26/2006) Cosponsors: (0)
