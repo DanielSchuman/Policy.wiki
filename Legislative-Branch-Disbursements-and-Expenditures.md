@@ -52,7 +52,7 @@ The Legislative Appropriations Act for FY 2010 ([http://thomas.loc.gov/cgi-bin/q
 
 ## Primary Sources for Statement of Disbursements
 
-These are filed with the Congress but not available on a congressional website.  Most prior years can be found at govinfo.gov (AOC has more statements available than USCP).
+These are filed with Congress but not available on a congressional website.  Most prior years can be found at govinfo.gov (AOC has more statements available than USCP).
 
 [STATEMENT OF DISBURSEMENTS OF THE ARCHITECT OF THE CAPITOL FOR THE PERIOD OF JULY 1, 2019 THROUGH DECEMBER 31, 2019](https://www.govinfo.gov/content/pkg/CDOC-116hdoc100/pdf/CDOC-116hdoc100.pdf) 
 
