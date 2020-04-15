@@ -94,7 +94,7 @@ Not later than 60 days after the last day of each semiannual period, the Chief o
 
 # Other Legislative Branch Agencies
 
-We reviewed statutory provisions for the following agencies to find legal requirements for reporting disbursements.  Below is the agency and relevant statutes.  If we missed an agency or requirement, please let us know at maggi@demandprogress.org. 
+We reviewed statutory provisions for the following agencies to find additional legal requirements for reporting disbursements.  We found none for the following agencies (relevant statutes below).  If we missed an agency or requirement to report disbursements, please let us know at maggi@demandprogress.org. 
 
 ## Library of Congress
 
