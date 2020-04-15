@@ -75,7 +75,7 @@ Not later than 60 days after the last day of each semiannual period, the Archite
 
 ## Primary Sources for Statement of Disbursements
 
-These are filed with Congress but not available on a congressional website.  Two prior years were found at govinfo.gov and one on Google Books.  There is no consistent source for these statements.
+These are filed with Congress but not available on a congressional website.  Some prior years were found at govinfo.gov and one on Google Books.  There is no consistent source for these statements.
 
 [A letter from the Director, Office of Financial Management, United States Capitol Police, transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019, pursuant to 2 U.S.C. 1910(a)](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094)
 
@@ -98,7 +98,19 @@ We reviewed statutory provisions for the following agencies to find legal requir
 
 ## Library of Congress
 
-[insert link to statute]
+[2 U.S. Code CHAPTER 5—LIBRARY OF CONGRESS](https://www.law.cornell.edu/uscode/text/2/chapter-5)
+
+## Government Publishing Office
+
+[44 U.S. Code CHAPTER 3—GOVERNMENT PUBLISHING OFFICE](https://www.law.cornell.edu/uscode/text/44/chapter-3)
+
+## Government Accountability Office
+
+[31 U.S. Code CHAPTER 7—GOVERNMENT ACCOUNTABILITY OFFICE](https://www.law.cornell.edu/uscode/text/31/subtitle-I/chapter-7)
+
+## Congressional Budget Office
+
+[2 U.S. Code CHAPTER 17—CONGRESSIONAL BUDGET OFFICE](https://www.law.cornell.edu/uscode/text/2/chapter-17)
 
 # Possible Types of Disbursement Stories
 
