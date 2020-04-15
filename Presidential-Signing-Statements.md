@@ -88,21 +88,39 @@ Requiring the President to notify Congress if the President makes a determinatio
 * _Description_: Checks and Balances Restoration and Revitalization Act
 
 ## **Hearings:**   
+### 109th Congress (2005-2006)
+**“Presidential Signing Statements”** 
+_June 27, 2006_ 
+* Senate Judiciary Committee
+* [Written record](https://www.judiciary.senate.gov/meetings/time-change__-presidential-signing-statements), no video found
+* [NPR story](https://www.npr.org/templates/story/story.php?storyId=5517388) and [NBC article](http://www.nbcnews.com/id/13566353/ns/politics/t/congress-questions-bush-ignoring-laws/#.XoNGWahKjIU)
 
-June 27, 2006: “Presidential Signing Statements” 
-Senate Judiciary Committee.  Written record (no video found).  NPR story and NBC article.  
+### 110th Congress (2007-2008)
+**“Presidential Signing Statements Under The Bush Administration: A Threat To Checks And Balances And The Rule Of Law?”**
+_January 31, 2007_
+* House Judiciary Committee
+* [Video](https://archive.org/details/gov.house.judiciary.full013107/gov.house.judiciary.full013107.rm) (poor video quality but only version we could find) and [written record](https://www.govinfo.gov/content/pkg/CHRG-110hhrg32844/pdf/CHRG-110hhrg32844.pdf)
+* [Politico article](https://www.politico.com/story/2007/01/house-panel-convenes-hearings-on-bushs-signing-statements-002571) and June [follow-up article on GAO report](https://www.nysun.com/national/gao-white-house-broke-law-on-signing-statements/56838/)
 
-January 31, 2007: “Presidential Signing Statements Under The Bush Administration: A Threat To Checks And Balances And The Rule Of Law?” 
-House Judiciary Committee. Video (poor video quality but only version we could find) and written record. Politico article and June follow-up article on GAO report.
+### 111th Congress (2009-2010)
+ 
 
-February 8, 2008: “Negative Implications of the President’s Signing Statement on the Sudan Accountability and Divestment Act” 
-House Committee on Financial Services. Written record (no video found). 
+: 
+. . .
+**“Negative Implications of the President’s Signing Statement on the Sudan Accountability and Divestment Act”**
+_February 8, 2008_ 
+* House Committee on Financial Services
+* [Written record](https://www.govinfo.gov/content/pkg/CHRG-110hhrg41178/pdf/CHRG-110hhrg41178.pdf) (no video found)
 
-March 11, 2008: “Impact of the Presidential Signing Statement on the Department of Defense’s Implementation of the Fiscal Year 2008 National Defense Authorization Act” 
-House Committee on Armed Services.  Video and written record.  
+**“Impact of the Presidential Signing Statement on the Department of Defense’s Implementation of the Fiscal Year 2008 National Defense Authorization Act”**
+_March 11, 2008_ 
+* House Committee on Armed Services
+* [Video](https://archive.org/details/hrs05A_S2212_080311) and [written record](https://www.govinfo.gov/content/pkg/CHRG-110hhrg42902/pdf/CHRG-110hhrg42902.pdf)
 
-July 25, 2008: “Executive Power and Its Constitutional Limitations” 
-House Judiciary Committee. Video and written record. 
+**“Executive Power and Its Constitutional Limitations”**
+_July 25, 2008_ 
+* House Judiciary Committee
+* [Video](https://www.c-span.org/video/?280000-1/constitutional-limits-executive-power) and [written record](https://www.govinfo.gov/content/pkg/CHRG-110hhrg43710/html/CHRG-110hhrg43710.htm)
 
 ## Members still serving who were on those committees:  
  
@@ -112,9 +130,9 @@ Representatives: Chabot, Clay, Cleaver, Cohen, Conaway, Cooper, Davis, Gohmert, 
 
 ## **Resources:** 
 
-2012 CRS Report (original report in 2006; updated in 2007 and 2012)
+2012 [CRS Report](https://www.everycrsreport.com/reports/RL33667.html) (original report in 2006; updated in 2007 and 2012)
 
-2006 ABA Report  (unanimous recommendations for legislation)
+2006 [ABA Report](https://www.americanbar.org/content/dam/aba/publishing/abanews/1273179616signstatereport.authcheckdam.pdf)  (unanimous recommendations for legislation)
 
 * Urge Congress to enact legislation requiring the President promptly to submit to Congress an official copy of all signing statements, and to report to Congress the reasons and legal basis for any instance in which he claims the authority, or states the intention, to disregard or decline to enforce all or part of a law he has signed, or to interpret such a law in a manner inconsistent with the clear intent of Congress, and to make all such submissions be available in a publicly accessible database.
 
