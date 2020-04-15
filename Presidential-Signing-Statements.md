@@ -102,11 +102,6 @@ _January 31, 2007_
 * [Video](https://archive.org/details/gov.house.judiciary.full013107/gov.house.judiciary.full013107.rm) (poor video quality but only version we could find) and [written record](https://www.govinfo.gov/content/pkg/CHRG-110hhrg32844/pdf/CHRG-110hhrg32844.pdf)
 * [Politico article](https://www.politico.com/story/2007/01/house-panel-convenes-hearings-on-bushs-signing-statements-002571) and June [follow-up article on GAO report](https://www.nysun.com/national/gao-white-house-broke-law-on-signing-statements/56838/)
 
-### 111th Congress (2009-2010)
- 
-
-: 
-. . .
 **“Negative Implications of the President’s Signing Statement on the Sudan Accountability and Divestment Act”**
 _February 8, 2008_ 
 * House Committee on Financial Services
