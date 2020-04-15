@@ -10,8 +10,8 @@ _Note: None had activity beyond being introduced and referred to committee._
 * _Description_:
 Requiring the President to notify Congress if the President makes a determination at the time of signing a bill into law to ignore a duly enacted provision of such newly enacted law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
 
-**[H.J.Res.89](link)**
-* _Sponsor(s)_: Rep. Frank, Barney [D-MA-4]; [9 cosponsors](link)   
+**[H.J.Res.89](https://www.congress.gov/bill/109th-congress/house-joint-resolution/89?q=%7B%22search%22%3A%5B%22HJRes+87%22%5D%7D&s=7&r=2)**
+* _Sponsor(s)_: [Rep. Frank, Barney [D-MA-4]](https://www.congress.gov/member/barney-frank/F000339?q={%22search%22:[%22HJRes+87%22]}&searchResultViewType=expanded&KWICView=false); [9 cosponsors](https://www.congress.gov/bill/109th-congress/house-joint-resolution/89/cosponsors?q={%22search%22:[%22HJRes+87%22]}&s=7&r=2&overview=closed&searchResultViewType=expanded&KWICView=false)   
 * _Introduced_: 06/16/2006
 * _Description_: Requiring the President to notify Congress if the President makes a determination to ignore a duly enacted provision of law, establishing expedited procedures for the consideration of legislation in the House of Representatives in response to such a determination, and for other purposes.
 
