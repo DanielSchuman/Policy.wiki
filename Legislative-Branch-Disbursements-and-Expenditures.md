@@ -92,6 +92,13 @@ These are filed with Congress but not available on a congressional website.  Two
 (a) In general  
 Not later than 60 days after the last day of each semiannual period, the Chief of the Capitol Police shall submit to Congress, with respect to that period, a detailed, itemized report of the disbursements for the operations of the United States Capitol Police.
 
+# Other Legislative Branch Agencies
+
+We reviewed statutory provisions for the following agencies to find legal requirements for reporting disbursements.  Below is the agency and relevant statutes.  If we missed an agency or requirement, please let us know at maggi@demandprogress.org. 
+
+## Library of Congress
+
+[insert link to statute]
 
 # Possible Types of Disbursement Stories
 
