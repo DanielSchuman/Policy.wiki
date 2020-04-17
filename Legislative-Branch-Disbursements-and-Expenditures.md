@@ -3,7 +3,6 @@ The Legislative Branch includes the House of Representatives, the Senate and sup
 
 The following provides background and resources regarding these publications. None of these documents take advantage of spreadsheets, instead publishing the tables as a large PDF file which makes analyzing this information time consuming and difficult.
 
-[page in process of being restructured and updated - April 14, 2020]
 
 # House Statement of Disbursements
 
