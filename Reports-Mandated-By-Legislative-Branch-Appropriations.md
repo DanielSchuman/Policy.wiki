@@ -18,7 +18,7 @@ Accessibility of Capitol Tours Study, Due date: June 17, 2020.
 
 [Study of Member and Committee Office Salaries](https://www.house.gov/sites/default/files/uploads/documents/2019_house_compdiversitystudy_finalreport_membcommlead.pdf), with the Office of Diversity and Inclusion, Due date: September 01, 2019.
 
-[Study on Congressional Staff Family and Medical Leave Policies](file:///home/chronos/u-2ae48cba9bcb7d167c2d6b36dc460af25121d56c/MyFiles/Downloads/House-wide%20FMLA%20Feasibility%20Study.pdf), Due date: January 15, 2020. 
+[Study on Congressional Staff Family and Medical Leave Policies](https://s3.amazonaws.com/demandprogress/images/House-wide_FMLA_Feasibility_Study), Due date: January 15, 2020. 
 
 Study on Accessibility Services, Due date: June 20, 2020.
 
