@@ -2,6 +2,17 @@
 
 _Note: None had activity beyond being introduced and referred to committee._
 
+### Analysis and Summary
+
+The common themes in the legislation: 
+
+* Requires the Executive to give Congress notice and reasoning for all statements.
+* Bars government entities (including state and federal courts) from using signing statements in interpreting the law.
+* Gives Congress standing to seek declaratory relief, allows Congress to intervene in cases or allows Congress to issue “clarifying” statement.  
+* Requires AG, Deputy AG, White House Counsel to testify before Judiciary at the behest of any single member to explain; can’t invoke executive privilege.  
+* Limits funds made available to the Executive to produce, publish, or disseminate any signing statement.
+* Cuts off funding authorized or expended to implement any law accompanied by a signing statement if Executive doesn’t comply with congressional restrictions on signing statements. 
+
 ### 109th Congress (2005-2006)
 
 **[H.J.Res.87](https://www.congress.gov/bill/109th-congress/house-joint-resolution/87)**
