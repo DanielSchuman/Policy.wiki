@@ -59,7 +59,7 @@ Accessibility of Capitol Tours Study,  Due date: June 17, 2020.
 
 **Congressional Budget Office**
 
-Report on CBO Transparency,  Due date: March 19, 2020.
+[Report on CBO Transparency](https://www.cbo.gov/system/files/2020-03/56236-CBO-Transparency.pdf),  Due date: March 19, 2020.
 
 **Copyright Office**
 
