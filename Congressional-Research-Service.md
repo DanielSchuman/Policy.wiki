@@ -159,7 +159,7 @@ Between 2009-2011, major newspapers cited CRS reports 779 times, including 70 me
 * [First Amendment Center](http://archive.firstamendmentcenter.org/about.aspx?item=crs_reports)
 * [GlobalSecurity.org](http://www.globalsecurity.org/military/library/report/crs/)
 * [Information Warfare Site](http://www.iwar.org.uk/news-archive/crs/)
-* [University of North Texas CRS Archive](http://www.library.unt.edu/govinfo/digital-collections/crs-archive/)
+* [University of North Texas CRS Archive](https://digital.library.unt.edu/explore/collections/CRSR/)
 * [Archive-it CRS Report Archive](http://www.archive-it.org/public/collection.html?id=1078)
 
 ### Government Websites
