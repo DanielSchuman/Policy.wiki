@@ -54,6 +54,11 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 #### Supplemental(s)
 * 
 
+## Items Ordered in the 2021 Bill & Reports
+* Demand Progress Spreadsheet of Items Due - _not available yet_
+
+* Status of Items Due, Last Updated [on Date](link)
+
 # Fiscal Year 2020 — First Session of the 116th Congress
 ## Requests & Deliberations
 ### House
@@ -121,6 +126,17 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 
 * [P.L. 116-136](https://www.congress.gov/bill/116th-congress/house-bill/748), Division B, Title IX: Third Coronavirus Supplemental Appropriations Act, H.R. 748. Enacted March 27, 2020.
 
+## Items Ordered in the 2020 Bill & Reports
+* Demand Progress [Spreadsheet](https://docs.google.com/spreadsheets/d/1k7lPinUGIFqCxcZwU-zYZxXnL1kHB-RaF4B4g33D9yk/edit#gid=0) of Items Due - _includes information like item description, entity responsible, due date, and source text_
+
+* Check List of Items Due ([February 4, 2020](https://firstbranchforecast.com/2020/02/04/2020-legislative-branch-wish-list/))
+
+* Items Due: [June Update](https://firstbranchforecast.com/2020/06/01/june-update-legislative-branch-fy2020-appropriations-items-due-dates/)
+
+* Items Due: [April Update](https://firstbranchforecast.com/2020/04/01/april-update-legislative-branch-appropriations-items-due-dates/)
+
+* Items Due: [March Update](https://firstbranchforecast.com/2020/03/02/march-update-legislative-branch-fy2020-appropriations-items-due-dates/)
+
 # Fiscal Year 2019 -- 115th Congress, Second Session
 ## Requests & Deliberations
 ### House
@@ -183,6 +199,11 @@ _None_
 * [P.L. 116-20](https://www.congress.gov/116/plaws/publ20/PLAW-116publ20.pdf), Title IX: FY2019 Additional Supplemental Appropriations for Disaster Relief Act (116th Congress), H.R. 2157. Enacted June 6, 2019.
 
 * Introduced in the House: [H.R. 268](https://www.congress.gov/bill/116th-congress/house-bill/268/text), FY 2019 Supplemental Appropriations Act
+
+## Items Ordered in the 2019 Bill & Reports
+* Demand Progress [Spreadsheet](https://docs.google.com/spreadsheets/d/1gEq6DeBQH4iV8EbpjAobnuPapBgw8kfDvx73E63j6cM/edit#gid=0) of Items Due - _includes information like item description, entity responsible, due date, and source text_
+
+* Check List of Items Due ([October 12, 2019](https://firstbranchforecast.com/2019/10/12/the-leg-branch-to-do-list/))
 
 # Fiscal Year 2018 -- 115th Congress, First Session
 ## Requests & Deliberations
