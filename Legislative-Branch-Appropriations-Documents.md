@@ -25,9 +25,9 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 
 * Demand Progress [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_Testimony_S_Leg_Br_Approps_FY_2021.pdf) on Legislative Branch IT Coordination Office
 
-* House Public Witness Hearing & Testimony [Date]()
+* House Public Witness Hearing & Testimony [March 4, 2020](https://appropriations.house.gov/events/hearings/public-witnesses-testifying-on-fy21-budget). Read about the highlights in our June 2020 article, "[Appropriations Cheat Sheet: Reforms To Include In 2021 Spending Bills]"(https://firstbranchforecast.com/2020/06/16/appropriations-cheat-sheet-reforms-to-include-in-2021-spending-bills/)
 
-* Senate Public Witness [Testimony]()
+* Senate Public Witness Testimony - _not available yet_
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
