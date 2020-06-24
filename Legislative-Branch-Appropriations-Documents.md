@@ -27,6 +27,17 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 
+### Civil Society
+* Demand Progress Appropriations Requests
+
+* Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY2020_H_Leg_Branch_Testimony.pdf) on Legislative Data management
+
+* Demand Progress [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY2020_S_Leg_Branch_Testimony.pdf) on Legislative Data management
+
+* House Public Witness Hearing & Testimony [April 2, 2019](https://appropriations.house.gov/events/hearings/public-witness-day)
+
+* Senate Public Witness [Testimony](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104851/pdf/CHRG-116shrg89104851.pdf)
+
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
 * Introduced in the House: [H.R.277](https://www.congress.gov/bill/116th-congress/house-bill/2779)
