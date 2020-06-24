@@ -15,11 +15,15 @@ Subcommittee Print -  _not available yet_
 Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings -  _not available yet_
 
 ### Civil Society
-* Demand Progress Appropriations [Requests]()
+* Demand Progress Appropriations [Requests for FY 2021](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf)
 
-* Demand Progress [House Testimony]()
+* Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_Testimony_H_Leg_Br_Approps_FY_2021_.pdf) on Congressionally Mandated Reports
 
-* Demand Progress [Senate Testimony]()
+* Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Amelia_Strauss_Testimony_H_Leg_Br_Approps_FY_2021_.pdf) on Capitol Police arrest data
+
+* Demand Progress & Project on Government Oversight [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/FY_2021_Senate_Leg_Branch_Appropriations_Testimony.pdf) on security clearances for Congressional staff
+
+* Demand Progress [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_Testimony_S_Leg_Br_Approps_FY_2021.pdf) on Legislative Branch IT Coordination Office
 
 * House Public Witness Hearing & Testimony [Date]()
 
