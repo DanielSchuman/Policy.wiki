@@ -28,7 +28,7 @@ Fiscal Year 2020 Legislative Branch Appropriations Requests for the:
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-116shrg89104856/pdf/CHRG-116shrg89104856.pdf)
 
 ### Civil Society
-* Demand Progress Appropriations Requests
+* Demand Progress Appropriations [Requests](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf) 
 
 * Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY2020_H_Leg_Branch_Testimony.pdf) on Legislative Data management
 
