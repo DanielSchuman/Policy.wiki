@@ -175,7 +175,7 @@ Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearin
 
 * House Public Witness Hearing & Testimony [April 17, 2018](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=108143)
 
-* Senate Public Witness [Testimony]()
+* Senate Public Witness [Testimony](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104850/pdf/CHRG-115shrg89104850.pdf)
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations Bill
