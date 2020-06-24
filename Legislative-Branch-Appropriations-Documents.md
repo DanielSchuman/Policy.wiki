@@ -57,7 +57,7 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 ## Items Ordered in the 2021 Bill & Reports
 * Demand Progress Spreadsheet of Items Due - _not available yet_
 
-* Status of Items Due, Last Updated [on Date](link)
+* Status of Items Due - _not available yet_
 
 # Fiscal Year 2020 — First Session of the 116th Congress
 ## Requests & Deliberations
@@ -165,11 +165,15 @@ Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearin
 ### Civil Society
 * Demand Progress Appropriations [Requests]()
 
-* Demand Progress [House Testimony]()
+* Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_Staff_Capacity_Testimony_Leg_Branch_Approps_April_2018.pdf) on Legislative Branch staff pay
 
-* Demand Progress [Senate Testimony]()
+* Congressional Data Coalition [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/FY19_CDC_Hse_Leg_Branch_Approps_Written_Testimony.pdf) on Congressional committee calendars, bioguides, and public advisory committee to the Library
 
-* House Public Witness Hearing & Testimony [Date]()
+* Demand Progress [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY_2019_Senate_Legislative_Branch_Appropriations_Written_Testimony.pdf) on Legislative Branch staff pay
+
+* Congressional Data Coalition [Senate Testimony](https://s3.amazonaws.com/demandprogress/testimony/FY19_CDC_Senate_Leg_Branch_Approps_Written_Testimony.pdf) on Congressional committee calendars, bioguides, and public advisory committee to the Library
+
+* House Public Witness Hearing & Testimony [April 17, 2018](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=108143)
 
 * Senate Public Witness [Testimony]()
 
