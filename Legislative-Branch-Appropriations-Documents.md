@@ -3,16 +3,16 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 # Fiscal Year 2021 — 116th Congress, Second Session
 ## Requests & Deliberations
 ### House
-Subcommittee Print _not available yet_
+Subcommittee Print - _not available yet_
 
-Part I: Justification of the Budget Estimates _not available yet_
+Part I: Justification of the Budget Estimates - _not available yet_
 
-Part II: Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings _not available yet_
+Part II: Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings - _not available yet_
 
 ## Senate
 Subcommittee Print -  _not available yet_
 
-Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings  _not available yet_
+Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings -  _not available yet_
 
 ### Civil Society
 * Demand Progress Appropriations [Requests]()
