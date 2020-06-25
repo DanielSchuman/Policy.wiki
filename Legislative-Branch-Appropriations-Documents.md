@@ -163,7 +163,7 @@ Record of the Fiscal Year 2019 Legislative Branch Appropriations Requests Hearin
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg89104824/pdf/CHRG-115shrg89104824.pdf)
 
 ### Civil Society
-* Demand Progress Appropriations [Requests]()
+* Demand Progress Appropriations [Requests](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2019_Appropriations_Requests_All.pdf)
 
 * Demand Progress [House Testimony](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_Staff_Capacity_Testimony_Leg_Branch_Approps_April_2018.pdf) on Legislative Branch staff pay
 
