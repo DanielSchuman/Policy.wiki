@@ -31,7 +31,7 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House: _not available yet_
+* Introduced in the House [H.R. ](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LEGBill20.7.2.pdf) & [Adopted Amendments](http://docs.house.gov/meetings/AP/AP00/20200710/110878/HMKP-116-AP00-20200710-SD005.pdf)
 
 * Introduced in the Senate: _not available yet_
 
@@ -40,7 +40,7 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 * Enacted Law: _not available yet_
 
 #### Bill Reports
-* House Report: _not available yet_
+* House [Report](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LB_38861.pdf)
 
 * Senate Report: _not available yet_
 
