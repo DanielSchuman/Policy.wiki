@@ -3,7 +3,7 @@
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/Democratic_Caucus_Rules_116th_Congress.pdf)
 * [House Republicans](https://www.gop.gov/conference-rules-of-the-116th-congress/)
 * Senate Democrats
-* Senate Republicans
+* [Senate Republicans](https://www.republican.senate.gov/public/_cache/files/af397c46-72dc-4725-b0f3-20a37eb1a589/9B39486E24E74FC3D4E2B74B10C98B18.updated2.8.19-conferencerules-2.pdf)
 
 ## 115th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/115th_Dem_Caucus_Rules.pdf)
