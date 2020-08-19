@@ -234,7 +234,7 @@ Record of the Fiscal Year 2018 Legislative Branch Appropriations Requests Hearin
 * [Senate Sergeant at Arms and Doorkeeper](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
 * [U.S. Capitol Police](https://www.govinfo.gov/content/pkg/CHRG-115shrg79104771/pdf/CHRG-115shrg79104771.pdf)
 
-###Civil Society
+### Civil Society
 * House Public Witness Hearing & Testimony [May 3, 2017](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=105898).
 
 ## Legislative Branch Appropriations Bill(s)
