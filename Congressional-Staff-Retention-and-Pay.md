@@ -28,6 +28,12 @@ An examination of congressional staff salaries and turnover over time.
 
 * [2018 House Study](https://jointcenter.org/wp-content/uploads/2019/11/Racial-Diversity-Among-Top-US-House-Staff-9-11-18-245pm-1.pdf) "Racial Diversity Among Top U.S. House Staff"
 
+**[Pay Our Interns](https://payourinterns.org/)**
+
+* [2020 House Study](https://payourinterns.org/wp-content/uploads/2020/07/Color-Of-Congress-Report.pdf) "The Color of Congress: Racial Representation Among Interns in the U.S. House of Representatives," By Dr. James R. Jones
+
+* [2017 House Study](http://payourinterns.com/wp-content/uploads/2018/01/Payourinternsreport.pdf) "Experience Doesn't Pay The Bills: Why Paid Internships Are A Must In Congress," by Carlos Vera & Daniel Jenab
+
 **[ICF International](http://www.icfi.com/) (Fairfax Office) -- Report team leader: Dr. Candace Blair Cronin**
 
 
