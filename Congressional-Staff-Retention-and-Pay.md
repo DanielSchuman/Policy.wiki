@@ -14,7 +14,8 @@ An examination of congressional staff salaries and turnover over time.
 
 ## Raw Data
 
-* [2019 House Compensation and Diversity Study](https://s3.amazonaws.com/demandprogress/documents/2019_House_Pay_Study_Data.xlsx): data via Demand Progress 
+* [2020 Survey of Diversity Among U.S. Senate Democratic Staff](https://docs.google.com/spreadsheets/d/1TeNMAfJFFdPkwKzPEuMlMu46w901cinAOyXPmOWPND4/edit?usp=sharing) available in spreadsheet format
+* [2019 House Compensation and Diversity Study](https://s3.amazonaws.com/demandprogress/documents/2019_House_Pay_Study_Data.xlsx) in downloadable excel format
 * [Legistorm](http://www.legistorm.com/): Congressional staff salaries -- 2001 onward
 * [Statement of House Disbursements](http://sunlightfoundation.com/projects/2009/expenditures/), parsed by Sunlight Foundation into csv files -- July 2009 onward
 * [Official House website for Statement of House Disbursements](http://disbursements.house.gov/), PDf format only -- July 2009 onward
@@ -61,6 +62,16 @@ An examination of congressional staff salaries and turnover over time.
 
 
 ## Senate Surveys
+**Senate Democrats Annual Staff Diversity Survey** 
+
+* [2020](https://www.democrats.senate.gov/about-senate-dems/diversity-initiative/democratic-staff-survey-results-2020) Diversity Among U.S. Senate Democratic Staff. Available in google sheets [here](https://docs.google.com/spreadsheets/d/1TeNMAfJFFdPkwKzPEuMlMu46w901cinAOyXPmOWPND4/edit?usp=sharing).
+
+* [2019](https://www.democrats.senate.gov/about-senate-dems/diversity-initiative/democratic-staff-survey-results-2019) Diversity Among U.S. Senate Democratic Staff
+
+* [2018](https://www.democrats.senate.gov/about-senate-dems/diversity-initiative/democratic-staff-survey-results-2018) Diversity Among U.S. Senate Democratic Staff
+
+* [2017](https://www.democrats.senate.gov/about-senate-dems/diversity-initiative/democratic-staff-survey-results-2017) Diversity Among U.S. Senate Democratic Staff
+
 **[Joint Center for Political and Economic Studies](https://jointcenter.org/)**
 
 * [2020 Senate Study](https://jointcenter.org/wp-content/uploads/2020/08/2020-Senate-Report-Draft__08-21-20-5AM.pdf) "Racial Diversity Among Top Staff in Senate Personal Offices"
