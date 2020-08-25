@@ -51,6 +51,12 @@ An examination of congressional staff salaries and turnover over time.
 
 
 ## Senate Surveys
+**[Joint Center for Political and Economic Studies](https://jointcenter.org/)**
+
+* [2020 Senate Study](https://jointcenter.org/wp-content/uploads/2020/08/2020-Senate-Report-Draft__08-21-20-5AM.pdf) "Racial Diversity Among Top Staff in Senate Personal Offices"
+
+* [2015 Senate Study](https://jointcenter.org/wp-content/uploads/2019/11/Racial-Diversity-Among-Top-Senate-Staff-12-2-15-140-pm-2.pdf) "Racial Diversity Among Top Senate Staff"
+
 **[ICF International](http://www.icfi.com/) (Fairfax Office) -- Report team leader: Dr. Candace Blair Cronin**
 
 
