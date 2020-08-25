@@ -86,7 +86,7 @@ An examination of congressional staff salaries and turnover over time.
 * 1991 U.S. Senate employment practices : a study of staff salary, tenure, demographics and benefits (available from [multiple locations](http://www.worldcat.org/oclc/25067922&referer=brief_results))
 * U.S. Senate : 1988 staff position, salary and benefits survey (available from [UC Berkeley](http://oskicat.berkeley.edu/search~S1?/acongressional+management+foundation+%28U.S.%29%7C/acongressional+management+foundation+u+s%7C/1%2C1%2C11%2CB/frameset&FF=acongressional+management+foundation+u+s&10%2C%2C11))  
 
-# Academic Research and Other Studies
+## Academic Research and Other Studies
 
 * "Who's On The Hill? Staffing and Human Capital in Congress's Legislative Committees," R Street Institute's Casey Burgat and Ryan Dukeman ([March 2019](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2019/03/March-2019-Final-Committee-Sheet-Report.pdf))
 
