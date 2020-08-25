@@ -14,6 +14,7 @@ An examination of congressional staff salaries and turnover over time.
 
 ## Raw Data
 
+* [2019 House Compensation and Diversity Study](https://s3.amazonaws.com/demandprogress/documents/2019_House_Pay_Study_Data.xlsx): data via Demand Progress 
 * [Legistorm](http://www.legistorm.com/): Congressional staff salaries -- 2001 onward
 * [Statement of House Disbursements](http://sunlightfoundation.com/projects/2009/expenditures/), parsed by Sunlight Foundation into csv files -- July 2009 onward
 * [Official House website for Statement of House Disbursements](http://disbursements.house.gov/), PDf format only -- July 2009 onward
