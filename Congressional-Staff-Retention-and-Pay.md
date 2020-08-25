@@ -24,6 +24,10 @@ An examination of congressional staff salaries and turnover over time.
 ## House Surveys
 **2019 House Compensation and Diversity Study**: [Summary](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_executive_summary.pdf), [House Overall Results](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_finalreport_house_overall.pdf), [House Officers](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_final_report_officers.pdf), [Data in downloadable excel spreadsheet](https://s3.amazonaws.com/demandprogress/documents/2019_House_Pay_Study_Data.xlsx) 
 
+**[Joint Center for Political and Economic Studies](https://jointcenter.org/)**
+
+* [2018 House Study](https://jointcenter.org/wp-content/uploads/2019/11/Racial-Diversity-Among-Top-US-House-Staff-9-11-18-245pm-1.pdf) "Racial Diversity Among Top U.S. House Staff"
+
 **[ICF International](http://www.icfi.com/) (Fairfax Office) -- Report team leader: Dr. Candace Blair Cronin**
 
 
