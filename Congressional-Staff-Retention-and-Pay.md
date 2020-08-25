@@ -108,6 +108,8 @@ An examination of congressional staff salaries and turnover over time.
 
 # Academic Research and Other Studies
 
+* "Who's On The Hill? Staffing and Human Capital in Congress's Legislative Committees," R Street Institute's Casey Burgat and Ryan Dukeman ([March 2019](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2019/03/March-2019-Final-Committee-Sheet-Report.pdf))
+
 * "Life in Congress: Aligning Work and Life in the U.S. House and Senate," Congressional Management Foundation ([October 2012](http://www.congressfoundation.org/projects/life-in-congress/aligning-work-and-life-in-the-us-house-and-senate))
 
 
