@@ -1,17 +1,6 @@
 ## Introduction
 An examination of congressional staff salaries and turnover over time. 
 
-## Major News Stories and Analysis
-* "Staff Pay Levels for Selected Positions in House Member Offices, 2009-2013" -- R. Eric Petersen and Lara Chausow and Amber Hope Wilhelm, Congressional Research Service ([November 3, 2014](http://fas.org/sgp/crs/misc/R43775.pdf) 
-* "The Big Lobotomy" -- Paul Glastris and Haley Sweetland Edwards, Washington Monthly ([August 2014](http://www.washingtonmonthly.com/magazine/junejulyaugust_2014/features/the_big_lobotomy050642.php?page=all))
-* "Congress Deserves a Big Fat Pay Raise" -- Daniel Schuman, Slate ([April. 2013](http://www.slate.com/articles/news_and_politics/politics/2013/04/congressional_salaries_senators_representatives_and_their_staff_all_deserve.html))
-* "Keeping Congress Competent: The Senate’s Brain Drain" -- Daniel Schuman ([November 30, 2012](http://sunlightfoundation.com/blog/2012/11/30/keeping-senate-competent/))
-* "Dumb by Design: Gingrich's Lobotomy of Congress and Today's Dysfunction" -- Lorelei Kelly ([Jan 29, 2012](http://www.huffingtonpost.com/lorelei-kelly/newt-gingrich-congress-expert-knowledge-_b_1118297.html))
-* "Keeping Congress Competent: Staff Pay, Turnover, And What It Means for Democracy" -- Daniel Schuman ([December 21, 2010](http://sunlightfoundation.com/blog/2010/12/21/keeping-congress-competent-staff-pay-turnover-and-what-it-means-for-democracy/))
-
-
-
-
 ## Raw Data
 
 * [2020 Survey of Diversity Among U.S. Senate Democratic Staff](https://docs.google.com/spreadsheets/d/1TeNMAfJFFdPkwKzPEuMlMu46w901cinAOyXPmOWPND4/edit?usp=sharing) available in spreadsheet format
@@ -116,23 +105,6 @@ An examination of congressional staff salaries and turnover over time.
 * "Final Report of the Commission on Administrative Review: Volume 2," Commission on Administrative Review, U.S. House of Representatives, December 31, 1977, House Document No. 95-272, 95th Congress, 1st session
 * Congressional Management Foundation Report "[How Citizen Advocacy is Changing Mail Operations on the Hill](http://congressfoundation.org/storage/documents/CMF_Pubs/cwc-mail-operations.pdf)" (2011)
 
-
-## Sunlight Blog Posts
-
-* "When It Comes to Pay, All Feds Aren't Created Equal" [12/6/12](http://sunlightfoundation.com/blog/2012/12/06/when-it-comes-to-pay-all-feds-arent-created-equal/)
-* "How House Operating Budget Cuts are Paving the Way for More Special Interest Influence" [1/17/2012](http://sunlightfoundation.com/blog/2012/01/17/house-budget-cuts-special-interest-influence/)
-* "Congress's Diminishing Budget Strengthens Lobbyist Influence" [9/14/2011](http://sunlightfoundation.com/blog/2011/09/14/congresss-diminishing-budget-strengthens-lobbyist-influence/)
-* "Report Ties Financial Industry Lobbying to the Financial Crisis" [8/11/2011](http://sunlightfoundation.com/blog/2011/08/11/report-ties-financial-industry-lobbying-to-the-financial-crisis/)
-* "The Incredible Shrinking Congress: Budget Bill Diminishes Legislative Capacity" [7/7/2011](http://sunlightfoundation.com/blog/2011/07/07/the-incredible-shrinking-congress-budget-bill-diminishes-legislative-capacity/)
-* "Explore the House's Expenditures" [4/28/2010](http://sunlightlabs.com/blog/2010/explore-houses-expenditures/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+sunlightlabs%2Fblog+%28Sunlight+Labs+blog%29)
-* "Is it better for lobbyists to be smart or well connected" [3/3/2011](http://sunlightfoundation.com/blog/2011/03/03/is-it-better-for-lobbyists-to-be-smart-or-well-connected/)
-* "Sunlight Creates Database of Members’ Expenditures" [12/2/2009](http://blog.sunlightfoundation.com/2009/12/02/sunlight-creates-database-of-members-expenditures/)
-* "What’s The Average Salary of House Staff?" [12/2/2009](http://www.theopenhouseproject.com/2009/12/02/whats-the-average-salary-of-house-staff/)
-* "Are House staff salaries set to avoid the post-employment lobbying ban?" [12/7/2009](http://www.theopenhouseproject.com/2009/12/07/are-house-staff-salaries-set-to-avoid-the-post-employment-lobbying-ban/)
-* "Are staff salaries correlated with a Representative’s tenure?" [12/7/2009](http://www.theopenhouseproject.com/2009/12/07/are-staff-salaries-correlated-with-a-representatives-tenure/)
-* "The Going Rate for Senior Senate Staff" [12/18/2009](http://www.theopenhouseproject.com/2009/12/18/the-going-rate-for-senior-senate-staff/)
-
-
 # Academic Research and Other Studies
 
 * "Who's On The Hill? Staffing and Human Capital in Congress's Legislative Committees," R Street Institute's Casey Burgat and Ryan Dukeman ([March 2019](https://2o9ub0417chl2lg6m43em6psi2i-wpengine.netdna-ssl.com/wp-content/uploads/2019/03/March-2019-Final-Committee-Sheet-Report.pdf))
@@ -169,3 +141,28 @@ Searchable database of [federal employees](http://php.app.com/fed_employees/sea
 ["Independent analysis of federal and private salary data needed"](http://govcentral.monster.com/government-payscale/articles/25636-independent-analysis-of-federal-and-private-salary-data-needed?page=2) Gov Central (3/17/2010)
 
 ["Congressional staffers, public shortchanged by high turnover, low pay"](http://www.washingtontimes.com/news/2012/jun/6/congressional-staffers-public-shortchanged-by-high/) Washington Times (6/6/2012)
+
+
+## Major News Stories and Analysis
+* "Staff Pay Levels for Selected Positions in House Member Offices, 2009-2013" -- R. Eric Petersen and Lara Chausow and Amber Hope Wilhelm, Congressional Research Service ([November 3, 2014](http://fas.org/sgp/crs/misc/R43775.pdf) 
+* "The Big Lobotomy" -- Paul Glastris and Haley Sweetland Edwards, Washington Monthly ([August 2014](http://www.washingtonmonthly.com/magazine/junejulyaugust_2014/features/the_big_lobotomy050642.php?page=all))
+* "Congress Deserves a Big Fat Pay Raise" -- Daniel Schuman, Slate ([April. 2013](http://www.slate.com/articles/news_and_politics/politics/2013/04/congressional_salaries_senators_representatives_and_their_staff_all_deserve.html))
+* "Keeping Congress Competent: The Senate’s Brain Drain" -- Daniel Schuman ([November 30, 2012](http://sunlightfoundation.com/blog/2012/11/30/keeping-senate-competent/))
+* "Dumb by Design: Gingrich's Lobotomy of Congress and Today's Dysfunction" -- Lorelei Kelly ([Jan 29, 2012](http://www.huffingtonpost.com/lorelei-kelly/newt-gingrich-congress-expert-knowledge-_b_1118297.html))
+* "Keeping Congress Competent: Staff Pay, Turnover, And What It Means for Democracy" -- Daniel Schuman ([December 21, 2010](http://sunlightfoundation.com/blog/2010/12/21/keeping-congress-competent-staff-pay-turnover-and-what-it-means-for-democracy/))
+
+## Sunlight Blog Posts
+
+* "When It Comes to Pay, All Feds Aren't Created Equal" [12/6/12](http://sunlightfoundation.com/blog/2012/12/06/when-it-comes-to-pay-all-feds-arent-created-equal/)
+* "How House Operating Budget Cuts are Paving the Way for More Special Interest Influence" [1/17/2012](http://sunlightfoundation.com/blog/2012/01/17/house-budget-cuts-special-interest-influence/)
+* "Congress's Diminishing Budget Strengthens Lobbyist Influence" [9/14/2011](http://sunlightfoundation.com/blog/2011/09/14/congresss-diminishing-budget-strengthens-lobbyist-influence/)
+* "Report Ties Financial Industry Lobbying to the Financial Crisis" [8/11/2011](http://sunlightfoundation.com/blog/2011/08/11/report-ties-financial-industry-lobbying-to-the-financial-crisis/)
+* "The Incredible Shrinking Congress: Budget Bill Diminishes Legislative Capacity" [7/7/2011](http://sunlightfoundation.com/blog/2011/07/07/the-incredible-shrinking-congress-budget-bill-diminishes-legislative-capacity/)
+* "Explore the House's Expenditures" [4/28/2010](http://sunlightlabs.com/blog/2010/explore-houses-expenditures/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+sunlightlabs%2Fblog+%28Sunlight+Labs+blog%29)
+* "Is it better for lobbyists to be smart or well connected" [3/3/2011](http://sunlightfoundation.com/blog/2011/03/03/is-it-better-for-lobbyists-to-be-smart-or-well-connected/)
+* "Sunlight Creates Database of Members’ Expenditures" [12/2/2009](http://blog.sunlightfoundation.com/2009/12/02/sunlight-creates-database-of-members-expenditures/)
+* "What’s The Average Salary of House Staff?" [12/2/2009](http://www.theopenhouseproject.com/2009/12/02/whats-the-average-salary-of-house-staff/)
+* "Are House staff salaries set to avoid the post-employment lobbying ban?" [12/7/2009](http://www.theopenhouseproject.com/2009/12/07/are-house-staff-salaries-set-to-avoid-the-post-employment-lobbying-ban/)
+* "Are staff salaries correlated with a Representative’s tenure?" [12/7/2009](http://www.theopenhouseproject.com/2009/12/07/are-staff-salaries-correlated-with-a-representatives-tenure/)
+* "The Going Rate for Senior Senate Staff" [12/18/2009](http://www.theopenhouseproject.com/2009/12/18/the-going-rate-for-senior-senate-staff/)
+
