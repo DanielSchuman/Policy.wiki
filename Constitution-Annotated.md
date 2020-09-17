@@ -6,6 +6,8 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 # Blog Posts
 
+* [The Constitution Annotated in 2020](https://firstbranchforecast.com/2020/09/17/the-constitution-annotated-in-2020/) (September 17, 2020)
+
 * [Best Wishes for the Constitution Annotated on the Constitution’s 232rd Birthday](https://firstbranchforecast.com/2019/09/16/best-wishes-for-the-constitution-annotated-on-the-constitutions-232rd-birthday/) (September 16, 2019)
 
 * [Finally, The Constitution (Annotated) In Your Virtual Pocket](https://firstbranchforecast.com/2018/09/17/finally-the-constitution-annotated-in-your-virtual-pocket/) (September 17, 2018)
@@ -14,7 +16,7 @@ In 2014, the Library of Congress/ Government Publication Office began publishing
 
 * [The Constitution (Annotated) In Your Pocket](https://firstbranchforecast.com/2016/08/02/the-constitution-annotated-in-your-pocket/) (August 2, 2016)
 
-* [Publish the Constitution Annotated As Data](http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data) (September 17, 2014)
+* [Publish the Constitution Annotated As Data](https://web.archive.org/web/20141112153912/http://www.citizensforethics.org/blog/entry/publish-the-constitution-annotated-as-data) (September 17, 2014)
 
 * [The U.S. Constitution as Open Data? Not this Constitution Day](https://web.archive.org/web/20151203091108/http://sunlightfoundation.com/blog/2013/09/17/the-u-s-constitution-as-open-data-not-this-constitution-day/) (September 17, 2013)
 
