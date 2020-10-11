@@ -11,8 +11,8 @@ This list is neither complete nor reliable. Just a starting point.
 * Webpage: https://web.archive.org/web/20200403235612/https://www.uscp-fop.com/
 
 ## Library of Congress
-### https://guild2910.org/
-* Webpage AFSCME, Local 2910
+### AFSCME, Local 2910
+* Webpage https://guild2910.org/
 * Focus: Library of Congress Professional Guild
 * Last updated 2020-10-11
 
