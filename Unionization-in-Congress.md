@@ -12,45 +12,31 @@
 * [Notice of Proposed Amendments to Procedural Rules](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
 
 ## Section 220(d) Office of Compliance Rulemaking Process (support agency staff)
+* [Section 220(d)](https://www.law.cornell.edu/uscode/text/2/1351#d) of P.L. 104-1
 * [Advance Notice of Proposed Rulemaking for section 220(d) and 220(e)](https://www.congress.gov/crec/1996/03/06/CREC-1996-03-06-pt1-PgS1547-3.pdf) S1547 (March 6, 1996)
 * [Notice of Proposed Rulemaking for section 220(d)](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgS5070-2.pdf) S5070 (May 15, 1996)
 * [Notice of Proposed Rulemaking for section 220(d)](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgH5153-2.pdf) H5153 (May 15, 1996)
 * The [Concurrent resolution adopting regulations of the Office of Compliance with respect to Section 220(d) staff)](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) -- H. Con Res. 207 (Sept. 28, 1996). Here's the [actions page on the resolution](https://www.congress.gov/bill/104th-congress/house-concurrent-resolution/207/all-actions) from Congress.gov. Here's the debate from the Congressional Record in the [House](https://www.congress.gov/crec/1996/08/02/CREC-1996-08-02-pt1-PgH9898-3.pdf) and [Senate](https://www.congress.gov/crec/1996/09/28/CREC-1996-09-28-pt1-PgS11642.pdf).
 
-### Section 220(e) (on extent of coverage -- to leg staff?)
-* The relevant statue whereby the Board can exempt some employees from coverage [2 USC 1351](https://www.law.cornell.edu/uscode/text/2/1351#f)
-* [Notice of Proposed Rulemaking: section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) H5563-68 S 5552-56 (May 23, 1996)
-* [NPRM extenion of period for comment](https://www.govinfo.gov/content/pkg/CREC-1996-06-10/pdf/CREC-1996-06-10-pt1-PgH6114-6.pdf) H6114 (June 10, 1996) 
-* [Notice of Adoption of Regulations and Submission for Approval: section 220(e)](https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH10019-4.pdf) H10019 (September 4, 1996)
+### Section 220(e) Office of Compliance Rulemaking Process (personal, committee, leadership, and some House and Senate staff)
+* [Section 220(e)](https://www.law.cornell.edu/uscode/text/2/1351#e) of P.L. 104-1 
+* [Notice of Proposed Rulemaking for section 220(e)](https://www.congress.gov/crec/1996/05/23/CREC-1996-05-23-pt1-PgH5563-4.pdf) H5563-68 S 5552-56 (May 23, 1996)
+* [Notice of Proposed Rulemaking for section 220(e) Extension of Period for Comment](https://www.govinfo.gov/content/pkg/CREC-1996-06-10/pdf/CREC-1996-06-10-pt1-PgH6114-6.pdf) H6114 (June 10, 1996)
+* [Notice of Adoption of Final Regulations for section 220(e) and Submission for Approval by Congress](https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH10019-4.pdf) H10019 (September 4, 1996)
 > Based on its analysis of the foregoing, on the present rulemaking record, the Board has determined that:
 > Under the terms of the CAA, the requirements and exemptions of chapter 71 shall apply to covered employees who are employed in section 220(e)(2) offices in the same manner and to the same extent as those requirements
 > and exemptions are applied to covered employees in all other employing offices;
 > No additional exclusions from coverage of any covered employees of section 220(e) offices because of (i) a conflict of interest or appearance of conflict of interest or (ii) Congress’ constitutional responsibilities are required; and
 > In accord with section 220(e)(2)(H) of the CAA, eight additional offices beyond those identified in the Board’s NPR perform ‘‘comparable functions’’ to those offices identified in section 220(e)(2).
-> The Board is adopting final regulations that effectuate these conclusions. The Board’s reasoning for its determinations, together with its analysis of the comments received, is as follows:
+> The Board is adopting final regulations that effectuate these conclusions. 
 
-### Implementation of a resolution
+## Implementation of a resolution to adopt regulations
+The Office of Compliance stated the following with respect to how the House or Senate, acting individually or jointly, may approve regulations adopted by the Office of Compliance.
 
-VI. Method of Approval
-The Board received no comments on the
-method of approval for these regulations.
-Therefore, the Board continues to recommend
-that (1) the version of the regulations
-that shall apply to the Senate and employees
-of the Senate should be approved by
-the Senate by resolution; (2) the version of
-the regulations that shall apply to the House
-of Representatives and employees of the
-House of Representatives should be approved
-by the House of Representatives by resolution;
-and (3) the version of the regulations
-that apply to other covered employees and
-employing offices should be approved by concurrent
-resolution.
-
-
+> The Board received no comments on the method of approval for these regulations.Therefore, the Board continues to recommend that (1) the version of the regulations that shall apply to the Senate and employees of the Senate should be approved by the Senate by resolution; (2) the version of the regulations that shall apply to the House of Representatives and employees of the House of Representatives should be approved by the House of Representatives by resolution; and (3) the version of the regulations that apply to other covered employees and employing offices should be approved by concurrent resolution.
 
 ## Office of Compliance
+* Note: The Office of Compliance was renamed the Office of Congressional Workplace Rights under the Congressional Accountability Act of 1995 Reform Act, [P.L. 115-397](https://www.congress.gov/bill/115th-congress/senate-bill/3749) (December 21, 2018)
 * [Main website](https://www.compliance.gov/)
 * [Final regulations](https://www.compliance.gov/regulations-reports/final-regulations)
 * [Annual reports](https://www.compliance.gov/regulations-reports/reports/annual-reports)
