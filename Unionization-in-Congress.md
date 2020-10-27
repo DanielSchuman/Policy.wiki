@@ -9,12 +9,12 @@
 ## Office of Compliance Rules of Procedure
 * [Notice of Proposed Rulemaking on Rules of Procedure](https://www.congress.gov/crec/1995/11/14/CREC-1995-11-14-pt1-PgS17012-2.pdf) S17012 (Nov. 14, 1995)
 * [Adoption of Rules of Procedure](https://www.congress.gov/crec/1995/12/22/CREC-1995-12-22-pt1-PgS19239.pdf) S19239 (Dec. 22, 1995) 
+* [Notice of Proposed Amendments to Procedural Rules](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
 
 ## Section 220(d) Office of Compliance Rulemaking Process (support agency staff)
-* [Advanced Notice of Rulemaking for section 220(d) and 220(e)](https://www.congress.gov/crec/1996/03/06/CREC-1996-03-06-pt1-PgS1547-3.pdf) S1547 (March 6, 1996)
+* [Advance Notice of Proposed Rulemaking for section 220(d) and 220(e)](https://www.congress.gov/crec/1996/03/06/CREC-1996-03-06-pt1-PgS1547-3.pdf) S1547 (March 6, 1996)
 * [Notice of Proposed Rulemaking for section 220(d)](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgS5070-2.pdf) S5070 (May 15, 1996)
 * [Notice of Proposed Rulemaking for section 220(d)](https://www.congress.gov/crec/1996/05/15/CREC-1996-05-15-pt1-PgH5153-2.pdf) H5153 (May 15, 1996)
-* [Notice of Adoption of Rulemaking](https://www.congress.gov/crec/1996/07/11/CREC-1996-07-11-pt1-PgH7450-4.pdf), Office of Compliance -- Congressional Record H7454 (July 11, 1996)
 * The [Concurrent resolution adopting regulations of the Office of Compliance with respect to Section 220(d) staff)](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) -- H. Con Res. 207 (Sept. 28, 1996). Here's the [actions page on the resolution](https://www.congress.gov/bill/104th-congress/house-concurrent-resolution/207/all-actions) from Congress.gov. Here's the debate from the Congressional Record in the [House](https://www.congress.gov/crec/1996/08/02/CREC-1996-08-02-pt1-PgH9898-3.pdf) and [Senate](https://www.congress.gov/crec/1996/09/28/CREC-1996-09-28-pt1-PgS11642.pdf).
 
 ### Section 220(e) (on extent of coverage -- to leg staff?)
