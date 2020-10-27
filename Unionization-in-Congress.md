@@ -1,4 +1,4 @@
-## Legislation and Regulations
+## Congressional Unionization Legislation and Regulations
 * [Congressional Accountability Act](https://www.congress.gov/bill/104th-congress/senate-bill/2) -- P.L. 104-1 (Jan. 23, 1995); codified at [2 USC Chapter 24](https://www.law.cornell.edu/uscode/text/2/chapter-24) 
 * [Section 220(d)](https://www.law.cornell.edu/uscode/text/2/1351#d) of P.L. 104-1 concerns unionization for legislative support agency staff (i.e., not personal, committee, leadership, and some inside the House or Senate).
 * [Section 220(e)](https://www.law.cornell.edu/uscode/text/2/1351#e) of P.L. 104-1 concerns unionization for congressional staff (i.e., personal, committee, leadership, and some support office staff)
