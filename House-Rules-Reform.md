@@ -17,9 +17,11 @@
 * Congressional Progressive Caucus Center "Unrig the Rules Explainer" ([2020-10-06](https://static1.squarespace.com/static/5a5414caf9a61e90a854b98c/t/5f7c80d6a6e4a87041df1a62/1601994966517/6+Potential+Rules+Changes+in+the+117th+Congress.pdf))
 * Rules Committee Members' Day Hearing Video ([2020-10-1](https://rules.house.gov/video/rules-committee-members-day-hearing))
 * Select Committee on the Modernization of Congress [Recommendations](https://modernizecongress.house.gov/recommendations)
+
 ### 116th Congress
 * Section-By-Section Analysis of H. Res 6 Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS.pdf))
 * Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/BILLS-116hresPIH-hres6.pdf)) -- H. Res 6
+* Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
 * Rep. Andy Biggs ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Andy_Biggs_--_H._Rules_testimony.pdf)) -- H. Rules testimony
 * Rep. Suzanne Bonamici ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Suzanne_Bonamici_--_H._Rules_testimony.pdf)) -- H. Rules testimony
 * Rep. Mike Gallagher ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Mike_Gallagher_--_H._Rules_testimony.pdf)) -- H. Rules testimony
@@ -37,7 +39,7 @@
 
 ## News Stories
 
-### September
+### 2018
 * **More Problem Solvers Members Pledge to Tie Speaker Vote to Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-27](https://www.rollcall.com/news/politics/problem-solvers-members-pledge-tie-speaker-vote-rule-changes))
 * **A New Petition From House Democrats Could Complicate Nancy Pelosi’s Future**, Elaina Plott, The Atlantic ([2018-09-19](https://www.theatlantic.com/politics/archive/2018/09/nancy-pelosi-house-democrats/570781/))
 * **15 Members Pledge to Withhold Speaker Vote Without Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-13](https://www.rollcall.com/news/politics/15-members-pledge-to-withhold-speaker-vote-without-rule-changes))
@@ -46,22 +48,15 @@
 * **Time to Reform the House Rules,** Daniel Schuman, Demand Progress ([2018-09-12](https://medium.com/demand-progress/time-to-reform-the-house-rules-984a80b6ebbc))
 * **Dems vow rules overhaul to empower members if House flips,** Mike Lillis, the Hill ([2018-09-01](http://thehill.com/homenews/house/403531-dems-vow-rules-overhaul-empower-members-if-house-flips))
 * **Too Soon for Rules Talk, Uneasy House Members Say,** Lindsey McPherson, Roll Call ([2018-09-11](https://www.rollcall.com/news/politics/house-members-uneasy-rules-discussion-ahead-midterm-decision))
-
-### August
-
-### July
-
-### June
 * **There’s a Right Way to Overhaul Congress,** Jonathan Bernstein, Bloomberg ([2018-06-19](https://www.bloomberg.com/view/articles/2018-06-19/there-s-a-right-way-to-overhaul-congress))
 * **Can the House Speakership Be Saved? These Lawmakers Have an Idea,** Carl Hulse, New York Times ([2018-06-16](https://www.nytimes.com/2018/06/16/us/politics/house-speaker-reform.html))
 
-### Previous
-
+### 2016
 * **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
 
 ## Other Resources
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
-* Members' Day Hearing on Proposed Rules Changes for the 116th Congress ([2018-09-13](https://rules.house.gov/bill/115/subcommittee-hearing-0)) ([video](https://www.youtube.com/watch?v=MG_Zb3qgUxc&feature=youtu.be))
+
 
 ## Proposals to reform House Rules in previous Congresses
 * **Strengthening Congressional Oversight Over the Intelligence Community**, released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
