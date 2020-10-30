@@ -69,3 +69,4 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 
 ## Other Resources & Historic Reports
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
+* Final Report from the Joint Committee on the Organization of Congress ([December 1993](https://s3.amazonaws.com/demandprogress/documents/H_Rpt_103-413_Final_Report_JCOG.pdf))
