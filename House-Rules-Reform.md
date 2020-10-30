@@ -1,5 +1,8 @@
 ## Civil Society Proposals
+### 117th Congress
 * **Legislative Language Proposals for the 117th Congress House Rules Prepared by Daniel Schuman and Taylor J. Swift, Demand Progress** ([2020](https://s3.amazonaws.com/demandprogress/letters/Ideas_for_Updating_the_House_Democratic_Caucus_Rules__117th_Congress.pdf))
+* Bipartisan Coalition Letter Urging Congress to Include Inherent Contempt Fines Provision in House Rules Package ([2020-10-22](https://goodgovernmentnow.org/2020/10/22/bipartisan-coalition-letter-urging-congress-to-include-inherent-contempt-fines-in-house-rules-package/))
+### 116th Congress
 * **Legislative Language Proposals for the 116th Congress House Rules Prepared by Daniel Schuman, Demand Progress** ([2018-12-05](https://s3.amazonaws.com/demandprogress/reports/116th_Congress_House_Rules_Reform_Legislative_Language_2018-12-05.pdf))
 * **Coalition Proposals for Strengthening Congressional Oversight of the Intelligence Community** ([2018-11-16](https://s3.amazonaws.com/demandprogress/letters/Oversight_of_the_IC_2018-11-16.pdf))
 * **Demand Progress White Paper** ([2018-09-12](https://s3.amazonaws.com/demandprogress/reports/House_Rules_Reform_Recommendation_2018-09-12.pdf)); Letter from 20 organizations and 8 congressional experts [2018-09-12](https://s3.amazonaws.com/demandprogress/letters/Rules_Reform_Letter_2018-09-12.pdf))
@@ -8,6 +11,12 @@
 * **Good Government now: Proposed Inherent Contempt Enforcement Rule for the U.S. House -- [summary](https://s3.amazonaws.com/demandprogress/documents/Summary_Inherent_Contempt_Enforcement_Rule.pdf) and [rule text](https://s3.amazonaws.com/demandprogress/documents/House_rule_on_inherent_contempt_Rosenberg.pdf)**
 
 ## Congressional Proposals
+### 117th Congress
+* Summary of the House Rules Committee Members' Day Hearing ([2020-10-14](https://firstbranchforecast.com/2020/10/14/what-happened-at-the-house-rules-committee-member-day-hearing/)
+* Congressional Progressive Caucus Center "Unrig the Rules Explainer" ([2020-10-06](https://static1.squarespace.com/static/5a5414caf9a61e90a854b98c/t/5f7c80d6a6e4a87041df1a62/1601994966517/6+Potential+Rules+Changes+in+the+117th+Congress.pdf))
+* Rules Committee Members' Day Hearing Video ([2020-10-1](https://rules.house.gov/video/rules-committee-members-day-hearing))
+* Select Committee on the Modernization of Congress [Recommendations](https://modernizecongress.house.gov/recommendations)
+### 116th Congress
 * Section-By-Section Analysis of H. Res 6 Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS.pdf))
 * Adopting the Rules for the 116th Congress ([2019-01-01](https://docs.house.gov/billsthisweek/20181231/BILLS-116hresPIH-hres6.pdf)) -- H. Res 6
 * Rep. Andy Biggs ([2018-09-13](https://s3.amazonaws.com/demandprogress/testimony/2018-09-13_Rep._Andy_Biggs_--_H._Rules_testimony.pdf)) -- H. Rules testimony
