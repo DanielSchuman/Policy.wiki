@@ -11,6 +11,21 @@
 * **Good Government Now recommendations on Civil Enforcement of Congressional Subpoenas** ([2018-07-31](https://goodgovernmentnow.org/2018/09/22/ggn-rule-on-civil-enforcement-of-congressional-subpoenas/))
 * **Good Government now: Proposed Inherent Contempt Enforcement Rule for the U.S. House -- [summary](https://s3.amazonaws.com/demandprogress/documents/Summary_Inherent_Contempt_Enforcement_Rule.pdf) and [rule text](https://s3.amazonaws.com/demandprogress/documents/House_rule_on_inherent_contempt_Rosenberg.pdf)**
 
+### 115th Congress
+* **Strengthening Congressional Oversight Over the Intelligence Community**, released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
+* **Coalition letter in support of security clearances for HPSCI staff** ([2016-03-18](https://s3.amazonaws.com/demandprogress/letters/2016-03-18_Letter_Supporting_Funds_for_Clearances_for_HPSCI_Personal_Offices.pdf))
+
+### 114th Congress
+* **Congressional Oversight of National Security: Reform Agenda**, released by a coalition of organizations. Daniel Schuman is the point of contact. ([2014-12](https://s3.amazonaws.com/demandprogress/reports/2014-12_Congressional_Oversight_Of_National_Security_White_Paper.pdf))
+* **Recommendations for Updating House Rules for the 114th Congress**, released by Citizens for Responsibility and Ethics in Washington, the Sunlight Foundation, and
+the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](https://s3.amazonaws.com/demandprogress/documents/10-7-14_114th_Congress_Updating_House_Rules.pdf))
+
+### 113th Congress
+* **House Rules Changes: Sunlight's Proposals for the 113th Congress**. Daniel Schuman is the point of contact. ([2012](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Sunlight's%20Proposal%20for%20113th%20House%20Rules.pdf))
+
+### 112th Congress
+* **House Rules Changes: Sunlight’s Proposals for the 112th Congress**. Daniel Schuman is the point of contact. ([2010-09-16](https://s3.amazonaws.com/demandprogress/documents/2010-09-16_Sunlight_Proposal_for_House_Rules_Changes_for_112th_Congress.pdf))
+
 ## Congressional Proposals
 ### 117th Congress
 * Summary of the House Rules Committee Members' Day Hearing ([2020-10-14](https://firstbranchforecast.com/2020/10/14/what-happened-at-the-house-rules-committee-member-day-hearing/)
@@ -36,9 +51,7 @@
 * Rep. Steny Hoyer ([2018-09-12](https://s3.amazonaws.com/demandprogress/testimony/2018-09-12_Rep._Steny_Hoyer_Speech.pdf)) -- Speech ([video here](https://www.facebook.com/WhipHoyer/videos/330640497683672/))
 * Letter from 8 Democrats on HPSCI on Security Clearances for Staff ([2016-03-22](https://s3.amazonaws.com/demandprogress/documents/2016-03-22_House_Intel_Members_request_staff_designees.pdf))
 
-
 ## News Stories
-
 ### 2018
 * **More Problem Solvers Members Pledge to Tie Speaker Vote to Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-27](https://www.rollcall.com/news/politics/problem-solvers-members-pledge-tie-speaker-vote-rule-changes))
 * **A New Petition From House Democrats Could Complicate Nancy Pelosi’s Future**, Elaina Plott, The Atlantic ([2018-09-19](https://www.theatlantic.com/politics/archive/2018/09/nancy-pelosi-house-democrats/570781/))
@@ -54,18 +67,5 @@
 ### 2016
 * **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
 
-## Other Resources
+## Other Resources & Historic Reports
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
-
-
-## Proposals to reform House Rules in previous Congresses
-* **Strengthening Congressional Oversight Over the Intelligence Community**, released by R Street Institute, Demand Progress, Freedom Works, and the Electronic Frontier Foundation. ([2016-09-13](https://s3.amazonaws.com/demandprogress/reports/Strengthening_Congressional_Oversight_of_the_IC_White_Paper_Sept_2016.pdf)). Letter from a bipartisan group of 33 organizations endorsing the recommendations. ([2016-09-13](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf))
-* **Coalition letter in support of security clearances for HPSCI staff** ([2016-03-18](https://s3.amazonaws.com/demandprogress/letters/2016-03-18_Letter_Supporting_Funds_for_Clearances_for_HPSCI_Personal_Offices.pdf))
-* **Congressional Oversight of National Security: Reform Agenda**, released by a coalition of organizations. Daniel Schuman is the point of contact. ([2014-12](https://s3.amazonaws.com/demandprogress/reports/2014-12_Congressional_Oversight_Of_National_Security_White_Paper.pdf))
-* **Recommendations for Updating House Rules for the 114th Congress**, released by Citizens for Responsibility and Ethics in Washington, the Sunlight Foundation, and
-the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](https://s3.amazonaws.com/demandprogress/documents/10-7-14_114th_Congress_Updating_House_Rules.pdf))
-* **House Rules Changes: Sunlight's Proposals for the 113th Congress**. Daniel Schuman is the point of contact. ([2012](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/Sunlight's%20Proposal%20for%20113th%20House%20Rules.pdf))
-* **House Rules Changes: Sunlight’s Proposals for the 112th Congress**. Daniel Schuman is the point of contact. ([2010-09-16](https://s3.amazonaws.com/demandprogress/documents/2010-09-16_Sunlight_Proposal_for_House_Rules_Changes_for_112th_Congress.pdf))
-
-## Historic Reports
-* Final Report on the Organization of Congress by the Joint Committee on the Organization of Congress ([December 1993](https://s3.amazonaws.com/demandprogress/documents/H_Rpt_103-413_Final_Report_JCOG.pdf))
