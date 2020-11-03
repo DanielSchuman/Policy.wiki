@@ -5,9 +5,13 @@
 * "Electing the Speaker of the House of Representatives: Frequently Asked Questions" ([CRS](https://www.everycrsreport.com/reports/R44243.html)) (2018)
 * "House Leadership Structure: Overview of Party Organization" ([CRS](https://www.everycrsreport.com/reports/RS20930.html)) (2003)
 * "House Standing Committee Chairs and Ranking Minority Members: Rules Governing Selection Procedures" ([CRS](https://www.everycrsreport.com/reports/RS21165.html)) (2017)
+* "House Committee Chairs: Considerations, Decisions, and Actions as One Congress Ends and a New Congress Begins" ([CRS](https://www.everycrsreport.com/reports/RL34679.html)) (2018)
 * "House Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-151.html)) (2014)
+* "House Subcommittees: Assignment Process" ([CRS](https://www.everycrsreport.com/reports/98-610.html)) (2007)
+* "House Rules Manual: Summary of Contents" (CRS](https://www.everycrsreport.com/reports/98-262.html)) (2017)
 * Rules of the House of Representatives ([Rules Committee](https://rules.house.gov/rules-and-resources))
 * Precedents of the United States House of Representatives ([GPO](https://www.govinfo.gov/collection/precedents-of-the-house?path=/gpo/Precedents%20of%20the%20U.S.%20House%20of%20Representatives/000-Precedents%20of%20the%20U.S.%20House%20of%20Representatives%20(2017%20series)))
+* "Parliamentary Reference Sources: House of Representatives" ([CRS](https://www.everycrsreport.com/reports/RL30787.html)) (2019)
 * Democratic Caucus Rules ([Democratic Caucus](https://www.dems.gov/caucus-rules-of-116th-congress))
 * "Who Steers the Ship? An Examination of House Steering and Policy Committee Membership" ([First Branch Forecast](https://firstbranchforecast.com/2020/07/20/who-steers-the-ship-an-examination-of-house-steering-and-policy-committee-membership-in-the-116th-congress/)) (2020) 
 * Republican Conference Rules ([Republican Conference](https://www.gop.gov/conference-rules-of-the-116th-congress/))
@@ -16,8 +20,11 @@
 # In the Senate
 * "The First Day of a New Congress: A Guide to Proceedings on the Senate Floor" ([CRS](https://www.everycrsreport.com/reports/RS20722.html)) (2018)
 * "Changing the Cloture Rule at the Start of a New Congress" ([CRS](https://www.everycrsreport.com/reports/R44709.html)) (2016)
+* "Parliamentary Reference Sources: Senate" ([CRS](https://crsreports.congress.gov/product/pdf/RL/RL30788)) (2019)
 * "Senate Leadership Structure: Overview of Party Organization" ([CRS](https://www.everycrsreport.com/reports/RS20933.html)) (2006)
+* "Senate Leadership: Whip Organization" ([CRS](https://www.everycrsreport.com/reports/RS20887.html)) (2003)
 * "Senate Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-183.html)) (2014)
+* "Assignment to Senate Subcommittees" ([CRS](https://www.everycrsreport.com/reports/98-635.html)) (2005)
 * "Senate Republican Conference Rules" ([Republican Conference](https://www.republican.senate.gov/public/_cache/files/8b17dea9-21b7-4087-af04-c52864a56adc/0FFC93AFF6BDC98E9310D283EE616A4F.updated-6.10.19-conferencerules.pdf))
 * "Senate Democratic Caucus Rules" -- not publicly available
 
