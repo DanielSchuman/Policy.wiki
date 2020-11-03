@@ -54,4 +54,11 @@
 # Additional Resources
 * "New Member Resource Center" ([Congressional Management Foundation](https://www.congressfoundation.org/congressional-operations/new-member-resource-center))
 * "First Branch Forecast Newsletter" ([First Branch Forecast](https://firstbranchforecast.com/))
+* "Congressional Procedures, Rules, and Norms" ([GovTrack](https://www.govtrack.us/congressional-procedures))
 
+# Reference Books
+* "Surviving Inside Congress" ([Congressional Institute](https://www.congressionalinstitute.org/2017/08/11/congressional-institute-publishes-fifth-edition-of-capitol-hill-guidebook/))
+* "Congressional Procedure: A Practical Guide to the Legislative Process in the U.S. Congress" (TheCapitolNet)
+* "Inside Congress: A Guide for Navigating the Politics of the House and Senate Floors" (Brookings)
+* "Senate Procedure and Practice: Fourth Edition) (Martin Gold)
+* "When Congress Comes Calling: A Primer on the Principles, Practices, and Pragmatics of Legislative Inquiry" ([Project on Government Oversight](https://archive.constitutionproject.org/documents/when-congress-comes-calling-2/)))
