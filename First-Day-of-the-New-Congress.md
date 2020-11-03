@@ -18,7 +18,7 @@
 * "The First Day of a New Congress: A Guide to Proceedings on the Senate Floor" ([CRS](https://www.everycrsreport.com/reports/RS20722.html)) (2018)
 * "Changing the Cloture Rule at the Start of a New Congress" ([CRS](https://www.everycrsreport.com/reports/R44709.html)) (2016)
 * "Senate Leadership Structure: Overview of Party Organization" ([CRS](https://www.everycrsreport.com/reports/RS20933.html)) (2006)
-* "https://github.com/DanielSchuman/Policy/wiki/First-Day-of-the-New-Congress" ([CRS](https://www.everycrsreport.com/reports/98-183.html)) (2014)
+* "Senate Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-183.html)) (2014)
 * "Senate Republican Conference Rules" ([Republican Conference](https://www.republican.senate.gov/public/_cache/files/8b17dea9-21b7-4087-af04-c52864a56adc/0FFC93AFF6BDC98E9310D283EE616A4F.updated-6.10.19-conferencerules.pdf))
 * "Senate Democratic Caucus Rules" -- not publicly available
 
