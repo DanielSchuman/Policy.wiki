@@ -1,5 +1,7 @@
 This list is neither complete nor reliable. Just a starting point.
 
+# Unions in Congress
+
 ## Architect of the Capitol
 ### AFSCME Local 626
 * Webpage: [https://districtcouncil20.org/local-unions/local-626/](https://districtcouncil20.org/local-unions/local-626/)
@@ -47,3 +49,25 @@ This list is neither complete nor reliable. Just a starting point.
 * Focus:
 * Last updated:
 * Notes: district 14? https://www.afge.org/districts/district-14/district-staff--coordinators/
+
+# Unions in other legislatures/ parliaments
+
+## United Kingdom
+
+### Unite the Union [Parliamentary Staff Branch](http://unitepsbranch.org/)
+* "The Unite Parliamentary Staff Branch is the only union representing staff of MPs, in constituency offices and in Westminster."
+* 25 year [history of the union](http://unitepsbranch.org/wp-content/uploads/2011/02/Branch_History.pdf)
+ 
+
+### [Public and Commercial Service Union](https://www.pcs.org.uk/) (PCS)  [Parliamentary Sector Group](https://www.pcs.org.uk/public-sector-group)
+* "We have members working for parliamentary bodies" -- claims 800 staff in parliament (see [story](https://www.theguardian.com/politics/2020/jun/04/uk-parliament-union-threatens-action-after-mps-queuing-chaos))
+
+### House of Lords on [trade union membership](https://publications.parliament.uk/pa/ld/ldhandbk/hdbk12.htm)
+* Parliamentary staff are encouraged to join an appropriate trade union. The following unions have been recognized--
+** Prospect (formerly Institution of Professionals, Managers and Specialists) -- representing Hansard grades
+** Public and Commercial Services Union -- representing Executive and Clerical grades, Catering grades above D2 (RD), Doorkeepers, Attendants and Housekeepers 
+** GMB Food and Leisure Section -- representing Catering staff in the Refreshment Department 
+* The House of Lords' Whitley Committee is the joint body of management and staff (unions)
+
+### House of Commons
+* FDA 
