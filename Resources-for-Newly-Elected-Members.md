@@ -61,4 +61,4 @@
 * "Congressional Procedure: A Practical Guide to the Legislative Process in the U.S. Congress" (TheCapitolNet)
 * "Inside Congress: A Guide for Navigating the Politics of the House and Senate Floors" (Brookings)
 * "Senate Procedure and Practice: Fourth Edition) (Martin Gold)
-* "When Congress Comes Calling: A Primer on the Principles, Practices, and Pragmatics of Legislative Inquiry" ([Project on Government Oversight](https://archive.constitutionproject.org/documents/when-congress-comes-calling-2/)))
+* "When Congress Comes Calling: A Primer on the Principles, Practices, and Pragmatics of Legislative Inquiry" ([Project on Government Oversight](https://archive.constitutionproject.org/documents/when-congress-comes-calling-2/))
