@@ -3,7 +3,6 @@
 * "Party Leaders in the House: Election, Duties, and Responsibilities" ([CRS](https://www.everycrsreport.com/reports/RS20881.html)) (2018)
 * "How the House Elects a Speaker" ([Congressional Institute](https://www.congressionalinstitute.org/2018/12/28/how-the-house-elects-its-speaker/)) (2018)
 * "Electing the Speaker of the House of Representatives: Frequently Asked Questions" ([CRS](https://www.everycrsreport.com/reports/R44243.html)) (2018)
-* "Party Leaders in the House: Election, Duties, and Responsibilities" ([CRS](https://www.everycrsreport.com/reports/RS20881.html)) (2018)
 * "House Leadership Structure: Overview of Party Organization" ([CRS](https://www.everycrsreport.com/reports/RS20930.html)) (2003)
 * "House Standing Committee Chairs and Ranking Minority Members: Rules Governing Selection Procedures" ([CRS](https://www.everycrsreport.com/reports/RS21165.html)) (2017)
 * "House Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-151.html)) (2014)
