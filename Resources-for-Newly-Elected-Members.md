@@ -16,7 +16,7 @@
 * "House Subcommittees: Assignment Process" ([CRS](https://www.everycrsreport.com/reports/98-610.html)) (2007)
 
 ## Chamber Rules
-* "House Rules Manual: Summary of Contents" (CRS](https://www.everycrsreport.com/reports/98-262.html)) (2017)
+* "House Rules Manual: Summary of Contents" ([CRS](https://www.everycrsreport.com/reports/98-262.html)) (2017)
 * Rules of the House of Representatives ([Rules Committee](https://rules.house.gov/rules-and-resources))
 * Precedents of the United States House of Representatives ([GPO](https://www.govinfo.gov/collection/precedents-of-the-house?path=/gpo/Precedents%20of%20the%20U.S.%20House%20of%20Representatives/000-Precedents%20of%20the%20U.S.%20House%20of%20Representatives%20(2017%20series)))
 * "Parliamentary Reference Sources: House of Representatives" ([CRS](https://www.everycrsreport.com/reports/RL30787.html)) (2019)
