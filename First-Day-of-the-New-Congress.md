@@ -25,17 +25,13 @@
 * Democratic Caucus Rules ([Democratic Caucus](https://www.dems.gov/caucus-rules-of-116th-congress))
 * "Who Steers the Ship? An Examination of House Steering and Policy Committee Membership" ([First Branch Forecast](https://firstbranchforecast.com/2020/07/20/who-steers-the-ship-an-examination-of-house-steering-and-policy-committee-membership-in-the-116th-congress/)) (2020) 
 * Republican Conference Rules ([Republican Conference](https://www.gop.gov/conference-rules-of-the-116th-congress/))
-
+* "Recommendations for Updating the House Rules: 117th Congress" ([Demand Progress](https://s3.amazonaws.com/demandprogress/reports/Recommendation_for_Updating_the_House_Rules_117th_Congress.pdf)) (2020)
+* "Recommendations for Updating the House Democratic Caucus Rules: 117th Congress" ([Demand Progress Education Fund](https://s3.amazonaws.com/demandprogress/letters/Ideas_for_Updating_the_House_Democratic_Caucus_Rules__117th_Congress.pdf)) (2020)
 
 # In the Senate
 
 ## First Day
 * "The First Day of a New Congress: A Guide to Proceedings on the Senate Floor" ([CRS](https://www.everycrsreport.com/reports/RS20722.html)) (2018)
-
-## Chamber Rules
-* Senate Rules, Standing Orders, and Other Resources ([Senate Rules](https://www.senate.gov/reference/reference_index_subjects/Rules_and_Procedure_vrd.htm))
-* "Changing the Cloture Rule at the Start of a New Congress" ([CRS](https://www.everycrsreport.com/reports/R44709.html)) (2016)
-* "Parliamentary Reference Sources: Senate" ([CRS](https://crsreports.congress.gov/product/pdf/RL/RL30788)) (2019)
 
 ## Leadership
 * "Senate Leadership Structure: Overview of Party Organization" ([CRS](https://www.everycrsreport.com/reports/RS20933.html)) (2006)
@@ -44,6 +40,12 @@
 ## Committees
 * "Senate Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-183.html)) (2014)
 * "Assignment to Senate Subcommittees" ([CRS](https://www.everycrsreport.com/reports/98-635.html)) (2005)
+
+## Chamber Rules
+* Senate Rules, Standing Orders, and Other Resources ([Senate Rules](https://www.senate.gov/reference/reference_index_subjects/Rules_and_Procedure_vrd.htm))
+* "Changing the Cloture Rule at the Start of a New Congress" ([CRS](https://www.everycrsreport.com/reports/R44709.html)) (2016)
+* "Parliamentary Reference Sources: Senate" ([CRS](https://crsreports.congress.gov/product/pdf/RL/RL30788)) (2019)
+* "Recommendations for Strengthening the Senate" ([Demand Progress](https://s3.amazonaws.com/demandprogress/reports/Recommendations_for_Strengthening_the_Senate_-_117th_Congress.pdf)) (2020)
 
 ## Caucus and Conference Rules
 * "Senate Republican Conference Rules" ([Republican Conference](https://www.republican.senate.gov/public/_cache/files/8b17dea9-21b7-4087-af04-c52864a56adc/0FFC93AFF6BDC98E9310D283EE616A4F.updated-6.10.19-conferencerules.pdf))
