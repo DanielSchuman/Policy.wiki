@@ -51,4 +51,7 @@
 * "Senate Republican Conference Rules" ([Republican Conference](https://www.republican.senate.gov/public/_cache/files/8b17dea9-21b7-4087-af04-c52864a56adc/0FFC93AFF6BDC98E9310D283EE616A4F.updated-6.10.19-conferencerules.pdf))
 * "Senate Democratic Caucus Rules" -- not publicly available
 
+# Additional Resources
+* "New Member Resource Center" ([Congressional Management Foundation](https://www.congressfoundation.org/congressional-operations/new-member-resource-center))
+* "First Branch Forecast Newsletter" ([First Branch Forecast](https://firstbranchforecast.com/))
 
