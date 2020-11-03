@@ -8,7 +8,7 @@
 * "House Standing Committee Chairs and Ranking Minority Members: Rules Governing Selection Procedures" ([CRS](https://www.everycrsreport.com/reports/RS21165.html)) (2017)
 * "House Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-151.html)) (2014)
 * Rules of the House of Representatives ([Rules Committee](https://rules.house.gov/rules-and-resources))
-* Precedents of the United States House of Representatives ([GPO](https://www.govinfo.gov/collection/precedents-of-the-house?path=/gpo/Precedents%20of%20the%20U.S.%20House%20of%20Representatives/000-Precedents%20of%20the%20U.S.%20House%20of%20Representatives%20(2017%20series))
+* Precedents of the United States House of Representatives ([GPO](https://www.govinfo.gov/collection/precedents-of-the-house?path=/gpo/Precedents%20of%20the%20U.S.%20House%20of%20Representatives/000-Precedents%20of%20the%20U.S.%20House%20of%20Representatives%20(2017%20series)))
 * Democratic Caucus Rules ([Democratic Caucus](https://www.dems.gov/caucus-rules-of-116th-congress))
 * "Who Steers the Ship? An Examination of House Steering and Policy Committee Membership" ([First Branch Forecast](https://firstbranchforecast.com/2020/07/20/who-steers-the-ship-an-examination-of-house-steering-and-policy-committee-membership-in-the-116th-congress/)) (2020) 
 * Republican Conference Rules ([Republican Conference](https://www.gop.gov/conference-rules-of-the-116th-congress/))
