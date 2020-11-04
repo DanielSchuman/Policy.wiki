@@ -62,3 +62,7 @@
 * "Inside Congress: A Guide for Navigating the Politics of the House and Senate Floors" (Brookings)
 * "Senate Procedure and Practice: Fourth Edition) (Martin Gold)
 * "When Congress Comes Calling: A Primer on the Principles, Practices, and Pragmatics of Legislative Inquiry" ([Project on Government Oversight](https://archive.constitutionproject.org/documents/when-congress-comes-calling-2/))
+
+# Hiring Resources
+* [The Progressive Talent Pipeline](https://progressivetalentpipeline.org/)
+* House Democratic Caucus [resume bank](https://www.majorityleader.gov/Resumes) and [Job Announcements](https://www.majorityleader.gov/Jobs); House Republican Conference [resume bank](https://www.gop.gov/gop-resume-bank/) + [resume bank 2](https://platform.gulfpartyline.com/gopjobs); Demand Progress's Twitter account for all capitol hill [jobs](https://twitter.com/opengovjobs) 
