@@ -62,6 +62,7 @@
 * "Inside Congress: A Guide for Navigating the Politics of the House and Senate Floors" (Brookings)
 * "Senate Procedure and Practice: Fourth Edition) (Martin Gold)
 * "When Congress Comes Calling: A Primer on the Principles, Practices, and Pragmatics of Legislative Inquiry" ([Project on Government Oversight](https://archive.constitutionproject.org/documents/when-congress-comes-calling-2/))
+* "The Art of Congressional Oversight: Second Edition" ([Project on Government Oversight](http://www.pogoarchives.org/m/coi/pogo-the-art-of-congressional-oversight-handbook.pdf))
 
 # Hiring Resources
 * [The Progressive Talent Pipeline](https://progressivetalentpipeline.org/)
