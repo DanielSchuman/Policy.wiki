@@ -14,6 +14,7 @@
 * "House Committee Chairs: Considerations, Decisions, and Actions as One Congress Ends and a New Congress Begins" ([CRS](https://www.everycrsreport.com/reports/RL34679.html)) (2018)
 * "House Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-151.html)) (2014)
 * "House Subcommittees: Assignment Process" ([CRS](https://www.everycrsreport.com/reports/98-610.html)) (2007)
+* "116th Congress Update: How House Committees Get Their Money" ([First Branch Forecast](https://firstbranchforecast.com/2020/07/23/116th-congress-update-how-house-committees-get-their-money/)) (July 2020)
 
 ## Chamber Rules
 * "House Rules Manual: Summary of Contents" ([CRS](https://www.everycrsreport.com/reports/98-262.html)) (2017)
@@ -40,6 +41,7 @@
 ## Committees
 * "Senate Committees: Categories and Rules for Committee Assignments" ([CRS](https://www.everycrsreport.com/reports/98-183.html)) (2014)
 * "Assignment to Senate Subcommittees" ([CRS](https://www.everycrsreport.com/reports/98-635.html)) (2005)
+* "116th Congress Update: How Senate Committees Get Their Money" ([First Branch Forecast](https://firstbranchforecast.com/2020/07/23/2020-update-how-senate-committees-get-their-money/)) (July 2020)
 
 ## Chamber Rules
 * Senate Rules, Standing Orders, and Other Resources ([Senate Rules](https://www.senate.gov/reference/reference_index_subjects/Rules_and_Procedure_vrd.htm))
