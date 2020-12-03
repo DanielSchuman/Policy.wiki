@@ -48,3 +48,14 @@ The Office of Compliance stated the following with respect to how the House or S
 
 ## New stories and other resources
 * [Congress Staff May Not Gain Right to Union](https://www.nytimes.com/1996/07/23/us/congress-staff-may-not-gain-right-to-union.html), New York Times (July 23, 1996)
+
+## Comments on Unionization Rulemaking
+* [Secretary of the Senate](https://s3.amazonaws.com/demandprogress/documents/Secretary_of_the_Senate_comments_on_unionization_1996-04-11.pdf) (April 4, 1996)
+* [AFSCME](https://s3.amazonaws.com/demandprogress/documents/AFSCME_comments_on_unionzation_1996-04-05.pdf) (April 5, 1996)
+* [Teamsters](https://s3.amazonaws.com/demandprogress/documents/Teamsters_comments_on_unionization_1996-04-05.pdf) (April 5, 1996)
+* [American Federation of Government Employees](https://s3.amazonaws.com/demandprogress/documents/AFGE_comments_on_unionization_NPRM_1996-04-09.pdf) (April 9, 1996)
+* [AFL CIO](https://s3.amazonaws.com/demandprogress/documents/AFL_CIO_comments_on_unionization_1996-04-11.pdf) (April 11, 1996)
+* [AFL CIO](https://s3.amazonaws.com/demandprogress/AFLCIO_comments_on_unionization_1996-07-01/AFL_CIO_2d_comments.pdf) (July 1, 1996)
+* [Secretary of the Senate](https://s3.amazonaws.com/demandprogress/documents/Secretary_of_the_Senate_1996-07-01.pdf) (July 1, 1996)
+* [House Education Committee](https://s3.amazonaws.com/demandprogress/documents/House_Education_Cmte_1996-07-02.pdf) (July 2, 1996)
+* [Rep. Radanovich](https://s3.amazonaws.com/demandprogress/documents/Rep_Radanovich_comments_on_unionization_1996-07-02.pdf) (July 2, 1996)
