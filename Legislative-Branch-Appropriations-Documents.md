@@ -561,3 +561,4 @@ _Not Applicable_
 
 # Historic Budget Justifications
 * [Fiscal Year 2001](https://www.govinfo.gov/content/pkg/CHRG-106hhrg61922/html/CHRG-106hhrg61922.htm)
+* [Fiscal Year 1976](https://www.govinfo.gov/content/pkg/CHRG-94shrg51060Op1/pdf/CHRG-94shrg51060Op1.pdf)
