@@ -64,7 +64,7 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 ### House
 Subcommittee Print - _not available_
 
-Part I: [Justification of the Budget Estimates](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf)
+Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/pkg/CHRG-116hhrg35766/pdf/CHRG-116hhrg35766.pdf)
 
 Part II: [Record of the Fiscal Year 2020 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-116hhrg36866/pdf/CHRG-116hhrg36866.pdf)
 
