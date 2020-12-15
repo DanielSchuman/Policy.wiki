@@ -563,6 +563,7 @@ _Not Applicable_
 * [Fiscal Year 2004](https://www.govinfo.gov/content/pkg/CHRG-108hhrg87100/html/CHRG-108hhrg87100.htm)
 * [Fiscal Year 2003](https://www.govinfo.gov/content/pkg/CHRG-107hhrg77842/html/CHRG-107hhrg77842.htm)
 * [Fiscal Year 2001](https://www.govinfo.gov/content/pkg/CHRG-106hhrg61922/html/CHRG-106hhrg61922.htm)
+* [Fiscal Year 1999](https://www.govinfo.gov/content/pkg/CHRG-105hhrg45485/html/CHRG-105hhrg45485.htm)
 
 # Historic Senate Budget Justifications
 * [Fiscal Year 2007](https://www.govinfo.gov/content/pkg/CHRG-109shrg25765/pdf/CHRG-109shrg25765.pdf)
