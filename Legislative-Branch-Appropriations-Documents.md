@@ -559,6 +559,7 @@ Appropriations Resolution, 2013. (H.J.Res. 117), Enacted September 28, 2012; eff
 #### Supplemental Appropriations
 _Not Applicable_
 
-# Historic Budget Justifications
+# Historic House Budget Justifications
+* [Fiscal Year 2004](https://www.govinfo.gov/content/pkg/CHRG-108hhrg87100/html/CHRG-108hhrg87100.htm)
 * [Fiscal Year 2001](https://www.govinfo.gov/content/pkg/CHRG-106hhrg61922/html/CHRG-106hhrg61922.htm)
 * [Fiscal Year 1976](https://www.govinfo.gov/content/pkg/CHRG-94shrg51060Op1/pdf/CHRG-94shrg51060Op1.pdf)
