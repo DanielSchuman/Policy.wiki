@@ -20,6 +20,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [House Administration Committee Activity Reports, Organizational Meetings, and Committee Expenses](https://github.com/DanielSchuman/Policy/wiki/House-Administration-Committee-Activity-Reports,-Organizational-Meetings,-and-Committee-Expenses)
 * [Senate Rules Committee docs](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Committee)
 * [Committee prints](https://github.com/DanielSchuman/Policy/wiki/Committee-Prints)
+* [Senate Organizing Resolutions](https://github.com/DanielSchuman/Policy/wiki/Senate-Organizing-Resolutions)
 
 ## Resources on Congress
 * [Caucus and Conference Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules)
