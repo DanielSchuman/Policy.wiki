@@ -27,4 +27,5 @@
 
 ## 107th Congress
 * Congressional Record, January 3, 2001 [page 8](https://www.govinfo.gov/content/pkg/CRECB-2001-pt1/pdf/CRECB-2001-pt1-issue-2001-01-03.pdf#page=8) (a series of 12 unanimous consent requests)
+* S. Res 8, A resolution relative to Senate procedure in the 107th Congress [link](https://www.congress.gov/bill/107th-congress/senate-resolution/8/) 
 
