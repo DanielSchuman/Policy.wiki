@@ -83,7 +83,11 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * Section-by-section analysis of H. Res 6 [[PDF](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS-U1.pdf)]
 * Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-116/pdf/HMAN-116.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual116/front.xml)]
 
-
+### 115th Congress
+* Rules for the 115th Congress [[PDF](https://republicans-rules.house.gov/sites/republicans.rules.house.gov/files/115/PDF/House-Rules-115.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual115/rules_non_annotated.xml)]
+* H. Res 5 [[PDF](https://www.congress.gov/115/bills/hres5/BILLS-115hres5eh.pdf)] [[XML](https://www.congress.gov/115/bills/hres5/BILLS-115hres5eh.xml)]
+* Section-by-section analysis of H. Res 5 [[PDF](https://docs.house.gov/billsthisweek/20170102/115-HRES5-SxSv2.pdf)]
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-115/pdf/HMAN-115.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual115/front.xml)]
 
 
 ## Other Resources & Historic Reports
