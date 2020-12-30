@@ -1,9 +1,9 @@
 ## Contents
-* Civil Society Proposals
-* Congressional Proposals
-* News Stories
+* [Civil Society Proposals](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#civil-society-proposals)
+* [Congressional Proposals](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#congressional-proposals)
+* [News Stories](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#news-stories)
 * House Rules
-* Other Resources and Historic Reports
+* [Other Resources and Historic Reports[(https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#other-resources--historic-reports)
 
 ## Civil Society Proposals
 ### 117th Congress
