@@ -1,5 +1,9 @@
 ## Contents
 * Civil Society Proposals
+* Congressional Proposals
+* News Stories
+* House Rules
+* Other Resources and Historic Reports
 
 ## Civil Society Proposals
 ### 117th Congress
