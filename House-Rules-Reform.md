@@ -1,3 +1,6 @@
+## Contents
+* Civil Society Proposals
+
 ## Civil Society Proposals
 ### 117th Congress
 * **Legislative Language Proposals for the 117th Congress House Rules** Prepared by Daniel Schuman and Taylor J. Swift, Demand Progress ([2020](https://s3.amazonaws.com/demandprogress/letters/Ideas_for_Updating_the_House_Democratic_Caucus_Rules__117th_Congress.pdf))
