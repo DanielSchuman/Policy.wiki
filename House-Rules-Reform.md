@@ -1,9 +1,9 @@
-## Various Proposals
+## Civil Society Proposals
 ### 117th Congress
 * **Legislative Language Proposals for the 117th Congress House Rules** Prepared by Daniel Schuman and Taylor J. Swift, Demand Progress ([2020](https://s3.amazonaws.com/demandprogress/letters/Ideas_for_Updating_the_House_Democratic_Caucus_Rules__117th_Congress.pdf))
 * **Bipartisan Coalition Letter** Urging Congress to Include Inherent Contempt Fines Provision in House Rules Package ([2020-10-22](https://goodgovernmentnow.org/2020/10/22/bipartisan-coalition-letter-urging-congress-to-include-inherent-contempt-fines-in-house-rules-package/))
-* **6 Potential Rules Changes in the 117th Congress** Prepared by the Congressional Progressive Caucus Center ([2020-10-06]https://static1.squarespace.com/static/5a5414caf9a61e90a854b98c/t/5f7c80d6a6e4a87041df1a62/1601994966517/6+Potential+Rules+Changes+in+the+117th+Congress.pdf))
-* **What Happened at the House Rules Committee Member Day Hearing** A Summary of Various Proposals Made by Members of Congress ([2020-10-14](https://firstbranchforecast.com/2020/10/14/what-happened-at-the-house-rules-committee-member-day-hearing/))
+* **End the PAYGO Rule** Letter from a coalition of organization ([2020-11-18](https://s3.amazonaws.com/demandprogress/letters/2020-11-18-End-PAYGO-letter.pdf))
+* **The House Select Committee on the Modernization of Congress in the 117th Congress** Coalition Letter [(2020-11-16](https://s3.amazonaws.com/demandprogress/letters/2020-11-16-Continuation_of_the_Select_Committee_on_the_Modernization_of_Congress_in_the_117th_Congress.pdf))
 
 ### 116th Congress
 * **Legislative Language Proposals for the 116th Congress House Rules** Prepared by Daniel Schuman, Demand Progress ([2018-12-05](https://s3.amazonaws.com/demandprogress/reports/116th_Congress_House_Rules_Reform_Legislative_Language_2018-12-05.pdf))
