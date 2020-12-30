@@ -2,7 +2,7 @@
 * [Civil Society Proposals](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#civil-society-proposals)
 * [Congressional Proposals](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#congressional-proposals)
 * [News Stories](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#news-stories)
-* House Rules
+* [House Rules Packages](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#house-rules-packages)
 * [Other Resources and Historic Reports](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#other-resources--historic-reports)
 
 ## Civil Society Proposals
