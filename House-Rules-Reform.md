@@ -76,6 +76,16 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 ### 2016
 * **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
 
+## House Rules Packages
+### 116th Congress
+* Rules for the 116th Congress [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/116-House-Rules-Clerk-V2.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual116/rules_non_annotated.xml)]
+* H. Res 6 [[PDF](https://www.govinfo.gov/content/pkg/BILLS-116hres6eh/pdf/BILLS-116hres6eh.pdf)]
+* Section-by-section analysis of H. Res 6 [[PDF](https://docs.house.gov/billsthisweek/20181231/116-HRes6-SxS-U1.pdf)]
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-116/pdf/HMAN-116.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual116/front.xml)]
+
+
+
+
 ## Other Resources & Historic Reports
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
 * Final Report from the Joint Committee on the Organization of Congress ([December 1993](https://s3.amazonaws.com/demandprogress/documents/H_Rpt_103-413_Final_Report_JCOG.pdf))
