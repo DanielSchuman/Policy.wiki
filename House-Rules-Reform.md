@@ -89,6 +89,22 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * Section-by-section analysis of H. Res 5 [[PDF](https://docs.house.gov/billsthisweek/20170102/115-HRES5-SxSv2.pdf)]
 * Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-115/pdf/HMAN-115.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual115/front.xml)]
 
+### 114th Congress
+* Rules for the 114th Congress [[PDF](https://www.govinfo.gov/content/pkg/BILLS-114hres5eh/pdf/BILLS-114hres5eh.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual114/rules_clerk.xml)]
+* H. Res 5 [[XML](https://www.govinfo.gov/content/pkg/BILLS-114hres5eh/xml/BILLS-114hres5eh.xml)]
+* Section-by-section analysis of H. Res 5 [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/documents/114-HRes5-SxS.pdf)]
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-114/pdf/HMAN-114.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual114/front.xml)]
+
+### 113th Congress
+* Rules for the 113th Congress [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRules113/rules_clerk.xml)]
+* H. Res 5 [[XML](https://docs.house.gov/billsthisweek/20121231/BILLS-113-HRes5ih.xml)] [[PDF](https://www.govinfo.gov/content/pkg/BILLS-113hres5eh/pdf/BILLS-113hres5eh.pdf)]
+* Section-by-section analysis of H. Res 5 [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/documents/113-HRes5-SxS.pdf)]
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-113/pdf/HMAN-113-houserules.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRules113/front.xml)]
+
+### 112th and 111th Congresses
+* Available [here](https://rules.house.gov/rules-and-resources/rules-and-manuals-house-prior-congresses)
+
+
 
 ## Other Resources & Historic Reports
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
