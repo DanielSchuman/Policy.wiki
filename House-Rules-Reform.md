@@ -77,6 +77,14 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * **House Intel Panel Pushes for Access to Classified Info**, Jenna McLaughlin, the Intercept ([2016-03-23](https://theintercept.com/2016/03/23/house-intel-panel-pushes-for-staff-access-to-classified-information/))
 
 ## House Rules Packages
+### 117th Congress
+* Rules for the 117th Congress: TBA
+* H. Res 5 [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117hresPIH-hres5.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117hresPIH-hres5.xml) -- note, the stylesheet has failed)
+* Section-by-section analysis of H. Res 5 [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/117-HRes5-SxS.pdf)]
+* Announcement on the [Details of the Rules Package](https://rules.house.gov/press-releases/pelosi-and-mcgovern-unveil-details-rules-package-117th-congress)
+* Report on [Rules Committee Activities in Considering the Rules Package](https://rules.house.gov/sites/democrats.rules.house.gov/files/RulesForThe117thCongress.pdf)
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-116/pdf/HMAN-116.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual116/front.xml)]
+
 ### 116th Congress
 * Rules for the 116th Congress [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/116-House-Rules-Clerk-V2.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRulesManual116/rules_non_annotated.xml)]
 * H. Res 6 [[PDF](https://www.govinfo.gov/content/pkg/BILLS-116hres6eh/pdf/BILLS-116hres6eh.pdf)]
