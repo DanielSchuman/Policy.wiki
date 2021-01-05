@@ -109,10 +109,14 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * Section-by-section analysis of H. Res 5 [[PDF](https://rules.house.gov/sites/democrats.rules.house.gov/files/documents/113-HRes5-SxS.pdf)]
 * Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-113/pdf/HMAN-113-houserules.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRules113/front.xml)]
 
-### 112th and 111th Congresses
-* Available [here](https://rules.house.gov/rules-and-resources/rules-and-manuals-house-prior-congresses)
+### 112th Congress 
+* Rules for the 112th Congress [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRules112/rules_non_annotated.xml)]
+* H. Res 5 [[XML](https://www.govinfo.gov/content/pkg/BILLS-112hres5eh/xml/BILLS-112hres5eh.xml)] [[PDF](https://www.govinfo.gov/content/pkg/BILLS-112hres5eh/pdf/BILLS-112hres5eh.pdf)]
+* Section-by-section analysis of H. Res 5 [[PDF](https://republicans-rules.house.gov/sites/republicans.rules.house.gov/files/PDF/112-HRes5-SbS.pdf)]
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-112/pdf/HMAN-112.pdf)] [[XML](https://rules.house.gov/sites/democrats.rules.house.gov/files/HouseRules112/front.xml)]
 
-
+### 111th Congress
+* Jefferson's Manual [[PDF](https://www.govinfo.gov/content/pkg/HMAN-111/pdf/HMAN-111-jeffersonman.pdf)]
 
 ## Other Resources & Historic Reports
 * GetTheHouseInOrder.com: [A Hub for House Rules Reform Resources](https://www.getthehouseinorder.com/homepage)
