@@ -1,6 +1,6 @@
-=**Resources on the U.S. Capitol Police**
+# **Resources on the U.S. Capitol Police**
 
-==**Articles and Reports**
+## **Articles and Reports**
 
 A Primer on the Capitol Police: What We Know From Two Years of Research,First Branch Forecast, (January 6, 2021) [https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/](https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/)
 
@@ -28,7 +28,7 @@ Capitol Police to Publish Some Arrest Information, First Branch Forecast, (Decem
 
 How Many People Exactly Have the Capitol Police Arrested? First Branch Forecast (December 17, 2018) [https://firstbranchforecast.com/2018/12/17/how-many-people-exactly-have-the-capitol-police-arrested/](https://firstbranchforecast.com/2018/12/17/how-many-people-exactly-have-the-capitol-police-arrested/) 
 
-==**Letters and Testimony**
+## **Letters and Testimony**
 
 “Disclose U.S. Capitol Police Information As Data, and “Improve Access to U.S. Capitol Police Inspector General Reports,” Demand Progress Appropriations Request, FY 2021, [https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf)
 
@@ -44,32 +44,32 @@ Questions for the U.S. Capitol Police, Demand Progress Education Fund (July 17, 
 
 Letter to Police Chief Vederosa, “We write to draw your attention to our concerns with how the U.S. Capitol Police (USCP)handles matters of public access to public documents.” (February 14, 2019), Demand Progress Education Fund [https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf](https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf) 
 
-==**Congressional Budget Justification**
+## **Congressional Budget Justification**
 
 FY 2020 [https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf#page=241](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf#page=241)
 
-==**Hearings + Legislation**
+## **Hearings + Legislation**
 Oversight of the United States Capitol Police, Committee on House Administration, (July 16, 2019) [https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) 
 
 *   Testimony of Gus Papathanasiou Chairman, Fraternal Order of Police (July 16, 2019) [https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2](https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2) 
 
 Ranking Member Davis Introduces the Capitol Police Advancement Act, Rep. Rodney Davis (July 9, 2020) [https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act](https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act) 
 
-==**Map of Arrests**
+## **Map of Arrests**
 
 Map of of US Capitol Police Arrests between December 2018 and December 2020, created by Demand Progress for the First Branch Forecast, [https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13](https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13) 
 
-==**Aggregated Resources**
+## **Aggregated Resources**
 
 Legislative Branch Disbursements and Expenditures: USCP Statements of Disbursements, Demand Progress [https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements) 
 
 Legislative Branch Appropriations Documents 2013-2020; Note, the Congressional Budget Justifications include the USCP Budget Justification, [https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents) 
 
-==**Press Coverage**
+## **Press Coverage**
 
 Gathered here: [https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/](https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/)
 
-==**Capitol Police Round-Up**
+## **Capitol Police Round-Up**
 
 Generally Published inside the Weekly First Branch Forecast
 
