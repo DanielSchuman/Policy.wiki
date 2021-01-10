@@ -1,6 +1,7 @@
 Welcome to the Policy wiki! This is where I keep resources on policy issues on which I'm working.
 
 ## Topical Research
+* [US Capitol Police](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police)
 * [House Rules Reform](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform)
 * [Senate Rules Reform](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Reform)
 * [Congressional Oversight of National Security](https://github.com/DanielSchuman/Policy/wiki/Congressional-Oversight-of-National-Security)
