@@ -1,4 +1,4 @@
-Welcome to the Policy wiki! This is where I keep resources on policy issues on which I'm working.
+Welcome to the Policy wiki! This is where I keep resources on policy issues on which I'm working. Most of the information relates to work by Demand Progress or the Demand Progress Education Fund. Many of our finished reports can be found at firstbranchforecast.com.
 
 ## Topical Research
 * [US Capitol Police](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police)
