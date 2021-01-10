@@ -1,0 +1,98 @@
+**Resources on the U.S. Capitol Police**
+
+**Articles and Reports**
+
+A Primer on the Capitol Police: What We Know From Two Years of Research,First Branch Forecast, (January 6, 2021) [https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/](https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/)
+
+Capitol Police Release 2019 Complaints Data With Significant Omissions That Reduce Clarity, First Branch Forecast,  (August 20, 2020) [https://firstbranchforecast.com/2020/08/20/capitol-police-release-2019-complaints-data-with-significant-omissions-that-reduce-clarity/](https://firstbranchforecast.com/2020/08/20/capitol-police-release-2019-complaints-data-with-significant-omissions-that-reduce-clarity/) 
+
+The Complete Guide to What We Know (And Don’t Know) About the U.S. Capitol Police, First Branch Forecast  (June 19, 2020) [https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/](https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/) 
+
+The Undermining of Congress, First Branch Forecast (February 17, 2020) [https://firstbranchforecast.com/2020/02/17/the-undermining-of-congress/](https://firstbranchforecast.com/2020/02/17/the-undermining-of-congress/) 
+
+The U.S. Capitol Police: What a Year of Data Tells US About the Congressional Police Force, First Branch Forecast/ Demand Progress Education Fund (February 2020), https://s3.amazonaws.com/demandprogress/reports/US_Capitol_Police_February_2020_Report.pdf 
+
+Exempt from FOIA, US legislative support agencies follow uneven transparency standards, First Branch Forecast (February 6, 2020) [https://firstbranchforecast.com/2020/02/06/foia-legislative-support-agencies-transparency/](https://firstbranchforecast.com/2020/02/06/foia-legislative-support-agencies-transparency/) 
+
+25 Years of Legislative Branch Appropriations, First Branch Forecast (January 21, 2020) [https://firstbranchforecast.com/2020/01/21/follow-the-money-25-years-of-congressional-budget-information-all-in-once-place/](https://firstbranchforecast.com/2020/01/21/follow-the-money-25-years-of-congressional-budget-information-all-in-once-place/) 
+
+The Long Arm of the U.S. Capitol Police, First Branch Forecast,  (August 7, 2019) [https://firstbranchforecast.com/2019/08/07/the-long-arm-of-the-u-s-capitol-police/](https://firstbranchforecast.com/2019/08/07/the-long-arm-of-the-u-s-capitol-police/) 
+
+Capitol Police Arrests: What Department Data Does and Doesn’t Tell Us (July 15, 2019) [https://firstbranchforecast.com/2019/07/15/capitol-police-arrests-what-department-data-does-and-doesnt-tell-us/](https://firstbranchforecast.com/2019/07/15/capitol-police-arrests-what-department-data-does-and-doesnt-tell-us/) 
+
+The Changing Nature of Misconduct Complaints Against Capitol Police Employees (July 15, 2019) [https://firstbranchforecast.com/2019/07/15/complaints-against-capitol-police-officers-are-on-the-rise/](https://firstbranchforecast.com/2019/07/15/complaints-against-capitol-police-officers-are-on-the-rise/) 
+
+A Look at the US Capitol Police (March 11, 2019), First Branch Forecast/ Demand Progress Education Fund [https://s3.amazonaws.com/demandprogress/reports/A_Look_at_the_US_Capitol_Police.pdf](https://s3.amazonaws.com/demandprogress/reports/A_Look_at_the_US_Capitol_Police.pdf) 
+
+Capitol Police to Publish Some Arrest Information, First Branch Forecast, (December 20, 2018) [https://firstbranchforecast.com/2018/12/20/capitol-police-to-publish-some-arrest-information/](https://firstbranchforecast.com/2018/12/20/capitol-police-to-publish-some-arrest-information/) 
+
+How Many People Exactly Have the Capitol Police Arrested? First Branch Forecast (December 17, 2018) [https://firstbranchforecast.com/2018/12/17/how-many-people-exactly-have-the-capitol-police-arrested/](https://firstbranchforecast.com/2018/12/17/how-many-people-exactly-have-the-capitol-police-arrested/) 
+
+**Letters and Testimony**
+
+“Disclose U.S. Capitol Police Information As Data, and “Improve Access to U.S. Capitol Police Inspector General Reports,” Demand Progress Appropriations Request, FY 2021, [https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf)
+
+Testimony of Amelia Strauss, Policy Associate, Demand Progress, Before the House Appropriations Committee, Subcommittee on the Legislative Branch, for Fiscal Year 2021 https://s3.amazonaws.com/demandprogress/testimony/Amelia_Strauss_Testimony_H_Leg_Br_Approps_FY_2021_.pdf
+
+We are writing to express our concerns regarding inadequate transparency and accountability for the U.S. Capitol Police, coalition of organizations coordinated by Demand Progress, (June 8, 2020) [https://s3.amazonaws.com/demandprogress/letters/Transparency_for_US_Capitol_Police_2020-06-08.pdf](https://s3.amazonaws.com/demandprogress/letters/Transparency_for_US_Capitol_Police_2020-06-08.pdfv)
+
+“Improve Access to Legislative Branch Inspectors General Reports,” Demand Progress Appropriations Request, FY 2020 [https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf](https://s3.amazonaws.com/demandprogress/documents/Demand_Progress_FY_2020_Appropriations_Requests.pdf) 
+
+Capitol Police: Statement of Disbursements, First Branch Forecast (April 29, 2020), [https://firstbranchforecast.com/2020/04/29/capitol-police-statement-of-disbursements/](https://firstbranchforecast.com/2020/04/29/capitol-police-statement-of-disbursements/)  
+
+Questions for the U.S. Capitol Police, Demand Progress Education Fund (July 17, 2019), [https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_Interim_Assessment_US_Capitol_Police_2017-07-17.pdf](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_Interim_Assessment_US_Capitol_Police_2017-07-17.pdf) 
+
+Letter to Police Chief Vederosa, “We write to draw your attention to our concerns with how the U.S. Capitol Police (USCP)handles matters of public access to public documents.” (February 14, 2019), Demand Progress Education Fund [https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf](https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf) 
+
+**Congressional Budget Justification**
+
+FY 2020 [https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf#page=241](https://s3.amazonaws.com/demandprogress/documents/Legislative_Branch_Justification_of_Budget_Estimates_116_1.pdf#page=241)
+
+**Hearings + Legislation**
+
+Oversight of the United States Capitol Police, Committee on House Administration, (July 16, 2019) [https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) 
+
+
+
+*   Testimony of Gus Papathanasiou Chairman, Fraternal Order of Police (July 16, 2019) [https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2](https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2) 
+
+Ranking Member Davis Introduces the Capitol Police Advancement Act, Rep. Rodney Davis (July 9, 2020) [https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act](https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act) 
+
+**Map of Arrests**
+
+Map of of US Capitol Police Arrests between December 2018 and December 2020, created by Demand Progress for the First Branch Forecast, [https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13](https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13) 
+
+**Aggregated Resources**
+
+Legislative Branch Disbursements and Expenditures: USCP Statements of Disbursements, Demand Progress [https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements) 
+
+Legislative Branch Appropriations Documents 2013-2020; Note, the Congressional Budget Justifications include the USCP Budget Justification, [https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents) 
+
+**Press Coverage**
+
+Gathered here: [https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/](https://firstbranchforecast.com/2020/06/19/the-complete-guide-to-what-we-know-and-dont-know-about-the-u-s-capitol-police/)
+
+**Capitol Police Round-Up**
+
+Generally Published inside the Weekly First Branch Forecast
+
+Available as a separate report:
+
+
+
+*   March 26, 2020 [https://firstbranchforecast.com/2020/03/27/capitol-police-round-up-week-ending-march-26-2020/](https://firstbranchforecast.com/2020/03/27/capitol-police-round-up-week-ending-march-26-2020/) 
+*   March 19, 2020 [https://firstbranchforecast.com/2020/03/20/capitol-police-round-up-week-ending-march-19-2020/](https://firstbranchforecast.com/2020/03/20/capitol-police-round-up-week-ending-march-19-2020/)
+*   March 12, 2020 [https://firstbranchforecast.com/2020/03/13/capitol-police-round-up-week-ending-march-12-2020/](https://firstbranchforecast.com/2020/03/13/capitol-police-round-up-week-ending-march-12-2020/)
+*   March 5, 2020 [https://firstbranchforecast.com/2020/03/06/capitol-police-round-up-week-ending-march-5-2020/](https://firstbranchforecast.com/2020/03/06/capitol-police-round-up-week-ending-march-5-2020/)
+*   February 27, 2020 [https://firstbranchforecast.com/2020/02/28/capitol-police-round-up-week-ending-february-27-2020/](https://firstbranchforecast.com/2020/02/28/capitol-police-round-up-week-ending-february-27-2020/)
+*   February 20, 2020 [https://firstbranchforecast.com/2020/02/21/capitol-police-round-up-week-ending-february-20-2020/](https://firstbranchforecast.com/2020/02/21/capitol-police-round-up-week-ending-february-20-2020/) 
+*   February 13, 2020 [https://firstbranchforecast.com/2020/02/13/capitol-police-round-up-week-ending-february-13-2020/](https://firstbranchforecast.com/2020/02/13/capitol-police-round-up-week-ending-february-13-2020/)
+*   February 6, 2020 [https://firstbranchforecast.com/2020/02/07/capitol-police-round-up-week-ending-february-6-2020/](https://firstbranchforecast.com/2020/02/07/capitol-police-round-up-week-ending-february-6-2020/)
+*   January 30, 2020 [https://firstbranchforecast.com/2020/01/31/capitol-police-round-up-week-ending-january-30-2020/](https://firstbranchforecast.com/2020/01/31/capitol-police-round-up-week-ending-january-30-2020/)
+*   January 23, 2020 [https://firstbranchforecast.com/2020/01/24/capitol-police-round-up-week-ending-january-23-2020/](https://firstbranchforecast.com/2020/01/24/capitol-police-round-up-week-ending-january-23-2020/)
+*   January 16, 2020 [https://firstbranchforecast.com/2020/01/17/capitol-police-round-up-week-ending-january-16-2020/](https://firstbranchforecast.com/2020/01/17/capitol-police-round-up-week-ending-january-16-2020/)
+*   January 9, 2020 [https://firstbranchforecast.com/2020/01/10/capitol-police-round-up-week-ending-january-9-2020/](https://firstbranchforecast.com/2020/01/10/capitol-police-round-up-week-ending-january-9-2020/)
+*   December 19, 2020 [https://firstbranchforecast.com/2019/12/20/capitol-police-round-up-week-ending-december-19-2019/](https://firstbranchforecast.com/2019/12/20/capitol-police-round-up-week-ending-december-19-2019/)
+*   December 12, 2020 [https://firstbranchforecast.com/2019/12/13/capitol-police-round-up-week-ending-december-12-2019/](https://firstbranchforecast.com/2019/12/13/capitol-police-round-up-week-ending-december-12-2019/) 
+*   December 5, 2019 [https://firstbranchforecast.com/2019/12/08/capitol-police-round-up-week-ending-december-5-2019/](https://firstbranchforecast.com/2019/12/08/capitol-police-round-up-week-ending-december-5-2019/)
+*   November 21, 2019 [https://firstbranchforecast.com/2019/11/24/capitol-police-round-up-week-ending-november-21-2019/](https://firstbranchforecast.com/2019/11/24/capitol-police-round-up-week-ending-november-21-2019/) 
