@@ -10,7 +10,7 @@
 * [Capitol Police Round up](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#capitol-police-round-up)
 
 ## **Articles and Reports**
-
+**Capitol Police Fire Arm Regulations**, First Branch Forecast, (January 13, 2021)[https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/](https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/)
 **A Primer on the Capitol Police: What We Know From Two Years of Research**, First Branch Forecast, (January 6, 2021) [https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/](https://firstbranchforecast.com/2021/01/06/a-primer-on-the-capitol-police-what-we-know-from-two-years-of-research/)
 
 **Capitol Police Release 2019 Complaints Data With Significant Omissions That Reduce Clarity**, First Branch Forecast,  (August 20, 2020) [https://firstbranchforecast.com/2020/08/20/capitol-police-release-2019-complaints-data-with-significant-omissions-that-reduce-clarity/](https://firstbranchforecast.com/2020/08/20/capitol-police-release-2019-complaints-data-with-significant-omissions-that-reduce-clarity/) 
