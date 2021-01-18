@@ -45,7 +45,15 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 * [Joint Explanatory Statement](https://docs.house.gov/billsthisweek/20201221/BILLS-116RCP68-JES-DIVISION-I.pdf)
 
 #### Continuing Resolution(s)
-* 
+* P.L. 116-159 ([2020-10-01](https://www.congress.gov/116/plaws/publ159/PLAW-116publ159.pdf))
+
+* P.L. 116-215 ([2020-12-11](https://www.congress.gov/116/plaws/publ215/PLAW-116publ215.pdf))
+
+* P.L. 116-225 ([2020-12-18](https://www.congress.gov/116/plaws/publ225/PLAW-116publ225.pdf))
+
+* P.L. 116-226 ([2020-12-20](https://www.congress.gov/bill/116th-congress/house-joint-resolution/110/text/pl?overview=closed))
+
+* P.L. 116-246 ([2020-12-22](https://www.congress.gov/bill/116th-congress/house-bill/1520/text/pl))
 
 #### Supplemental(s)
 * 
