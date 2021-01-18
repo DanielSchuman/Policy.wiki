@@ -31,22 +31,18 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House [H.R. ](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LEGBill20.7.2.pdf) & [Adopted Amendments](http://docs.house.gov/meetings/AP/AP00/20200710/110878/HMKP-116-AP00-20200710-SD005.pdf)
+* Introduced in the [House](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LEGBill20.7.2.pdf) & [Adopted Amendments](http://docs.house.gov/meetings/AP/AP00/20200710/110878/HMKP-116-AP00-20200710-SD005.pdf)
 
-* Introduced in the Senate: [S. ](https://www.appropriations.senate.gov/imo/media/doc/LEGISFY2021.pdf)
+* Introduced in the [Senate](https://www.appropriations.senate.gov/imo/media/doc/LEGISFY2021.pdf)
 
-* Final Bill: _not available yet_
-
-* Enacted Law: _not available yet_
+* Enacted Law: [P.L. 116-620](https://www.congress.gov/bill/116th-congress/house-bill/133)
 
 #### Bill Reports
-* House [Report](https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LB_38861.pdf)
+* House Report: [H. Rept. 116-447](https://www.congress.gov/116/crpt/hrpt447/CRPT-116hrpt447.pdf)(https://appropriations.house.gov/sites/democrats.appropriations.house.gov/files/FY21LB_38861.pdf)
 
-* Senate Report: _not available yet_
+* [Senate Report](https://www.appropriations.senate.gov/imo/media/doc/LEGISRept.pdf)
 
-* Conference Report: _not available yet_
-
-* Joint Explanatory Statement: _not available yet_
+* [Joint Explanatory Statement](https://docs.house.gov/billsthisweek/20201221/BILLS-116RCP68-JES-DIVISION-I.pdf)
 
 #### Continuing Resolution(s)
 * 
