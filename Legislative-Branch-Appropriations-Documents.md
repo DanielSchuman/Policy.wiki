@@ -38,7 +38,7 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 * Enacted Law: [P.L. 116-620](https://www.congress.gov/bill/116th-congress/house-bill/133)
 
 #### Bill Reports
-* House Report: [H. Rept. 116-447](https://www.congress.gov/116/crpt/hrpt447/CRPT-116hrpt447.pdf)
+* [House Report](https://www.congress.gov/116/crpt/hrpt447/CRPT-116hrpt447.pdf)
 
 * [Senate Report](https://www.appropriations.senate.gov/imo/media/doc/LEGISRept.pdf)
 
