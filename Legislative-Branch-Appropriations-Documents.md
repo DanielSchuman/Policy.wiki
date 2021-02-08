@@ -5,7 +5,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 ### House
 Subcommittee Print - _not available yet_
 
-Part I: Justification of the Budget Estimates - _not available yet_
+Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/pkg/CHRG-116hhrg40295/pdf/CHRG-116hhrg40295.pdf) 
 
 Part II: Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings - _not available yet_
 
@@ -564,6 +564,7 @@ Appropriations Resolution, 2013. (H.J.Res. 117), Enacted September 28, 2012; eff
 _Not Applicable_
 
 # Historic House Budget Justifications
+* [Fiscal Year 2021](https://www.govinfo.gov/content/pkg/CHRG-116hhrg40295/pdf/CHRG-116hhrg40295.pdf)
 * [Fiscal Year 2020](https://www.govinfo.gov/content/pkg/CHRG-116hhrg35766/pdf/CHRG-116hhrg35766.pdf)
 * [Fiscal Year 2004](https://www.govinfo.gov/content/pkg/CHRG-108hhrg87100/html/CHRG-108hhrg87100.htm)
 * [Fiscal Year 2003](https://www.govinfo.gov/content/pkg/CHRG-107hhrg77842/html/CHRG-107hhrg77842.htm)
