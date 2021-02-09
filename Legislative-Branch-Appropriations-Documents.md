@@ -575,5 +575,14 @@ _Not Applicable_
 * [Fiscal Year 1998](https://www.govinfo.gov/content/pkg/CHRG-105hhrg37099/html/CHRG-105hhrg37099.htm)
 
 # Historic Senate Budget Justifications
+* [Fiscal Year 2019](https://www.govinfo.gov/content/pkg/CRPT-115srpt274/pdf/CRPT-115srpt274.pdf)
+* [Fiscal Year 2018](https://www.govinfo.gov/content/pkg/CRPT-115srpt137/pdf/CRPT-115srpt137.pdf)
+* [Fiscal Year 2016](https://www.govinfo.gov/content/pkg/CRPT-114srpt64/pdf/CRPT-114srpt64.pdf)
+* [Fiscal Year 2015](https://www.govinfo.gov/content/pkg/CRPT-113srpt196/pdf/CRPT-113srpt196.pdf)
+* [Fiscal Year 2014](https://www.govinfo.gov/content/pkg/CRPT-113srpt70/pdf/CRPT-113srpt70.pdf)
+* [Fiscal Year 2013](https://www.govinfo.gov/content/pkg/CRPT-112srpt197/pdf/CRPT-112srpt197.pdf)
+* [Fiscal Year 2008](https://www.govinfo.gov/content/pkg/CRPT-110srpt89/pdf/CRPT-110srpt89.pdf)
 * [Fiscal Year 2007](https://www.govinfo.gov/content/pkg/CHRG-109shrg25765/pdf/CHRG-109shrg25765.pdf)
+* [Fiscal Year 2002](https://www.govinfo.gov/content/pkg/CRPT-107srpt37/pdf/CRPT-107srpt37.pdf)
+* [Fiscal Year 1997](https://www.govinfo.gov/content/pkg/CRPT-104srpt323/pdf/CRPT-104srpt323.pdf)
 * [Fiscal Year 1976](https://www.govinfo.gov/content/pkg/CHRG-94shrg51060Op1/pdf/CHRG-94shrg51060Op1.pdf)
