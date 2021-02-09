@@ -586,7 +586,7 @@ _Not Applicable_
 * [Fiscal Year 2012](https://www.govinfo.gov/content/pkg/CRPT-112srpt80/pdf/CRPT-112srpt80.pdf)
 * [Fiscal Year 2011](https://www.govinfo.gov/content/pkg/CRPT-111srpt294/pdf/CRPT-111srpt294.pdf)
 * [Fiscal Year 2010](https://www.govinfo.gov/content/pkg/CRPT-111srpt29/pdf/CRPT-111srpt29.pdf)
-* [Fiscal Year 2009]()
+* [Fiscal Year 2009] - _unavailable_
 * [Fiscal Year 2008](https://www.govinfo.gov/content/pkg/CRPT-110srpt89/pdf/CRPT-110srpt89.pdf)
 * [Fiscal Year 2007](https://www.govinfo.gov/content/pkg/CHRG-109shrg25765/pdf/CHRG-109shrg25765.pdf)
 * [Fiscal Year 2007](https://www.govinfo.gov/content/pkg/CRPT-109srpt267/pdf/CRPT-109srpt267.pdf)
@@ -595,12 +595,11 @@ _Not Applicable_
 * [Fiscal Year 2004](https://www.govinfo.gov/content/pkg/CRPT-108srpt88/pdf/CRPT-108srpt88.pdf)
 * [Fiscal Year 2003](https://www.govinfo.gov/content/pkg/CRPT-107srpt209/pdf/CRPT-107srpt209.pdf)
 * [Fiscal Year 2002](https://www.govinfo.gov/content/pkg/CRPT-107srpt37/pdf/CRPT-107srpt37.pdf)
-* [Fiscal Year 2001]()
-* [Fiscal Year 2000]()
-* [Fiscal Year 1999]()
-* [Fiscal Year 1998]()
+* [Fiscal Year 2001] - _unavailable_
+* [Fiscal Year 2000] - _unavailable_
+* [Fiscal Year 1999] - _unavailable_
+* [Fiscal Year 1998] - _unavailable_
 * [Fiscal Year 1997](https://www.govinfo.gov/content/pkg/CRPT-104srpt323/pdf/CRPT-104srpt323.pdf)
 * [Fiscal Year 1996](https://www.govinfo.gov/content/pkg/CRPT-104srpt114/pdf/CRPT-104srpt114.pdf)
-* [Fiscal Year 1995]()
-
+* [Fiscal Year 1995] - _unavailable_
 * [Fiscal Year 1976](https://www.govinfo.gov/content/pkg/CHRG-94shrg51060Op1/pdf/CHRG-94shrg51060Op1.pdf)
