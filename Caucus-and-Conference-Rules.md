@@ -1,5 +1,11 @@
 # Caucus and Conference Rules
 ## 116th Congress
+* [House Democrats](https://s3.amazonaws.com/demandprogress/documents/DEM_CAUCUS_RULES_117TH_January_2021.pdf)
+* House Republicans
+* Senate Democrats
+* [Senate Republicans]
+
+## 116th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/Democratic_Caucus_Rules_116th_Congress.pdf)
 * [House Republicans](https://www.gop.gov/conference-rules-of-the-116th-congress/)
 * Senate Democrats
