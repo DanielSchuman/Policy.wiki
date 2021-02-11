@@ -1,7 +1,7 @@
 # Caucus and Conference Rules
 ## 117th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/DEM_CAUCUS_RULES_117TH_January_2021.pdf)
-* House Republicans
+* [House Republicans](https://www.gop.gov/conference-rules-of-the-117th-congress/)
 * Senate Democrats
 * Senate Republicans
 
