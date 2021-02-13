@@ -1,4 +1,5 @@
 ## Committee on House Administration ACTIVITY REPORTS
+* 116th Congress [H. Rept 115-1109](https://www.govinfo.gov/content/pkg/CRPT-115hrpt1109/pdf/CRPT-115hrpt1109.pdf)
 * 115th Congress
 * 114th Congress [H. Rept 114-901](https://www.govinfo.gov/content/pkg/CRPT-114hrpt901/pdf/CRPT-114hrpt901.pdf)
 * 113th Congress
