@@ -30,6 +30,7 @@
 * 100th Congress
 
 ## Committee on House Administration ORGANIZATIONAL MEETINGS
+* 116th Congress
 * 115th Congress
 * 114th Congress [H Hrng 114-93209](https://www.govinfo.gov/content/pkg/CHRG-114hhrg93209/pdf/CHRG-114hhrg93209.pdf)
 * 113th Congress [H Hrng 113-80194](https://www.govinfo.gov/content/pkg/CHRG-113hhrg80194/pdf/CHRG-113hhrg80194.pdf)
@@ -47,6 +48,7 @@
 * 100th Congress
 
 ## Committee on House Administration COMMITTEE EXPENSES
+* 116th Congress [H. Rept. 116-20](https://www.govinfo.gov/content/pkg/CRPT-116hrpt20/pdf/CRPT-116hrpt20.pdf)
 * 115th Congress 
 * * [H Rpt 115-38](https://www.govinfo.gov/content/pkg/CRPT-115hrpt38/pdf/CRPT-115hrpt38.pdf)
 * * Markup https://www.govinfo.gov/content/pkg/CHRG-114hhrg93826/pdf/CHRG-114hhrg93826.pdf
