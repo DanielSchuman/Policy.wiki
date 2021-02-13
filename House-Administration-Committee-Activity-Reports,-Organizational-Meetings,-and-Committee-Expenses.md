@@ -94,3 +94,4 @@
 
 ## Other documents of interest
 * [A History of the House Committee on Administration 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
+* [Saved GPO Search for CHA documents](https://www.govinfo.gov/app/search/%7B%22facets%22%3A%7B%22companiesnav%22%3A%5B%22Committee%20on%20House%20Administration%22%5D%7D%2C%22filterOrder%22%3A%5B%22companiesnav%22%5D%2C%22facetToExpand%22%3A%22companiesnav%22%2C%22offset%22%3A0%2C%22pageSize%22%3A%22100%22%2C%22sortBy%22%3A%220%22%2C%22query%22%3A%22collection%3A(GPO%20OR%20CPRT%20OR%20CDOC%20OR%20CRPT)%20AND%20publishdate%3Arange(%2C2021-02-13)%22%2C%22historical%22%3Atrue%7D)
