@@ -1,3 +1,9 @@
+## Contents
+* Activity Reports
+* Organizational Meetings
+* Committee Expenses
+* Other documents
+
 ## Committee on House Administration ACTIVITY REPORTS
 * 116th Congress 
 * 115th Congress [H. Rept 115-1109](https://www.govinfo.gov/content/pkg/CRPT-115hrpt1109/pdf/CRPT-115hrpt1109.pdf)
@@ -85,3 +91,6 @@
 * 102nd Congress
 * 101st Congress
 * 100th Congress
+
+## Other documents of interest
+* [A History of the House Committee on Administration 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
