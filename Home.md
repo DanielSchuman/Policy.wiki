@@ -5,7 +5,6 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [House Rules Reform](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform)
 * [Senate Rules Reform](https://github.com/DanielSchuman/Policy/wiki/Senate-Rules-Reform)
 * [Congressional Oversight of National Security](https://github.com/DanielSchuman/Policy/wiki/Congressional-Oversight-of-National-Security)
-* [Congressional Reports and Investigations](https://github.com/DanielSchuman/Policy/wiki/Congressional-Reports-and-Investigations)
 * [Congressional Oversight and Subpoena Power](https://github.com/DanielSchuman/Policy/wiki/Subpoena-and-Contempt-Powers)
 * [Ethics Disclosures](https://github.com/DanielSchuman/Policy/wiki/Ethics-disclosures)
 * [Unionization in Congress](https://github.com/DanielSchuman/Policy/wiki/Unionization-in-Congress)
