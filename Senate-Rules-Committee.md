@@ -1,4 +1,6 @@
 ## Expenditure Authorizations
+* 117th: [S. PRT 117–1 ](https://www.congress.gov/117/cprt/SPRT42572/CPRT-117SPRT42572.pdf)
+* 116th: []()
 * 115th: [S. Prt 115-3](https://www.govinfo.gov/content/pkg/CPRT-115SPRT23396/pdf/CPRT-115SPRT23396.pdf)
 * 114th: [S. Prt 114-1](https://www.govinfo.gov/content/pkg/CPRT-114SPRT92511/pdf/CPRT-114SPRT92511.pdf)
 * 113th: [S. Prt 113-15](https://www.govinfo.gov/content/pkg/CPRT-113SPRT78505/pdf/CPRT-113SPRT78505.pdf)
