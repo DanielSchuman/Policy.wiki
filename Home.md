@@ -10,7 +10,6 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Unionization in Congress](https://github.com/DanielSchuman/Policy/wiki/Unionization-in-Congress)
 * [Unions in Congress](https://github.com/DanielSchuman/Policy/wiki/Unions-in-Congress)
 * [Resources for newly elected members](https://github.com/DanielSchuman/Policy/wiki/Resources-for-Newly-Elected-Members)
-* [Public Access to Information](https://github.com/DanielSchuman/Policy/wiki/Public-Access-to-Information)
 
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
