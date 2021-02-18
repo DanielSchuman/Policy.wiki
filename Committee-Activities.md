@@ -29,25 +29,25 @@ Many House Committees are required to report on their activities in the prior Co
 
 ## Senate
 * Aging (Special) (Rept. No. 116–336), published on 12/17/2020, available at  https://www.congress.gov/congressional-report/116th-congress/senate-report/336/1
-* Agriculture (Rept. No. ), published on , not yet available online 
-* Appropriations (Rept. No. ), published on , not yet available online 
-* Armed Services (Rept. No. ), published on , not yet available online 
-* Banking, Housing, & Urban Affairs (Rept. No. ), published on , not yet available online 
-* Budget (Rept. No. ), published on , not yet available online 
-* Commerce, Science, & Transportation (Rept. No. ), published on , not yet available online 
-* Energy & Natural Resources (Rept. No. ), published on , not yet available online 
-* Environment & Public Works (Rept. No. ), published on , not yet available online 
-* Ethics (Select) (Rept. No. ), published on , not yet available online 
-* Finance (Rept. No. ), published on , not yet available online 
-* Foreign Relations (Rept. No. ), published on , not yet available online 
-* Health, Education, Labor, & Pensions (Rept. No. ), published on , not yet available online 
-* Homeland Security & Governmental Affairs (Rept. No. ), published on , not yet available online 
-* Indian Affairs (Rept. No. ), published on , not yet available online 
-* Intelligence (Select) (Rept. No. ), published on , not yet available online 
-* Judiciary (Rept. No. ), published on , not yet available online 
-* Rules & Administration (Rept. No. ), published on , not yet available online 
-* Small Business & Entrepreneurship (Rept. No. ), published on , not yet available online 
-* Veterans' Affairs (Rept. No. ), published on , not yet available online 
+* Agriculture not available
+* Appropriations not available
+* Armed Services not available
+* Banking, Housing, & Urban Affairs not available
+* Budget not available
+* Commerce, Science, & Transportation not available
+* Energy & Natural Resources not available
+* Environment & Public Works not available
+* Ethics (Select) not available
+* Finance not available
+* Foreign Relations not available
+* Health, Education, Labor, & Pensions not available
+* Homeland Security & Governmental Affairs not available
+* Indian Affairs not available
+* Intelligence (Select) not available
+* Judiciary not available
+* Rules & Administration not available
+* Small Business & Entrepreneurship not available
+* Veterans' Affairs not available
 
 ## Joint
 * Library (Rept. No. ), published on , not yet available online 
