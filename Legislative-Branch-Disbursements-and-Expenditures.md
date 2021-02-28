@@ -76,27 +76,27 @@ Not later than 60 days after the last day of each semiannual period, the Archite
 
 These are filed with Congress but not available on a congressional website.  Some prior years were found at govinfo.gov and one on Google Books.  There is no consistent source for these statements. We know, however, that these reports have been sent regularly to the Committee on House Administration.
 
-* [Executive Communication EC5603](https://www.congress.gov/house-communication/116th-congress/executive-communication/5603) transmitting Statement of Disbursements of the U.S. Capitol Police for the period April 1, 2020 through September 30, 2020
+* [Executive Communication EC5603 116th Congress](https://www.congress.gov/house-communication/116th-congress/executive-communication/5603) transmitting Statement of Disbursements of the U.S. Capitol Police for the period April 1, 2020 through September 30, 2020
 
-* [Executive Communication EC4283](https://www.congress.gov/house-communication/116th-congress/executive-communication/4283) transmitting Statement of Disbursements of the U.S. Capitol Police for the period October 1, 2019 through March 31, 2020
+* [Executive Communication EC4283 116th Congress](https://www.congress.gov/house-communication/116th-congress/executive-communication/4283) transmitting Statement of Disbursements of the U.S. Capitol Police for the period October 1, 2019 through March 31, 2020
 
-* [A letter from the Director, Office of Financial Management, United States Capitol Police, transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019, pursuant to 2 U.S.C. 1910(a)](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094) and [Executive Communication EC3094](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094) transmitting  Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019
+* [A letter from the Director, Office of Financial Management, United States Capitol Police, transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019, pursuant to 2 U.S.C. 1910(a)](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094) and [Executive Communication EC3094 116th Congress](https://www.congress.gov/house-communication/116th-congress/executive-communication/3094) transmitting  Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2019 through September 30, 2019
 
-* [Executive Communication EC1061](https://www.congress.gov/house-communication/116th-congress/executive-communication/1061) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2018 through March 31, 2019
+* [Executive Communication EC1061 116th Congress](https://www.congress.gov/house-communication/116th-congress/executive-communication/1061) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2018 through March 31, 2019
 
-* [Executive Communication EC6892](https://www.congress.gov/house-communication/115th-congress/executive-communication/6892) transmitting the Statement of Disbursements for the United States Capitol Police for the period of April 1, 2018 through September 30, 2018
+* [Executive Communication EC6892 115th Congress](https://www.congress.gov/house-communication/115th-congress/executive-communication/6892) transmitting the Statement of Disbursements for the United States Capitol Police for the period of April 1, 2018 through September 30, 2018
 
-* [STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD OCTOBER 1, 2017 THROUGH MARCH 31, 2018](https://www.govinfo.gov/content/pkg/CDOC-115hdoc126/pdf/CDOC-115hdoc126.pdf) and [Executive Communication EC4910](https://www.congress.gov/house-communication/115th-congress/executive-communication/4910) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2017, through March 31, 2018
+* [STATEMENT OF DISBURSEMENTS OF THE U.S. CAPITOL POLICE FOR THE PERIOD OCTOBER 1, 2017 THROUGH MARCH 31, 2018](https://www.govinfo.gov/content/pkg/CDOC-115hdoc126/pdf/CDOC-115hdoc126.pdf) and [Executive Communication EC4910 115th Congress](https://www.congress.gov/house-communication/115th-congress/executive-communication/4910) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2017, through March 31, 2018
 
-* [Executive Communication EC3191](https://www.congress.gov/house-communication/115th-congress/executive-communication/3191) transmitting the Statement of Disbursements for the United States Capitol Police for the period of April 1, 2017 through September 30, 2017
+* [Executive Communication EC3191 115th Congress](https://www.congress.gov/house-communication/115th-congress/executive-communication/3191) transmitting the Statement of Disbursements for the United States Capitol Police for the period of April 1, 2017 through September 30, 2017
 
-* [Executive Communication EC1408](https://www.congress.gov/house-communication/115th-congress/executive-communication/1408) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2016 through March 31, 2017
+* [Executive Communication EC1408 115th Congress](https://www.congress.gov/house-communication/115th-congress/executive-communication/1408) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2016 through March 31, 2017
 
-* [Executive Communication EC7477](https://www.congress.gov/house-communication/114th-congress/executive-communication/7477) transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2016, through September 30, 2016
+* [Executive Communication EC7477 115th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/7477) transmitting Statement Of Disbursements of the U.S. Capitol Police for the period April 1, 2016, through September 30, 2016
 
-* [Executive Communication EC5379 114th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/5379) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2015 through March 31, 2016
+* [Executive Communication EC5379 114th Congress 115th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/5379) transmitting the Statement of Disbursements for the United States Capitol Police for the period of October 1, 2015 through March 31, 2016
 
-* [Executive Communication EC3482 114th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/3482) transmitting the Statement of Disbursements for the United States Capitol Police for the period April 1, 2015 through September 30, 2015
+* [Executive Communication EC3482 114th Congress 115th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/3482) transmitting the Statement of Disbursements for the United States Capitol Police for the period April 1, 2015 through September 30, 2015
 
 * [Executive Communication EC1649 114th Congress](https://www.congress.gov/house-communication/114th-congress/executive-communication/1649)  transmitting the Board's 2014 Year in Review which provides a synopsis of the Board's many short- and long-term initiatives and highlights the achievements of the Board
 
