@@ -108,11 +108,13 @@ Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearin
 * 
 
 ## Items Ordered in the 2021 Bill & Reports
-* [Demand Progress Spreadsheet of Items Due](https://docs.google.com/spreadsheets/d/1svpNEVffBtSE2x3jbWJ8NbNqV-bQbH_7soawUQYzoR4/edit#gid=1165570596)
+* Demand Progress Items Due [Spreadsheet](https://docs.google.com/spreadsheets/d/1svpNEVffBtSE2x3jbWJ8NbNqV-bQbH_7soawUQYzoR4/edit#gid=1165570596)
 
-* Status of Items Due 
-** [February 2021 Items Due](https://firstbranchforecast.com/2021/01/29/what-items-are-due-to-congress-february-2021/) 
-** [March 2021 Items Due](https://firstbranchforecast.com/2021/03/01/what-items-are-due-to-congress-march-2021/)
+* Status of Items Due
+ 
+* [February 2021 Items Due](https://firstbranchforecast.com/2021/01/29/what-items-are-due-to-congress-february-2021/) 
+
+* [March 2021 Items Due](https://firstbranchforecast.com/2021/03/01/what-items-are-due-to-congress-march-2021/)
 
 # Fiscal Year 2020 — First Session of the 116th Congress
 ## Requests & Deliberations
