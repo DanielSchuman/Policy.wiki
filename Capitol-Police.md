@@ -65,6 +65,8 @@
 **Map of of US Capitol Police Arrests between December 2018 and December 2020**, created by Demand Progress for the First Branch Forecast, [https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13](https://www.google.com/maps/d/u/0/viewer?mid=1I-GLOr98bB_w6N2DjtXdKY3oSkZX_I6x&ll=38.86099855145198%2C-77.01166849999998&z=13) 
 
 ## **Aggregated Resources**
+**Searchable Table of Individuals Charged in the Capitol Insurrection**, Insider, (March 1, 2021): [https://www.insider.com/all-the-us-capitol-pro-trump-riot-arrests-charges-names-2021-1](https://www.insider.com/all-the-us-capitol-pro-trump-riot-arrests-charges-names-2021-1)
+
 **U.S. Capitol Police: Past, Present and Future Panel**, Demand Progress, Advocacy Blueprints, and Roll Call, (January 15, 2021). [https://firstbranchforecast.com/2021/01/12/u-s-capitol-police-past-present-and-future-panel-discussion-set-for-friday/](https://firstbranchforecast.com/2021/01/12/u-s-capitol-police-past-present-and-future-panel-discussion-set-for-friday/)
 
 **Legislative Branch Disbursements and Expenditures: USCP Statements of Disbursements**, Demand Progress [https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Disbursements-and-Expenditures#us-capitol-police-statement-of-disbursements) 
