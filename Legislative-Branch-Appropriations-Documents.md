@@ -19,14 +19,12 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 
 * Demand Progress Testimony - 
 1. For Senate Leg Branch Appropriations: [On creating a senate office of diversity and inclusion](https://s3.amazonaws.com/demandprogress/testimony/Testimony_FY_2022_Approps_Request_ODI__Staff_Pay_Study.pdf)
-2. For House Leg Branch Appropriations:
-3. For House Leg Branch Appropriations:
-4. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/OLC_Testimony_Senate_CJS_FY_2022.pdf) 
-5. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Ginger_McCall_OLC_Testimony_CJS_FY_2022.pdf)
-6. For Senate Defense Appropriations:[Disclosure of Significant FISC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Senate_Defense_Approps_Foreign_Intelligence_Surveillance_Court_Opinions_Testimony_FY_2022.pdf)
-7. For House Defense Appropriations: [Disclosure of Significant FISC Opinions](https://s3.amazonaws.com/demandprogress/testimony/House_Defense_Approps_FISC_Opinions_Testimony_FY_2022.pdf)
-8. For House Legislative Branch Appropriations: [Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2022.pdf)
-9. For House Legislative Branch Appropriations: [Transparency Around the Capitol Police](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY_2022_Legislative_Branch_Testimony_Capitol_Police.pdf)
+2. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/OLC_Testimony_Senate_CJS_FY_2022.pdf) 
+3. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Ginger_McCall_OLC_Testimony_CJS_FY_2022.pdf)
+4. For Senate Defense Appropriations:[Disclosure of Significant FISC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Senate_Defense_Approps_Foreign_Intelligence_Surveillance_Court_Opinions_Testimony_FY_2022.pdf)
+5. For House Defense Appropriations: [Disclosure of Significant FISC Opinions](https://s3.amazonaws.com/demandprogress/testimony/House_Defense_Approps_FISC_Opinions_Testimony_FY_2022.pdf)
+6. For House Legislative Branch Appropriations: [Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2022.pdf)
+7. For House Legislative Branch Appropriations: [Transparency Around the Capitol Police](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY_2022_Legislative_Branch_Testimony_Capitol_Police.pdf)
 
 
 * House Public Witness Hearing & Testimony  - No public witness testimony this year
