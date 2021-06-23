@@ -25,7 +25,7 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House - _not available yet_
+* [Introduced in the House, pre sub-committee markup](https://docs.house.gov/meetings/AP/AP24/20210624/112833/BILLS-117-SC-AP-FY2022-LegBranch-AppropsLBdraftbillFY2022.pdf) + [press release](https://appropriations.house.gov/news/press-releases/appropriations-committee-releases-fiscal-year-2022-legislative-branch-funding)
 
 * Introduced in the Senate - _not available yet_
 
