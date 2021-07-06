@@ -40,7 +40,7 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 * Enacted Law - _not available yet_
 
 #### Bill Reports
-* House Report - _not available yet_
+* [House Report](https://docs.house.gov/meetings/AP/AP00/20210630/112874/HMKP-117-AP00-20210630-SD005.pdf)
 
 * Senate Report - _not available yet_
 
@@ -53,7 +53,7 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 * 
 
 ## Items Ordered in the 2022 Bill & Reports
-* Demand Progress Spreadsheet of Items Due - _not available yet_
+* [Demand Progress Spreadsheet of Items Due](https://firstbranchforecast.com/2021/07/02/items-included-in-the-fy-2022-house-legislative-branch-appropriations-report/)
 
 * Status of Items Due - _not available yet_
 
