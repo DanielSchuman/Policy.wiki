@@ -622,17 +622,6 @@ Appropriations Resolution, 2013. (H.J.Res. 117), Enacted September 28, 2012; eff
 #### Supplemental Appropriations
 _Not Applicable_
 
-# Historic House Budget Justifications
-* [Fiscal Year 2021](https://www.govinfo.gov/content/pkg/CHRG-116hhrg40295/pdf/CHRG-116hhrg40295.pdf)
-* [Fiscal Year 2020](https://www.govinfo.gov/content/pkg/CHRG-116hhrg35766/pdf/CHRG-116hhrg35766.pdf)
-* [Fiscal Year 2004](https://www.govinfo.gov/content/pkg/CHRG-108hhrg87100/html/CHRG-108hhrg87100.htm)
-* [Fiscal Year 2003](https://www.govinfo.gov/content/pkg/CHRG-107hhrg77842/html/CHRG-107hhrg77842.htm)
-* [Fiscal Year 2002](https://www.govinfo.gov/content/pkg/CHRG-107hhrg71509/html/CHRG-107hhrg71509.htm)
-* [Fiscal Year 2001](https://www.govinfo.gov/content/pkg/CHRG-106hhrg61922/html/CHRG-106hhrg61922.htm)
-* [Fiscal Year 2000](https://www.govinfo.gov/content/pkg/CHRG-106hhrg53880/html/CHRG-106hhrg53880.htm)
-* [Fiscal Year 1999](https://www.govinfo.gov/content/pkg/CHRG-105hhrg45485/html/CHRG-105hhrg45485.htm)
-* [Fiscal Year 1998](https://www.govinfo.gov/content/pkg/CHRG-105hhrg37099/html/CHRG-105hhrg37099.htm)
-
 # Historic Senate Budget Justifications
 * [Fiscal Year 2020](https://www.govinfo.gov/content/pkg/CRPT-116srpt124/pdf/CRPT-116srpt124.pdf)
 * [Fiscal Year 2019](https://www.govinfo.gov/content/pkg/CRPT-115srpt274/pdf/CRPT-115srpt274.pdf)
