@@ -20,6 +20,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Senate Organizing Resolutions](https://github.com/DanielSchuman/Policy/wiki/Senate-Organizing-Resolutions)
 * [Reports on Committee Activities](https://github.com/DanielSchuman/Policy/wiki/Committee-Activities)
 * [Legislative Branch Agency Congressional Budget Justifications](https://github.com/DanielSchuman/Policy/wiki/LegCBJs)
+* [Select Compilation of Recent Congressional Proceedings and Events Concerning the Library of Congress](https://github.com/DanielSchuman/Policy/wiki/Library-of-Congress)
 
 ## Resources on Congress
 * [Caucus and Conference Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules)
