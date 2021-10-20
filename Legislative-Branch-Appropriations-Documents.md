@@ -35,14 +35,14 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 #### Regular Appropriations
 * [Introduced in the House, pre sub-committee markup](https://docs.house.gov/meetings/AP/AP24/20210624/112833/BILLS-117-SC-AP-FY2022-LegBranch-AppropsLBdraftbillFY2022.pdf) + [press release](https://appropriations.house.gov/news/press-releases/appropriations-committee-releases-fiscal-year-2022-legislative-branch-funding)
 
-* [Introduced in the Senate, pre sub-committee markup](https://www.appropriations.senate.gov/imo/media/doc/LBFY2022_Final.PDF) + [Joint Explanatory Statement](https://www.appropriations.senate.gov/imo/media/doc/LBRept_FINAL.PDF)
+* [Introduced in the Senate, pre sub-committee markup](https://www.appropriations.senate.gov/imo/media/doc/LBFY2022_Final.PDF) + [press release](https://www.appropriations.senate.gov/news/majority/chairman-leahy-releases-remaining-nine-senate-appropriations-bills)
 
 * Enacted Law - _not available yet_
 
 #### Bill Reports
 * [House Report](https://docs.house.gov/meetings/AP/AP00/20210630/112874/HMKP-117-AP00-20210630-SD005.pdf)
 
-* Senate Report - _not available yet_
+* [Senate Report](https://www.appropriations.senate.gov/imo/media/doc/LBRept_FINAL.PDF)
 
 * Joint Explanatory Statement - _not available yet_
 
