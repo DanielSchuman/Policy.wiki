@@ -26,6 +26,11 @@ This list is neither complete nor reliable. Just a starting point.
 * Focus: Congressional Research Service staff
 * Last updated 2020-10-11
 
+### AFSCME, Local 658 council 26
+* Webpage: https://web.archive.org/web/20210208195031/https://www.districtcouncil20.org/local-unions/local-658/ (archived)
+* Focus: Capitol Tour Guides
+* Last updated: 2021-08
+
 ### AFSCME, Local 2477
 * Webpage: https://districtcouncil20.org/local-unions/local-2477/
 * Focus:
