@@ -32,7 +32,7 @@
 ### 2022
 **Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-capitol-attack-ongoing-review-united-states) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
 
-**Hearing: Security of the Capitol Campus since the Attack of January 6, 2021**, House Legislative Branch Appropriations Subcommittee (2022-01-11) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114318)
+**Hearing: Security of the Capitol Campus since the Attack of January 6, 2021**, House Legislative Branch Appropriations Subcommittee (2022-01-11) [Committee website](https://appropriations.house.gov/events/hearings/security-of-the-capitol-campus-since-the-attack-of-january-6-2021) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114318)
 
 **Oversight of the U.S. Capitol Police following the January 6th Attack on the Capitol, Part III**, Senate Rules Committee (2022-01-05) [Committee webpage](https://www.rules.senate.gov/hearings/oversight-of-the-us-capitol-police-following-the-january-6th-attack-on-the-capitol-part-iii)
 
@@ -56,7 +56,7 @@
 
 **Hearing: U.S. Capitol Police FY 2022 Budget Hearing**, House Legislative Branch Appropriations Subcommittee (2021-03-03) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111263)
 
-**Hearing: U.S. Capitol Police and House Sergeant at Arms, Security Failures on January 6**, House Legislative Branch Appropriations Subcommittee (2021-02-25) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111235)
+**Hearing: U.S. Capitol Police and House Sergeant at Arms, Security Failures on January 6**, House Legislative Branch Appropriations Subcommittee (2021-02-25) [Committee website](https://appropriations.house.gov/events/hearings/us-capitol-police-and-house-sergeant-at-arms-security-failures-hearing) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111235)
 
 **Examining the January 6th Attack on the U.S. Capitol**, Senate Rules Committee and Senate Homeland Security and Governmental Affairs Committee (2021-02-23) [Committee website](https://www.rules.senate.gov/hearings/examining-the-january-6th-attack-on-the-us-capitol) 
 
