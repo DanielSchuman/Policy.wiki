@@ -27,6 +27,10 @@
 
 * **Task Force 1-6 Report: Capitol Security Review**, published by Speaker Pelosi (2021-03-05) [Full report](https://www.speaker.gov/sites/speaker.house.gov/files/20210315_Final_Report_Task_Force_1.6_Capitol_Security_Review_SHORT.pdf) 
 
+* **Capitol Attack: The Capitol Police Need Clearer Emergency Procedures and a Comprehensive Security Risk Assessment Process**, US Government Accountability Office (GAO-22-105001) (2022-02) [GAO Report](https://www.gao.gov/assets/gao-22-105001.pdf)
+
+* **CAPITOL POLICE BOARD: Fully Incorporating Leading Governance Practices Would Help Enhance Accountability, Transparency, and External Communication**, US Government Accountability Office (GAO-17-112) (2017-02) [GAO Report](https://www.gao.gov/assets/gao-17-112.pdf)
+
 ## **Hearings**
 
 ### 2022
