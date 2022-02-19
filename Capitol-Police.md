@@ -13,7 +13,11 @@
 
 ## **IG Flash Reports, GAO Reports, and Other Official Documents**
 
-* [Fifth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD003.pdf) (redacted) command and coordination bureau (made publicly available 2022-02-17)
+* [First IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD003.pdf) (redacted) on operational planning and intelligence (made publicly available 2021-04-14)
+* [Second Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD004.pdf) (redacted) on the civil disturbance unit and intelligence (made publicly available 2021-04-14)
+* [Third Flash Report](https://docs.house.gov/meetings/HA/HA00/20210510/112587/HHRG-117-HA00-20210510-SD002.pdf) (redacted) on counter-surveillance and threat assessment operations (made publicly available 2021-05-08) 
+* [Fourth Flash Report](https://docs.house.gov/meetings/HA/HA00/20210615/112754/HHRG-117-HA00-20210615-SD002.pdf) (redacted) on the containment and emergency response team and first response unit (made publicly available 2021-06-14) 
+* [Fifth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD003.pdf) (redacted) on command and coordination bureau (made publicly available 2022-02-17)
 * [Sixth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD001.pdf) (redacted) on hazardous incident response and K-9 unit (made publicly available 2022-02-17)
 * [Seventh Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
 * [Eighth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
