@@ -1,7 +1,8 @@
 # **Resources on the U.S. Capitol Police**
 
 ## **Contents**
-* [Official Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#IG-Flash-Reports,-GAO Reports,-and-Other-Official-Documents)
+* [Official Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#ig-flash-reports-gao-reports-and-other-official-documents)
+* [Hearings]()
 * [Articles and Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Letters and Testimony](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Hearings and Legislation](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings--legislation)
