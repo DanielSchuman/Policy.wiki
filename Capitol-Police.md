@@ -2,7 +2,7 @@
 
 ## **Contents**
 * [Official Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#ig-flash-reports-gao-reports-and-other-official-documents)
-* [Hearings]()
+* [Hearings](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings)
 * [Articles and Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Letters and Testimony](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Hearings and Legislation](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings--legislation)
