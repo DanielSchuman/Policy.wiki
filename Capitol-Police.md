@@ -14,6 +14,7 @@
 
 ## **IG Flash Reports, GAO Reports, and Other Official Documents**
 
+### IG Flash Reports
 * [First IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD003.pdf) (redacted) on operational planning and intelligence (made publicly available 2021-04-14)
 * [Second IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD004.pdf) (redacted) on the civil disturbance unit and intelligence (made publicly available 2021-04-14)
 * [Third IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210510/112587/HHRG-117-HA00-20210510-SD002.pdf) (redacted) on counter-surveillance and threat assessment operations (made publicly available 2021-05-08) 
@@ -23,13 +24,20 @@
 * [Seventh IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
 * [Eighth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
 
+### Congressional and Leadership Reports
 * **Senate Rules & Senate Homeland Security and Governmental Affairs Committee Joint Report** Examining the US Capitol Attack (2021-06-08) [Full report](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesFullReport_ExaminingU.S.CapitolAttack.pdf) [Executive summary](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesReport_ExaminingU.S.CapitolAttack_%20ExecutiveSummary.pdf)
 
 * **Task Force 1-6 Report: Capitol Security Review**, published by Speaker Pelosi (2021-03-05) [Full report](https://www.speaker.gov/sites/speaker.house.gov/files/20210315_Final_Report_Task_Force_1.6_Capitol_Security_Review_SHORT.pdf) 
 
+### GAO Reports
 * **Capitol Attack: The Capitol Police Need Clearer Emergency Procedures and a Comprehensive Security Risk Assessment Process**, US Government Accountability Office (GAO-22-105001) (2022-02) [GAO Report](https://www.gao.gov/assets/gao-22-105001.pdf)
 
 * **CAPITOL POLICE BOARD: Fully Incorporating Leading Governance Practices Would Help Enhance Accountability, Transparency, and External Communication**, US Government Accountability Office (GAO-17-112) (2017-02) [GAO Report](https://www.gao.gov/assets/gao-17-112.pdf)
+
+### AOC IG Reports
+* **Flash Report – Independent Assessment of the AOC’s Role in Securing the Capitol Campus for Large Public Gatherings**, Architect of the Capitol IG (OIG-AUD-2021-03) (2021-05-3) [IG report](https://www.oversight.gov/report/AOC/Flash-Report-%E2%80%93-Independent-Assessment-AOC%E2%80%99s-Role-Securing-Capitol-Campus-Large-Public)
+
+* **Flash Series Report - AOC Emergency Preparedness**, Architect of the Capitol IG (2021-0002-IE-P) (2021-04-27) [IG Report](https://www.oversight.gov/report/AOC/Flash-Series-Report-AOC-Emergency-Preparedness)
 
 ## **Hearings**
 
