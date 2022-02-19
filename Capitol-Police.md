@@ -31,8 +31,10 @@
 
 ### GAO Reports
 * **Capitol Attack: The Capitol Police Need Clearer Emergency Procedures and a Comprehensive Security Risk Assessment Process**, US Government Accountability Office (GAO-22-105001) (2022-02) [GAO Report](https://www.gao.gov/assets/gao-22-105001.pdf)
-
 * **CAPITOL POLICE BOARD: Fully Incorporating Leading Governance Practices Would Help Enhance Accountability, Transparency, and External Communication**, US Government Accountability Office (GAO-17-112) (2017-02) [GAO Report](https://www.gao.gov/assets/gao-17-112.pdf)
+* **[U.S. Capitol Police: Progress Made in Addressing Prior GAO Recommendations on Administrative and Management Operations]**(https://www.gao.gov/products/GAO-08-1000T)" GAO-08-1000T ([July 16, 2008](https://www.gao.gov/products/GAO-08-1000T))
+* **2003 Capitol Police Board Report to Congress that that analyzed corporate governance standards**. United States Capitol Police Board, Report to  Congress Pursuant to Public Law 108-7, October 20, 2003. It apparently was sent to the Committee on House Administration, see [item 4962](https://www.govinfo.gov/content/pkg/CRECB-2003-pt19/pdf/CRECB-2003-pt19-Pg26009-5.pdf#3). 
+* **[U.S. Capitol Police: Evaluation of U.S. Capitol Police Administrative Operations]**(https://www.gao.gov/products/T-AIMD-99-116)" T-AIMD-99-116 ([March 25, 1999](https://www.gao.gov/products/T-AIMD-99-116))
 
 ### AOC IG Reports
 * **Flash Report – Independent Assessment of the AOC’s Role in Securing the Capitol Campus for Large Public Gatherings**, Architect of the Capitol IG (OIG-AUD-2021-03) (2021-05-3) [IG report](https://www.oversight.gov/report/AOC/Flash-Report-%E2%80%93-Independent-Assessment-AOC%E2%80%99s-Role-Securing-Capitol-Campus-Large-Public)
@@ -173,10 +175,3 @@ Available as a separate report:
 *   December 12, 2020 [https://firstbranchforecast.com/2019/12/13/capitol-police-round-up-week-ending-december-12-2019/](https://firstbranchforecast.com/2019/12/13/capitol-police-round-up-week-ending-december-12-2019/) 
 *   December 5, 2019 [https://firstbranchforecast.com/2019/12/08/capitol-police-round-up-week-ending-december-5-2019/](https://firstbranchforecast.com/2019/12/08/capitol-police-round-up-week-ending-december-5-2019/)
 *   November 21, 2019 [https://firstbranchforecast.com/2019/11/24/capitol-police-round-up-week-ending-november-21-2019/](https://firstbranchforecast.com/2019/11/24/capitol-police-round-up-week-ending-november-21-2019/) 
-
-## **Select GAO Reports into the US Capitol Police**
-* "[CAPITOL POLICE BOARD: Fully Incorporating Leading Governance Practices Would Help Enhance Accountability,Transparency, and External Communication](https://www.gao.gov/products/GAO-17-112)" GAO-17-112 (February 2017)
-* "[U.S. Capitol Police:
-Progress Made in Addressing Prior GAO Recommendations on Administrative and Management Operations](https://www.gao.gov/products/GAO-08-1000T)" GAO-08-1000T ([July 16, 2008](https://www.gao.gov/products/GAO-08-1000T))
-* 2003 Capitol Police Board Report to Congress that that analyzed corporate governance standards. United States Capitol Police Board, Report to  Congress Pursuant to Public Law 108-7, October 20, 2003. It apparently was sent to the Committee on House Administration, see [item 4962](https://www.govinfo.gov/content/pkg/CRECB-2003-pt19/pdf/CRECB-2003-pt19-Pg26009-5.pdf#3). 
-* "[U.S. Capitol Police: Evaluation of U.S. Capitol Police Administrative Operations](https://www.gao.gov/products/T-AIMD-99-116)" T-AIMD-99-116 ([March 25, 1999](https://www.gao.gov/products/T-AIMD-99-116))
