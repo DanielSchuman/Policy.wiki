@@ -5,7 +5,7 @@
 * [Hearings](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings)
 * [Articles and Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Letters and Testimony](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
-* [Hearings and Legislation](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings--legislation)
+* [Introduced Authorizing Legislation](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings--legislation)
 * [Map of Arrests](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#map-of-arrests)
 * [Aggregated Resources](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#aggregated-resources)
 * [Press Coverage](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#press-coverage)
@@ -131,11 +131,7 @@
 
 **Letter to Police Chief Vederosa**, “We write to draw your attention to our concerns with how the U.S. Capitol Police (USCP)handles matters of public access to public documents.” (February 14, 2019), Demand Progress Education Fund [https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf](https://s3.amazonaws.com/demandprogress/documents/2019-02-05_USCP_Letter.pdf) 
 
-## **Hearings + Legislation**
-**Oversight of the United States Capitol Police**, Committee on House Administration, (July 16, 2019) [https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) 
-
-*   **Testimony of Gus Papathanasiou Chairman**, Fraternal Order of Police (July 16, 2019) [https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2](https://docs.house.gov/meetings/HA/HA00/20190716/109781/HHRG-116-HA00-Wstate-PapathanasiouG-20190716.pdf#page=2) 
-
+## **Authorizing Legislation**
 **Ranking Member Davis Introduces the Capitol Police Advancement Act**, Rep. Rodney Davis (July 9, 2020) [https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act](https://republicans-cha.house.gov/media/press-releases/ranking-member-davis-introduces-capitol-police-advancement-act) 
 
 ## **Map of Arrests**
