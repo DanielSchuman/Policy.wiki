@@ -25,25 +25,24 @@
 ## **Hearings**
 
 ### 2022
-**Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
+**Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-capitol-attack-ongoing-review-united-states) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
 
 ### 2021
-**Hearing: Oversight of the January 6th Attack**: United States Capitol Police Containment Emergency Response Team and First Responders Unit, Committee on House Administration (2021-06-21) [Committee website]() [Document repository](Hearing: Oversight of the January 6th Attack: United States Capitol Police Containment Emergency Response Team and First Responders Unit)
+**Hearing: Oversight of the January 6th Attack**: United States Capitol Police Containment Emergency Response Team and First Responders Unit, Committee on House Administration (2021-06-21) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-attack-united-states-capitol-police-containment) [Document repository](Hearing: Oversight of the January 6th Attack: United States Capitol Police Containment Emergency Response Team and First Responders Unit)
 
-**Hearing: “Reforming the Capitol Police and Improving Accountability for the Capitol Police Board”**, Committee on House Administration (2021-05-19) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112640)
+**Hearing: “Reforming the Capitol Police and Improving Accountability for the Capitol Police Board”**, Committee on House Administration (2021-05-19) [Committee webpage](https://cha.house.gov/committee-activity/hearings/reforming-capitol-police-and-improving-accountability-capitol-police) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112640)
 
-**Hearing: Oversight of the January 6th Attack: Review of the Architect of the Capitol’s Emergency Preparedness**, Committee on House Administration (2021-05-12) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112591)
+**Hearing: Oversight of the January 6th Attack: Review of the Architect of the Capitol’s Emergency Preparedness**, Committee on House Administration (2021-05-12) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-attack-review-architect-capitol-s-emergency) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112591)
 
-**Hearing: Oversight of the January 6th Attack: United States Capitol Police Threat Assessment and Counter-Surveillance Before and During the Attack**, Committee on House Administration (2021-05-10) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112587)
+**Hearing: Oversight of the January 6th Attack: United States Capitol Police Threat Assessment and Counter-Surveillance Before and During the Attack**, Committee on House Administration (2021-05-10) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-attack-united-states-capitol-police-threat) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112587)
 
-**Hearing: Oversight of the United States Capitol Police and Preparations for and Response to the Attack of January 6th**, Committee on House Administration (2021-04-21) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111443)
-
+**Hearing: Oversight of the United States Capitol Police and Preparations for and Response to the Attack of January 6th**, Committee on House Administration (2021-04-21) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police-and-preparations-and-response) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111443)
 
 ### 2020
 
 
 ### 2019 
-**Oversight of the United States Capitol Police**, Committee on House Administration, (July 16, 2019) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) [Document repository]()
+**Oversight of the United States Capitol Police**, Committee on House Administration, (July 16, 2019) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109781)
 
 ## **Articles and Reports**
 **Capitol Police Fire Arm Regulations**, First Branch Forecast, (January 13, 2021) [https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/](https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/)
