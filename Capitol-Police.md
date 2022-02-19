@@ -1,6 +1,7 @@
 # **Resources on the U.S. Capitol Police**
 
 ## **Contents**
+* [Official Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#IG-Flash-Reports,-GAO Reports,-and-Other-Official-Documents)
 * [Articles and Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Letters and Testimony](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#articles-and-reports)
 * [Hearings and Legislation](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#hearings--legislation)
@@ -9,6 +10,13 @@
 * [Press Coverage](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#press-coverage)
 * [Capitol Police Round up](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#capitol-police-round-up)
 * [Select GAO Reports](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police#select-gao-reports-into-the-us-capitol-police)
+
+## **IG Flash Reports, GAO Reports, and Other Official Documents**
+
+* [Fifth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD003.pdf) (redacted) command and coordination bureau (made publicly available 2022-02-17)
+* [Sixth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD001.pdf) (redacted) on hazardous incident response and K-9 unit (made publicly available 2022-02-17)
+* [Seventh Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
+* [Eighth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
 
 ## **Articles and Reports**
 **Capitol Police Fire Arm Regulations**, First Branch Forecast, (January 13, 2021) [https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/](https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/)
