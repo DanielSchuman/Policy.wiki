@@ -22,13 +22,24 @@
 * [Seventh IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
 * [Eighth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
 
+* **Senate Rules & Senate Homeland Security and Governmental Affairs Committee Joint Report** Examining the US Capitol Attack (2021-06-08) [Full report](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesFullReport_ExaminingU.S.CapitolAttack.pdf) [Executive summary](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesReport_ExaminingU.S.CapitolAttack_%20ExecutiveSummary.pdf)
+
+* **Task Force 1-6 Report: Capitol Security Review**, published by Speaker Pelosi (2021-03-05) [Full report](https://www.speaker.gov/sites/speaker.house.gov/files/20210315_Final_Report_Task_Force_1.6_Capitol_Security_Review_SHORT.pdf) 
+
 ## **Hearings**
 
 ### 2022
 **Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-capitol-attack-ongoing-review-united-states) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
 
+**Oversight of the U.S. Capitol Police following the January 6th Attack on the Capitol, Part III**, Senate Rules Committee (2022-01-05) [Committee webpage](https://www.rules.senate.gov/hearings/oversight-of-the-us-capitol-police-following-the-january-6th-attack-on-the-capitol-part-iii)
+
 ### 2021
+
+**Oversight of the U.S. Capitol Police following the January 6th Attack on the Capitol, Part II**, Senate Rules Committee (2021-12-07) [Committee webpage](https://www.rules.senate.gov/hearings/oversight-of-the-us-capitol-police-following-the-january-6th-attack-on-the-capitol-part-ii)
+
 **Hearing: Oversight of the January 6th Attack**: United States Capitol Police Containment Emergency Response Team and First Responders Unit, Committee on House Administration (2021-06-21) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-attack-united-states-capitol-police-containment) [Document repository](Hearing: Oversight of the January 6th Attack: United States Capitol Police Containment Emergency Response Team and First Responders Unit)
+
+**Oversight of the U.S. Capitol Police following the January 6th Attack on the Capitol**, Senate Rules Committee (2021-06-16) [Committee website](https://www.rules.senate.gov/hearings/oversight-of-the-us-capitol-police-following-the-january-6th-attack-on-the-capitol)
 
 **Hearing: “Reforming the Capitol Police and Improving Accountability for the Capitol Police Board”**, Committee on House Administration (2021-05-19) [Committee webpage](https://cha.house.gov/committee-activity/hearings/reforming-capitol-police-and-improving-accountability-capitol-police) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112640)
 
@@ -37,6 +48,10 @@
 **Hearing: Oversight of the January 6th Attack: United States Capitol Police Threat Assessment and Counter-Surveillance Before and During the Attack**, Committee on House Administration (2021-05-10) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-attack-united-states-capitol-police-threat) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112587)
 
 **Hearing: Oversight of the United States Capitol Police and Preparations for and Response to the Attack of January 6th**, Committee on House Administration (2021-04-21) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police-and-preparations-and-response) [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111443)
+
+**Examining the January 6th Attack on the U.S. Capitol, Part II**, Senate Rules Committee and Senate Homeland Security and Governmental Affairs Committee (2021-03-03) [Committee website](https://www.rules.senate.gov/hearings/examining-the-january-6th-attack-on-the-us-capitol-part-ii)
+
+**Examining the January 6th Attack on the U.S. Capitol**, Senate Rules Committee and Senate Homeland Security and Governmental Affairs Committee (2021-02-23) [Committee website](https://www.rules.senate.gov/hearings/examining-the-january-6th-attack-on-the-us-capitol) 
 
 ### 2020
 
