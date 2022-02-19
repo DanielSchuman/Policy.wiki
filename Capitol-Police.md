@@ -14,13 +14,36 @@
 ## **IG Flash Reports, GAO Reports, and Other Official Documents**
 
 * [First IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD003.pdf) (redacted) on operational planning and intelligence (made publicly available 2021-04-14)
-* [Second Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD004.pdf) (redacted) on the civil disturbance unit and intelligence (made publicly available 2021-04-14)
-* [Third Flash Report](https://docs.house.gov/meetings/HA/HA00/20210510/112587/HHRG-117-HA00-20210510-SD002.pdf) (redacted) on counter-surveillance and threat assessment operations (made publicly available 2021-05-08) 
-* [Fourth Flash Report](https://docs.house.gov/meetings/HA/HA00/20210615/112754/HHRG-117-HA00-20210615-SD002.pdf) (redacted) on the containment and emergency response team and first response unit (made publicly available 2021-06-14) 
-* [Fifth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD003.pdf) (redacted) on command and coordination bureau (made publicly available 2022-02-17)
-* [Sixth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD001.pdf) (redacted) on hazardous incident response and K-9 unit (made publicly available 2022-02-17)
-* [Seventh Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
-* [Eighth Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
+* [Second IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210415/111443/HHRG-117-HA00-Wstate-BoltonM-20210415-SD004.pdf) (redacted) on the civil disturbance unit and intelligence (made publicly available 2021-04-14)
+* [Third IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210510/112587/HHRG-117-HA00-20210510-SD002.pdf) (redacted) on counter-surveillance and threat assessment operations (made publicly available 2021-05-08) 
+* [Fourth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20210615/112754/HHRG-117-HA00-20210615-SD002.pdf) (redacted) on the containment and emergency response team and first response unit (made publicly available 2021-06-14) 
+* [Fifth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD003.pdf) (redacted) on command and coordination bureau (made publicly available 2022-02-17)
+* [Sixth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD001.pdf) (redacted) on hazardous incident response and K-9 unit (made publicly available 2022-02-17)
+* [Seventh IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD004.pdf) (redacted) on dignitary protection and human capital (made publicly available on 2022-02-17)
+* [Eighth IG Flash Report](https://docs.house.gov/meetings/HA/HA00/20220217/114404/HHRG-117-HA00-20220217-SD002.pdf) (redacted) summarizing IG recommendations and enhancements since January 6th (made publicly available on 2022-02-17) 
+
+## **Hearings**
+
+### 2022
+**Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
+
+### 2021
+**Hearing: Oversight of the January 6th Attack**: United States Capitol Police Containment Emergency Response Team and First Responders Unit, Committee on House Administration (2021-06-21) [Committee website]() [Document repository](Hearing: Oversight of the January 6th Attack: United States Capitol Police Containment Emergency Response Team and First Responders Unit)
+
+**Hearing: “Reforming the Capitol Police and Improving Accountability for the Capitol Police Board”**, Committee on House Administration (2021-05-19) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112640)
+
+**Hearing: Oversight of the January 6th Attack: Review of the Architect of the Capitol’s Emergency Preparedness**, Committee on House Administration (2021-05-12) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112591)
+
+**Hearing: Oversight of the January 6th Attack: United States Capitol Police Threat Assessment and Counter-Surveillance Before and During the Attack**, Committee on House Administration (2021-05-10) [Committee webpage]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=112587)
+
+**Hearing: Oversight of the United States Capitol Police and Preparations for and Response to the Attack of January 6th**, Committee on House Administration (2021-04-21) [Committee website]() [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111443)
+
+
+### 2020
+
+
+### 2019 
+**Oversight of the United States Capitol Police**, Committee on House Administration, (July 16, 2019) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) [Document repository]()
 
 ## **Articles and Reports**
 **Capitol Police Fire Arm Regulations**, First Branch Forecast, (January 13, 2021) [https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/](https://firstbranchforecast.com/2021/01/13/capitol-police-fire-arm-regulations/)
