@@ -64,6 +64,8 @@
 
 **Hearing: Oversight of the United States Capitol Police and Preparations for and Response to the Attack of January 6th**, Committee on House Administration (2021-04-21) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police-and-preparations-and-response) | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111443)
 
+**Fiscal year 2022 Budget Requests** (includes testimony by Capitol Police Chief, AOC, and Senate SAA), Senate Legislative Branch Appropriations Subcommittee (2021-04-21) [Committee website](https://www.appropriations.senate.gov/hearings/fiscal-year-2022-budget-requests-)
+
 **Examining the January 6th Attack on the U.S. Capitol, Part II**, Senate Rules Committee and Senate Homeland Security and Governmental Affairs Committee (2021-03-03) [Committee website](https://www.rules.senate.gov/hearings/examining-the-january-6th-attack-on-the-us-capitol-part-ii)
 
 **Hearing: U.S. Capitol Police FY 2022 Budget Hearing**, House Legislative Branch Appropriations Subcommittee (2021-03-03) [Committee website]() | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111263)
@@ -78,6 +80,8 @@
 
 ### 2019 
 **Oversight of the United States Capitol Police**, Committee on House Administration, (2019-07-16) [Committee webpage](https://cha.house.gov/committee-activity/hearings/oversight-united-states-capitol-police) | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109781)
+
+**Review of the FY2020 Budget Requests for the Senate Sergeant at Arms and the U.S. Capitol Police **, Senate Legislative Branch Appropriations Subcommittee (2019-04-03) [Committee website](https://www.appropriations.senate.gov/hearings/review-of-the-fy2020-budget-requests-for-the-senate-sergeant-at-arms-and-the-us-capitol-police) 
 
 **Hearing: United States Capitol Police Budget Request for FY 2020**, House Legislative Branch Appropriations Subcommittee (2019-03-12) [Committee webpage]() | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109072)
 
