@@ -1,3 +1,11 @@
+## Recent news and resources on congressional unionization
+* [H.Res 915](https://www.congress.gov/bill/117th-congress/house-resolution/915) (117th), introduced by Rep. Levin and 130+ co-sponsors, to allow staff in the House of Representatives to unionize (2022-02-09)
+* [Spreadsheet of Members who support unionization](https://docs.google.com/spreadsheets/d/1DErkZZqmViLHs4Xe8vZBNb9adja6QuuRdl77QDB7ixA/edit?usp=sharing) (continuously updated)
+* [Press release on introduction of unionization resolution](https://andylevin.house.gov/media/press-releases/levin-130-colleagues-introduce-resolution-recognizing-congressional-workers) (2022-02-09)
+* [Letter to the OCWR from House Admin](https://s3.amazonaws.com/demandprogress/documents/2022-02-08_CHA_to_OCWR_additional_guidance.pdf) requesting an expeditious review of the regulations OCWR proposed in 1996 related to collective bargaining (2022-02-08)
+* [Letter to House Admin from OCWR](https://s3.amazonaws.com/demandprogress/documents/2022.02.22_Letter_from_OCWR_Chair_to_Chairperson_Lofgren_re_collective_bargaining_regulations.pdf) in which "the Board does not see the need for any technical changes and unanimously requests that Congress approve the 1996 section 220(e) regulations previously adopted by the Board so that the Board can formally issue them." (2022-02-22)
+
+
 ## Congressional Unionization Legislation and Regulations
 * [Congressional Accountability Act](https://www.congress.gov/bill/104th-congress/senate-bill/2) -- P.L. 104-1 (Jan. 23, 1995); codified at [2 USC Chapter 24](https://www.law.cornell.edu/uscode/text/2/chapter-24) 
 * [Section 220(d)](https://www.law.cornell.edu/uscode/text/2/1351#d) of P.L. 104-1 concerns unionization for legislative support agency staff (i.e., not personal, committee, leadership, and some inside the House or Senate). 
