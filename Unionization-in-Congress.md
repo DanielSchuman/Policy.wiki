@@ -4,6 +4,7 @@
 * [Press release on introduction of unionization resolution](https://andylevin.house.gov/media/press-releases/levin-130-colleagues-introduce-resolution-recognizing-congressional-workers) (2022-02-09)
 * [Letter to the OCWR from House Admin](https://s3.amazonaws.com/demandprogress/documents/2022-02-08_CHA_to_OCWR_additional_guidance.pdf) requesting an expeditious review of the regulations OCWR proposed in 1996 related to collective bargaining (2022-02-08)
 * [Letter to House Admin from OCWR](https://s3.amazonaws.com/demandprogress/documents/2022.02.22_Letter_from_OCWR_Chair_to_Chairperson_Lofgren_re_collective_bargaining_regulations.pdf) in which "the Board does not see the need for any technical changes and unanimously requests that Congress approve the 1996 section 220(e) regulations previously adopted by the Board so that the Board can formally issue them." (2022-02-22)
+* [The Congressional Workers Union](https://www.congressionalworkersunion.org/)
 
 
 ## Congressional Unionization Legislation and Regulations
