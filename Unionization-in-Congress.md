@@ -5,6 +5,8 @@
 * [Letter to the OCWR from House Admin](https://s3.amazonaws.com/demandprogress/documents/2022-02-08_CHA_to_OCWR_additional_guidance.pdf) requesting an expeditious review of the regulations OCWR proposed in 1996 related to collective bargaining (2022-02-08)
 * [Letter to House Admin from OCWR](https://s3.amazonaws.com/demandprogress/documents/2022.02.22_Letter_from_OCWR_Chair_to_Chairperson_Lofgren_re_collective_bargaining_regulations.pdf) in which "the Board does not see the need for any technical changes and unanimously requests that Congress approve the 1996 section 220(e) regulations previously adopted by the Board so that the Board can formally issue them." (2022-02-22)
 * [The Congressional Workers Union](https://www.congressionalworkersunion.org/)
+* [Demand Progress Written Testimony in Support of Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Administration_Committee_on_Implementing_the_Right_of_Congressional_Staff_to_Collectively_Bargain_2022-03-02.pdf), submitted for the Committee on House Administration Hearing (2022-03-02)
+* [Letter from 78 organizations and 24 notables in support of unionization](https://s3.amazonaws.com/demandprogress/letters/2022-03-02_80_orgs_support_congressional_unionization.pdf) delivered to the House of Representatives on March 2, 2022 (2022-03-02)
 
 
 ## Congressional Unionization Legislation and Regulations
