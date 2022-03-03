@@ -8,6 +8,10 @@
 * [Demand Progress Written Testimony in Support of Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Administration_Committee_on_Implementing_the_Right_of_Congressional_Staff_to_Collectively_Bargain_2022-03-02.pdf), submitted for the Committee on House Administration Hearing (2022-03-02)
 * [Letter from 78 organizations and 24 notables in support of unionization](https://s3.amazonaws.com/demandprogress/letters/2022-03-02_orgs_support_congressional_unionization.pdf) delivered to the House of Representatives on March 2, 2022 (2022-03-02)
 
+## Hearings and Markups Concerning Unionization
+Hearing: **Oversight of Section 220 of the Congressional Accountability Act: Implementing the Rights of Congressional Staff to Collectively Bargain**, Committee on House Administration (March 2, 2022)
+* [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-section-220-congressional-accountability-act-implementing)
+* [Document depository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114451): [Written Testimony of John D. Uelmen](https://docs.house.gov/meetings/HA/HA00/20220302/114451/HHRG-117-HA00-Wstate-UelmenJ-20220302.pdf), [Written Testimony of Mark Strand](https://docs.house.gov/meetings/HA/HA00/20220302/114451/HHRG-117-HA00-Wstate-StrandM-20220302.pdf), [Submitted Testimony of Rep. Levin](https://s3.amazonaws.com/demandprogress/documents/03-02-22_Levin_Written_Statement_for_House_Admin_Hearing_on_Staff_Unionization.pdf), [Submitted Testimony by Daniel Schuman, Demand Progress](https://s3.amazonaws.com/demandprogress/letters/2022-03-04_-_Letter_to_CHA__Modernizing_Legislative_Resource_Center.pdf), [Letter from 78 organizations endorsing unionization](https://s3.amazonaws.com/demandprogress/letters/2022-03-02_orgs_support_congressional_unionization.pdf)
 
 ## Congressional Unionization Legislation and Regulations
 * [Congressional Accountability Act](https://www.congress.gov/bill/104th-congress/senate-bill/2) -- P.L. 104-1 (Jan. 23, 1995); codified at [2 USC Chapter 24](https://www.law.cornell.edu/uscode/text/2/chapter-24) 
