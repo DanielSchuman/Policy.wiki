@@ -7,6 +7,7 @@
 * [The Congressional Workers Union](https://www.congressionalworkersunion.org/)
 * [Demand Progress Written Testimony in Support of Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Administration_Committee_on_Implementing_the_Right_of_Congressional_Staff_to_Collectively_Bargain_2022-03-02.pdf), submitted for the Committee on House Administration Hearing (2022-03-02)
 * [Letter from 78 organizations and 24 notables in support of unionization](https://s3.amazonaws.com/demandprogress/letters/2022-03-02_orgs_support_congressional_unionization.pdf) delivered to the House of Representatives on March 2, 2022 (2022-03-02)
+* [Blogpost: What We Know About How House Unionization Might Work](https://firstbranchforecast.com/2022/03/08/what-we-know-about-how-house-unionization-might-work/) (2022-03-08)
 
 ## Hearings and Markups Concerning Unionization
 Hearing: **Oversight of Section 220 of the Congressional Accountability Act: Implementing the Rights of Congressional Staff to Collectively Bargain**, Committee on House Administration (March 2, 2022)
