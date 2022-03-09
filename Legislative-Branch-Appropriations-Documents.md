@@ -37,14 +37,14 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 
 * [Introduced in the Senate, pre sub-committee markup](https://www.appropriations.senate.gov/imo/media/doc/LBFY2022_Final.PDF) + [press release](https://www.appropriations.senate.gov/news/majority/chairman-leahy-releases-remaining-nine-senate-appropriations-bills)
 
-* Enacted Law - _not available yet_
+* [Enacted Law](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117HR2471SA-RCP-117-35.pdf#page=1122)
 
 #### Bill Reports
 * [House Report](https://docs.house.gov/meetings/AP/AP00/20210630/112874/HMKP-117-AP00-20210630-SD005.pdf)
 
 * [Senate Report](https://www.appropriations.senate.gov/imo/media/doc/LBRept_FINAL.PDF)
 
-* Joint Explanatory Statement - _not available yet_
+* [Joint Explanatory Statement](https://docs.house.gov/billsthisweek/20220307/BILLS-117RCP35-JES-DIVISION-I.pdf)
 
 #### Continuing Resolution(s)
 * 
