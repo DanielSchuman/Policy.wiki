@@ -44,6 +44,9 @@
 
 * **Flash Series Report - AOC Emergency Preparedness**, Architect of the Capitol IG (2021-0002-IE-P) (2021-04-27) [IG Report](https://www.oversight.gov/report/AOC/Flash-Series-Report-AOC-Emergency-Preparedness)
 
+### Office of Congressional Workplace Rights
+* [**Citation 69**: The United States Capitol Police](https://www.ocwr.gov/wp-content/uploads/2021/07/report_citation_69.pdf) (Items 1-5) (July 2, 2021)
+
 ## **Hearings**
 
 ### 2022
