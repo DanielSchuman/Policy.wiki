@@ -7,12 +7,12 @@ Subcommittee Print - _not available yet_
 
 Part I: Justification of the Budget Estimates - _not available yet_
 
-Part II: Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings - _not available yet_
+Part II: [Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-117hhrg46270/pdf/CHRG-117hhrg46270.pdf)
 
 ## Senate
 Subcommittee Print -  _not available yet_
 
-Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings -  _not available yet_
+[Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-117shrg29104931/pdf/CHRG-117shrg29104931.pdf)
 
 ### Civil Society
 * [Demand Progress Appropriations Requests for FY 2022](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY_2022_Complete_Appropriations_Request_2021-03-10.pdf)
