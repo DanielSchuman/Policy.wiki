@@ -64,7 +64,7 @@ Subcommittee Print - _not available yet_
 
 Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/pkg/CHRG-116hhrg40295/pdf/CHRG-116hhrg40295.pdf) 
 
-Part II: Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings - _not available yet_
+Part II: [Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings](https://www.congress.gov/117/chrg/CHRG-117shrg29104931/CHRG-117shrg29104931.pdf)
 
 ## Senate
 Subcommittee Print -  _not available yet_
