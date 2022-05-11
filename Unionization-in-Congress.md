@@ -1,6 +1,6 @@
 ## Recent news and resources on congressional unionization
 * [Demand Progress Statement upon passage of the House resolution permitting staff to unionize](https://firstbranchforecast.com/statement-on-vote-on-may-10-2022-to-allow-house-staff-to-unionize/) (2022-05-10)
-* [Congressional Workers Union Statement upon passage of the House resolution permitting staff to unionize] (2022-05-10)(https://www.congressionalworkersunion.org/press-releases/congressional-workers-union-applauds-130-co-sponsors-of-house-resolution-to-extend-organizing-protections-to-house-staff-592a4-crjxf) (2022-05-10)
+* [Congressional Workers Union Statement upon passage of the House resolution permitting staff to unionize](https://www.congressionalworkersunion.org/press-releases/congressional-workers-union-applauds-130-co-sponsors-of-house-resolution-to-extend-organizing-protections-to-house-staff-592a4-crjxf) (2022-05-10)
 * [Rep. Levin Statement upon passage of the House resolution permitting staff to unionize](https://andylevin.house.gov/media/press-releases/house-passes-levin-resolution-allow-congressional-workers-right-unionize) (2022-05-10)
 * [Rep. Lofgren Statement upon passage of the House resolution permitting staff to unionize](https://cha.house.gov/media/press-releases/chair-lofgren-statement-unionization-efforts-congressional-staff) (2022-05-10)
 * [Spreadsheet of Members who support unionization](https://docs.google.com/spreadsheets/d/1DErkZZqmViLHs4Xe8vZBNb9adja6QuuRdl77QDB7ixA/edit?usp=sharing) (continuously updated)
