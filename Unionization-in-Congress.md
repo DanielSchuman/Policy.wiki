@@ -13,7 +13,7 @@
 * [Blogpost: What We Know About How House Unionization Might Work](https://firstbranchforecast.com/2022/03/08/what-we-know-about-how-house-unionization-might-work/) (2022-03-08)
 
 ## Hearings, Markups, and Floor Proceedings Concerning Unionization
-* [H.Res 1096](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117HRES1096IH.pdf), to provide for unionization of House staff, adopted by the House of Representatives on 5/10/2022 as part of a [deeming resolution package](https://rules.house.gov/bill/117/hr-7691) in [H.Res 1097](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117hres1097.pdf).   
+* [H.Res 1096](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117HRES1096IH.pdf), to provide for unionization of House staff, adopted by the House of Representatives on 5/10/2022 as part of a [deeming resolution package](https://rules.house.gov/bill/117/hr-7691) in [H.Res 1097](https://rules.house.gov/sites/democrats.rules.house.gov/files/BILLS-117hres1097.pdf). (2022-05-10)
 * [H.Res 915](https://www.congress.gov/bill/117th-congress/house-resolution/915) (117th), introduced by Rep. Levin and 130+ co-sponsors, to allow staff in the House of Representatives to unionize (2022-02-09)
 * Hearing: **Oversight of Section 220 of the Congressional Accountability Act: Implementing the Rights of Congressional Staff to Collectively Bargain**, Committee on House Administration (March 2, 2022)
 * [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-section-220-congressional-accountability-act-implementing): [Video of proceedings](https://www.youtube.com/watch?v=JczJrWHXW6w)
