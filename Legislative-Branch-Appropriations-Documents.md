@@ -12,7 +12,7 @@ Part II: [Record of the Fiscal Year 2022 Legislative Branch Appropriations Reque
 ## Senate
 Subcommittee Print -  _not available yet_
 
-[Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-117shrg29104931/pdf/CHRG-117shrg29104931.pdf)
+Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings - _not available yet_
 
 ### Civil Society
 * [Demand Progress Appropriations Requests for FY 2022](https://s3.amazonaws.com/demandprogress/testimony/Demand_Progress_FY_2022_Complete_Appropriations_Request_2021-03-10.pdf)
@@ -67,7 +67,7 @@ Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/
 Part II: [Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings](https://www.congress.gov/117/chrg/CHRG-117shrg29104931/CHRG-117shrg29104931.pdf)
 
 ## Senate
-Subcommittee Print -  _not available yet_
+[Subcommittee Print]((https://www.govinfo.gov/content/pkg/CHRG-117shrg29104931/pdf/CHRG-117shrg29104931.pdf))
 
 Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings -  _not available yet_
 
