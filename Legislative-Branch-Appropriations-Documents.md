@@ -67,9 +67,9 @@ Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/
 Part II: [Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings](https://www.congress.gov/117/chrg/CHRG-117shrg29104931/CHRG-117shrg29104931.pdf)
 
 ## Senate
-[Subcommittee Print]((https://www.govinfo.gov/content/pkg/CHRG-117shrg29104931/pdf/CHRG-117shrg29104931.pdf))
+Subcommittee Print - _not available_
 
-Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings -  _not available yet_
+[Record of the Fiscal Year 2021 Legislative Branch Appropriations Requests Hearings](https://www.govinfo.gov/content/pkg/CHRG-117shrg29104931/pdf/CHRG-117shrg29104931.pdf)
 
 ### Civil Society
 * Demand Progress Appropriations [Requests for FY 2021](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2021_Appropriations_Requests.pdf)
