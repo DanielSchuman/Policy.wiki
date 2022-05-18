@@ -1,4 +1,5 @@
 ## Recent news and resources on congressional unionization
+* [Issuance of Final Regulations Pursuant to the CAA](https://www.congress.gov/117/crec/2022/05/16/168/83/CREC-2022-05-16.pdf#page=34) for House staff (2022-05-16)
 * [OCWR Note](https://www.ocwr.gov/house-resolution-1096-notice/) on next steps to implement unionization in the House of Representatives. (2022-05)
 * [Demand Progress Statement upon passage of the House resolution permitting staff to unionize](https://firstbranchforecast.com/statement-on-vote-on-may-10-2022-to-allow-house-staff-to-unionize/) (2022-05-10)
 * [Congressional Workers Union Statement upon passage of the House resolution permitting staff to unionize](https://www.congressionalworkersunion.org/press-releases/congressional-workers-union-applauds-130-co-sponsors-of-house-resolution-to-extend-organizing-protections-to-house-staff-592a4-crjxf) (2022-05-10)
