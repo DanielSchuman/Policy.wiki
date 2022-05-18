@@ -52,7 +52,7 @@
 > No additional exclusions from coverage of any covered employees of section 220(e) offices because of (i) a conflict of interest or appearance of conflict of interest or (ii) Congress’ constitutional responsibilities are required; and
 > In accord with section 220(e)(2)(H) of the CAA, eight additional offices beyond those identified in the Board’s NPR perform ‘‘comparable functions’’ to those offices identified in section 220(e)(2).
 > The Board is adopting final regulations that effectuate these conclusions. 
-* [Notice of Issuance of Final Regulations Pursuant to the Congressional Accountability Act](https://www.congress.gov/117/crec/2022/05/16/168/83/CREC-2022-05-16.pdf#page=34) Congressional Record Page H5006 (May 16, 2022)
+* [Notice of Issuance of Final Regulations Pursuant to the Congressional Accountability Act](https://www.congress.gov/117/crec/2022/05/16/168/83/CREC-2022-05-16.pdf#page=34) H5006 (May 16, 2022)
 
 ## Implementation of a resolution to adopt regulations
 The Office of Compliance stated the following with respect to how the House or Senate, acting individually or jointly, may approve regulations adopted by the Office of Compliance.
