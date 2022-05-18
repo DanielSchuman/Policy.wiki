@@ -26,7 +26,7 @@
 * [Section 220(d)](https://www.law.cornell.edu/uscode/text/2/1351#d) of P.L. 104-1 concerns unionization for legislative support agency staff (i.e., not personal, committee, leadership, and some inside the House or Senate). 
 * [Section 220(e)](https://www.law.cornell.edu/uscode/text/2/1351#e) of P.L. 104-1 concerns unionization for congressional staff (i.e., personal, committee, leadership, and some support office staff)
 * The Concurrent resolution, [H. Con Res. 207](https://www.congress.gov/104/bills/hconres207/BILLS-104hconres207enr.pdf) (Sept. 28, 1996), adopting regulations of the Office of Compliance with respect to Section 220(d) staff).
-* There is no resolution to date that adopts regulations of the Office of Compliance with respect to Section 220(e) staff. However, as shown below, the Office of Compliance did go through a rulemaking process to recommend to Congress that the regulations that apply to section 220(d) staff can be applied to section 220(e) staff.
+* [H.Res 1096](https://www.congress.gov/bill/117th-congress/house-resolution/1096)adopts regulations of the Office of Congressional Workplace Rights with respect to Section 220(e) staff in the House of Representatives. No comparable resolution has been adopted in the Senate or concerning shared staff. As shown below, the Office of Compliance did go through a rulemaking process to recommend to Congress that the regulations that apply to section 220(d) staff can be applied to section 220(e) staff.
 * Here are the OOC's [Collective Bargaining and Unionization Final Regulations](https://www.ocwr.gov/sites/default/files/wp-content/uploads/2010/05/LM.pdf), adopted by the Board of Director and approved by Congress in 1996.
 
 ## Office of Compliance Rules of Procedure
@@ -52,6 +52,7 @@
 > No additional exclusions from coverage of any covered employees of section 220(e) offices because of (i) a conflict of interest or appearance of conflict of interest or (ii) Congress’ constitutional responsibilities are required; and
 > In accord with section 220(e)(2)(H) of the CAA, eight additional offices beyond those identified in the Board’s NPR perform ‘‘comparable functions’’ to those offices identified in section 220(e)(2).
 > The Board is adopting final regulations that effectuate these conclusions. 
+* [Notice of Issuance of Final Regulations Pursuant to the Congressional Accountability Act](https://www.congress.gov/117/crec/2022/05/16/168/83/CREC-2022-05-16.pdf#page=34) Congressional Record Page H5006 (May 16, 2022)
 
 ## Implementation of a resolution to adopt regulations
 The Office of Compliance stated the following with respect to how the House or Senate, acting individually or jointly, may approve regulations adopted by the Office of Compliance.
