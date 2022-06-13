@@ -19,11 +19,12 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 
 * Demand Progress Testimony - 
 1. For Senate Leg Branch Appropriations: [On creating a senate office of diversity and inclusion](https://s3.amazonaws.com/demandprogress/letters/Testimony_-_FY_2023_-_Senate_Legislative_Branch_Appropriations_Subcommittee_Request_on_Office_of_Diversity_and_Inclusion.pdf)
-2. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_OLC_Testimony_Senate_CJS_FY_2023.pdf) 
-3. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_House_CJS_FY_2023_on_OLC_Opinions.pdf)
-4. For House Legislative Branch Appropriations: [Joint Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2023.pdf)
-5. For House Legislative Branch Appropriations: [Creation of House Intern Resource Office](https://s3.amazonaws.com/demandprogress/testimony/Taylor_J._Swift_Testimony_-_Centralized_House_Intern_Resource_Office_-_FY23_Legislative_Branch_Appropriations_Subcommittee.pdf)
-6. For Senate Legislative Branch Appropriations: [Public and Congressional Access to Senate Legislation](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_S_Leg_Br_FY23_on_Senate_Bill_Availability.pdf)
+2. For Senate Legislative Branch Appropriations: [Public and Congressional Access to Senate Legislation](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_S_Leg_Br_FY23_on_Senate_Bill_Availability.pdf)
+3. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_OLC_Testimony_Senate_CJS_FY_2023.pdf) 
+4. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_House_CJS_FY_2023_on_OLC_Opinions.pdf)
+5. For House Legislative Branch Appropriations: [Joint Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2023.pdf)
+6. For House Legislative Branch Appropriations: [Creation of House Intern Resource Office](https://s3.amazonaws.com/demandprogress/testimony/Taylor_J._Swift_Testimony_-_Centralized_House_Intern_Resource_Office_-_FY23_Legislative_Branch_Appropriations_Subcommittee.pdf)
+
 
 
 * House Public Witness Hearing & Testimony  - No public witness testimony this year
@@ -51,7 +52,7 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 #### Supplemental(s)
 * 
 
-## Items Ordered in the 2022 Bill & Reports
+## Items Ordered in the 2023 Bill & Reports
 * Demand Progress Spreadsheet of Items Due - _not available yet_
 
 * Status of Items Due - _not available yet_
