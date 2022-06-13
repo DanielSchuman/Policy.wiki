@@ -1,5 +1,61 @@
 This page consolidates Legislative Branch appropriations documents for Fiscal Years 2013-2020, including budget requests, hearing records, introduced legislation, enacted legislation, bill reports, and more -- all in one place.
 
+# Fiscal Year 2023 — 117th Congress, Second Session
+## Requests & Deliberations
+### House
+Subcommittee Print - _not available yet_
+
+Part I: Justification of the Budget Estimates - _not available yet_
+
+Part II: [Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings](https://appropriations.house.gov/subcommittees/legislative-branch-117th-congress/congress_hearing)
+
+## Senate
+Subcommittee Print -  _not available yet_
+
+Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings - _not available yet_
+
+### Civil Society
+* [Demand Progress Appropriations Requests for FY 2023](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2023_Appropriations_Requests_FINAL.pdf)
+
+* Demand Progress Testimony - 
+1. For Senate Leg Branch Appropriations: [On creating a senate office of diversity and inclusion](https://s3.amazonaws.com/demandprogress/letters/Testimony_-_FY_2023_-_Senate_Legislative_Branch_Appropriations_Subcommittee_Request_on_Office_of_Diversity_and_Inclusion.pdf)
+2. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_OLC_Testimony_Senate_CJS_FY_2023.pdf) 
+3. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_House_CJS_FY_2023_on_OLC_Opinions.pdf)
+4. For House Legislative Branch Appropriations: [Joint Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2023.pdf)
+5. For House Legislative Branch Appropriations: [Creation of House Intern Resource Office](https://s3.amazonaws.com/demandprogress/testimony/Taylor_J._Swift_Testimony_-_Centralized_House_Intern_Resource_Office_-_FY23_Legislative_Branch_Appropriations_Subcommittee.pdf)
+6. For Senate Legislative Branch Appropriations: [Public and Congressional Access to Senate Legislation](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_S_Leg_Br_FY23_on_Senate_Bill_Availability.pdf)
+
+
+* House Public Witness Hearing & Testimony  - No public witness testimony this year
+
+* Senate Public Witness Testimony - No public witness testimony this year
+
+## Legislative Branch Appropriations Bill(s)
+#### Regular Appropriations
+* Introduced in the House, pre sub-committee markup - _not available yet_
+
+* Introduced in the Senate, pre sub-committee markup - _not available yet_
+
+* Enacted Law - _not available yet_
+
+#### Bill Reports
+* House Report - _not available yet_
+
+* Senate Report - _not available yet_
+
+* Joint Explanatory Statement - _not available yet_
+
+#### Continuing Resolution(s)
+* 
+
+#### Supplemental(s)
+* 
+
+## Items Ordered in the 2022 Bill & Reports
+* Demand Progress Spreadsheet of Items Due - _not available yet_
+
+* Status of Items Due - _not available yet_
+
 # Fiscal Year 2022 — 117th Congress, First Session
 ## Requests & Deliberations
 ### House
