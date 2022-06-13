@@ -7,7 +7,7 @@ Subcommittee Print - _not available yet_
 
 Part I: Justification of the Budget Estimates - _not available yet_
 
-Part II: [Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearings](https://appropriations.house.gov/subcommittees/legislative-branch-117th-congress/congress_hearing)
+Part II: [Record of the Fiscal Year 2023 Legislative Branch Appropriations Requests Hearings](https://appropriations.house.gov/subcommittees/legislative-branch-117th-congress/congress_hearing)
 
 ## Senate
 Subcommittee Print -  _not available yet_
