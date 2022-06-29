@@ -59,7 +59,7 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 * 
 
 ## Items Ordered in the 2023 Bill & Reports
-* [Items Included In FY 2023 House Leg. Branch Appropriations Report](https://docs.google.com/spreadsheets/d/1sjqrLQ_acbD-Uk1Os5Vgxjh1qfrMD_5P1i4jcV26ZeU/edit#gid=2029378488)
+* [Items Included In FY 2023 House Legislative Branch Appropriations Report](https://docs.google.com/spreadsheets/d/1sjqrLQ_acbD-Uk1Os5Vgxjh1qfrMD_5P1i4jcV26ZeU/edit#gid=2029378488)
 
 * [Demand Progress Proposals Included in FY 2023 Legislative Branch Appropriations Bills and Report](https://firstbranchforecast.com/2022/06/24/demand-progress-proposals-included-in-fy-2023-legislative-branch-appropriations-bills-and-report/)
 
