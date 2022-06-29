@@ -20,11 +20,17 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 * Demand Progress Testimony - 
 1. For Senate Leg Branch Appropriations: [On creating a senate office of diversity and inclusion](https://s3.amazonaws.com/demandprogress/letters/Testimony_-_FY_2023_-_Senate_Legislative_Branch_Appropriations_Subcommittee_Request_on_Office_of_Diversity_and_Inclusion.pdf)
 2. For Senate Legislative Branch Appropriations: [Public and Congressional Access to Senate Legislation](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_S_Leg_Br_FY23_on_Senate_Bill_Availability.pdf)
-3. For Senate CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_OLC_Testimony_Senate_CJS_FY_2023.pdf) 
-4. For House CJS Appropriations: [Transparency for OLC Opinions](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_House_CJS_FY_2023_on_OLC_Opinions.pdf)
-5. For House Legislative Branch Appropriations: [Joint Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2023.pdf)
-6. For House Legislative Branch Appropriations: [Creation of House Intern Resource Office](https://s3.amazonaws.com/demandprogress/testimony/Taylor_J._Swift_Testimony_-_Centralized_House_Intern_Resource_Office_-_FY23_Legislative_Branch_Appropriations_Subcommittee.pdf)
-
+3. For Senate Legislative Branch Appropriations: [Congressional Digital Service Task Force](https://s3.amazonaws.com/demandprogress/testimony/Alex_Prokop_Senate_Leg_Branch_Approps_FY23_on_Congressional_Digital_Service.pdf)
+4. For Senate Legislative Branch Appropriations: [Senate Online Repository for Bills, Resolutions, and Committee Documents](https://s3.amazonaws.com/demandprogress/testimony/Daniel_Schuman_S_Leg_Br_FY23_on_Senate_Bill_Availability.pdf)
+5. For Senate Legislative Branch Appropriations: [Public Records Appeals Process for Legislative Agencies Based on FOIA Advisory Committee Recommendations](https://s3.amazonaws.com/demandprogress/testimony/Access_to_legislative_branch_information_-_Thomas_Susman_Senate_Leg_Branch_Approps_FY_2023.pdf) 
+6. For House Legislative Branch Appropriations: [Public Records Appeals Process for Legislative Agencies Based on FOIA Advisory Committee Recommendations](https://s3.amazonaws.com/demandprogress/testimony/Susman_on_Access_to_Legislative_Br_Info_for_H_Leg_Br_Approps_FY23.pdf)
+7. For House Legislative Branch Appropriations: [Joint Congressional Staff Unionization](https://s3.amazonaws.com/demandprogress/testimony/Testimony_of_Daniel_Schuman_Policy_Director_Demand_Progress_Before_the_House_Appropriations_Subcommittee_on_the_Legislative_Branch_for_Fiscal_Year_2023.pdf)
+8. For House Legislative Branch Appropriations: [Creation of House Intern Resource Office](https://s3.amazonaws.com/demandprogress/testimony/Taylor_J._Swift_Testimony_-_Centralized_House_Intern_Resource_Office_-_FY23_Legislative_Branch_Appropriations_Subcommittee.pdf)
+9. For House Legislative Branch Appropriations: [GAO Oversight of the Intelligence Community](https://s3.amazonaws.com/demandprogress/testimony/McClanahan_on_GAO_Oversight_of_IC_H_Leg_Br_Approps_FY23.pdf)
+10. For House Legislative Branch Appropriations: [Congressional Digital Service Task Force](https://s3.amazonaws.com/demandprogress/testimony/Alex_Prokop_-_Congressional_Digital_Service_Task_Force_-_Hse_Legislative_Branch_Appropriations_FY_2023.pdf)
+11. For House Legislative Branch Appropriations: [Funding and Transparency Relating to the House Office of General Counsel](https://s3.amazonaws.com/demandprogress/testimony/Michael_Stern_on_BLAG_Transparency_Before_H_Leg_Branch_Approps_FY23.pdf)
+12. For House Legislative Branch Appropriations: [Statements of Disbursement Organization Unique Identifiers](https://s3.amazonaws.com/demandprogress/testimony/Willis_on_Including_Codes_with_Disbursements_Data_H_Leg_Branch_Approps_FY23.pdf)
+13. For House Legislative Branch Appropriations: [Closing Gaps in Legislative Branch Inspectors General Coverage and Coordination](https://www.pogo.org/testimony/2022/05/understanding-oversight-gaps-in-congress)
 
 
 * House Public Witness Hearing & Testimony  - No public witness testimony this year
@@ -33,14 +39,14 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
-* Introduced in the House, pre sub-committee markup - _not available yet_
+* [Introduced in the House, pre sub-committee markup](https://docs.house.gov/meetings/AP/AP24/20220615/114908/BILLS-117-SC-AP-FY2023-LegBranch-AppropsLBdraftbillFY2023-U1.pdf) + [press release](https://appropriations.house.gov/news/press-releases/appropriations-committee-releases-fiscal-year-2023-legislative-branch-funding)
 
 * Introduced in the Senate, pre sub-committee markup - _not available yet_
 
 * Enacted Law - _not available yet_
 
 #### Bill Reports
-* House Report - _not available yet_
+* [House Report](https://docs.house.gov/meetings/AP/AP00/20220622/114945/HMKP-117-AP00-20220622-SD006.pdf)
 
 * Senate Report - _not available yet_
 
@@ -53,7 +59,13 @@ Record of the Fiscal Year 2022 Legislative Branch Appropriations Requests Hearin
 * 
 
 ## Items Ordered in the 2023 Bill & Reports
-* Demand Progress Spreadsheet of Items Due - _not available yet_
+* [Items Included In FY 2023 House Leg. Branch Appropriations Report](https://docs.google.com/spreadsheets/d/1sjqrLQ_acbD-Uk1Os5Vgxjh1qfrMD_5P1i4jcV26ZeU/edit#gid=2029378488)
+
+* [Demand Progress Proposals Included in FY 2023 Legislative Branch Appropriations Bills and Report](https://firstbranchforecast.com/2022/06/24/demand-progress-proposals-included-in-fy-2023-legislative-branch-appropriations-bills-and-report/)
+
+* [First Reactions to the Draft FY 2023 House Legislative Branch Appropriations Subcommittee Bill](https://firstbranchforecast.com/2022/06/14/first-reactions-to-the-draft-fy-2023-house-legislative-branch-appropriations-subcommittee-bill/)
+
+* [Leg Branch Line Items FY 21-23](https://firstbranchforecast.com/2022/06/18/leg-branch-line-items-fy-21-23/)
 
 * Status of Items Due - _not available yet_
 
