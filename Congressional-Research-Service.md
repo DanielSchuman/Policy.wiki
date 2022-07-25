@@ -233,7 +233,7 @@ Here are some sample editions:
 ### 115th Congress
 
 * S. 1648, enacted as [P.L. 115-141, page 787](https://www.congress.gov/115/plaws/publ141/PLAW-115publ141.pdf#page=787) Consolidated Appropriations Act, 2018 (requires public access to many CRS reports)
-* [H.R. 2335](https://www.congress.gov/bill/115th-congress/house-bill/2335]: Equal Access to Congressional Research Service Reports Act of 2018
+* [H.R. 2335](https://www.congress.gov/bill/115th-congress/house-bill/2335): Equal Access to Congressional Research Service Reports Act of 2018
 * [H. Rept. 115-191, p. 21](https://www.govinfo.gov/content/pkg/CRPT-115hrpt199/pdf/CRPT-115hrpt199.pdf) accompanying Legislative Branch Appropriations, 2018, contains public access to CRS Reports language
 
 > Public Access to CRS Reports: The Committee directs the Library of Congress’s Congressional Research Service (CRS) to make available to the public, all non-confidential reports. The Committee has debated this issue for several years, and after considering debate and testimony from entities inside the legislative branch and beyond the Committee believes the publishing of CRS reports will not impede CRS’s core mission in any impactful way and is in keeping with the Committee’s priority of full transparency to the American people. Within 90 days of enactment of this act CRS is directed to submit a plan to its oversight committees detailing its recommendations for implementing this effort as well as any associated cost estimates. Where practicable, CRS is encouraged to consult with the Government Publishing Office (GPO) in developing their plan; the Committee believes GPO could be of assistance in this effort.
