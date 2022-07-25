@@ -230,6 +230,12 @@ Here are some sample editions:
 
 ## Legislation Requiring CRS Reports Be Made Publicly Available
 
+### 115th Congress
+
+* S. 1648, enacted as [P.L. 115-141, page 787](https://www.congress.gov/115/plaws/publ141/PLAW-115publ141.pdf#page=787) Consolidated Appropriations Act, 2018 (requires public access to many CRS reports)
+* [H.R. 2335](https://www.congress.gov/bill/115th-congress/house-bill/2335]: Equal Access to Congressional Research Service Reports Act of 2018
+
+
 ### 114th Congress
 
 * [H.R. 4702](https://www.congress.gov/bill/114th-congress/house-bill/4702): Equal Access to Congressional Research Service Reports Act of 2016
