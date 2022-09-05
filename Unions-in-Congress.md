@@ -3,24 +3,51 @@ This list is neither complete nor reliable. Just a starting point.
 # Unions in Congress
 
 ## Architect of the Capitol
+### AFSCME Council 26
+* Webpage: https://www.afscme.org/blog/filter/affiliates/dc-council-26
+* Focus: All wage grade and wage leader employees at AOC and Library grounds except masonry and general schedule employees
+* Last updated: 2022-09-05
+
 ### AFSCME Local 626
 * Webpage: [https://districtcouncil20.org/local-unions/local-626/](https://districtcouncil20.org/local-unions/local-626/)
 * Focus: Representing laborers, custodians, gardeners and other non-skilled workers in the House and Senate office buildings, the U.S. Capitol Building and the U.S. Botanic Garden
 * Last updated: 2020-10-11
 
+### Bricklayers Local 1
+* Webpage: https://baclocal1.org/
+* Focus: All stonemasons and helpers in the AOC Construction Division
+* Last updated: 2022-09-05
+
+### IBEW Local 21
+* Webpage: https://www.ibew21.org/
+* Focus: All employees with the House Building Electrical Shop
+* Last updated: 2022-09-05
+
+### IBEW Local 121
+* Webpage: https://www.ibew.org/4thdistrict/Home/localsdirectory/dc
+* Focus: All electricians in AOC Construction Division
+* Last updated: 2022-09-05
+
+
+
+
 ## U.S. Capitol Police
 ### Fraternal Order of Police 
 * Webpage: https://web.archive.org/web/20200403235612/https://www.uscp-fop.com/
-* Focus: Capitol Police
+* Focus: Capitol Police Officers
 * Last updated: 2020-10-11
 * See also DC FOP Lodge #1 https://www.dc-fop.org/
+
+### Teamsters Local 246
+* Webpage: 
+* Focus: All non-sworn employees
+* Last updated: 2022-09-05
 
 ## Capitol Tour Guides
 ### AFSCME, Local 658 council 26
 * Webpage: https://web.archive.org/web/20210208195031/https://www.districtcouncil20.org/local-unions/local-658/ (archived)
 * Focus: Capitol Tour Guides
 * Last updated: 2021-08
-
 
 ## Library of Congress
 ### AFSCME, Local 2910
@@ -56,6 +83,33 @@ This list is neither complete nor reliable. Just a starting point.
 * Focus:
 * Last updated:
 * Notes: district 14? https://www.afge.org/districts/district-14/district-staff--coordinators/
+
+## Senate Sergeant At Arms 
+### Teamsters Local 247 
+* Website: 
+* Focus: All facilities workers
+* Last updated: 2022-09-05
+
+### National Association of Broadcast Employees and Technicians (NABET)-Communication Workers of America (CWA) Local 31
+* Website: http://nabet31.org/
+* Focus: Technical, non-clerical employees of the U.S. Senate Recording Studio
+* Last updated: 2022-09-05
+
+### Teamsters Local 639
+* Website: https://www.teamsters639.com/
+* Focus: Facilities Workers at Capitol Facilities
+* Last updated: 2022-09-05
+
+## House Chief Administrative Office
+### NABET
+* Website: 
+* Focus: All non-clerical technical employees at the Office of Communications Media
+* Last updated: 2022-09-05
+
+### NABET
+* Website: 
+* Focus: All employees, House Office of Photography
+* Last updated: 2022-09-05
 
 # Unions in other legislatures/ parliaments
 
