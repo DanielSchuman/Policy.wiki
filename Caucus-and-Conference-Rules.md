@@ -6,7 +6,7 @@
 * House Republicans
   * 24 Proposed [Amendments to House Republican Conference Rules](https://mcusercontent.com/301a28247b80ab82279e92afb/files/bd2c8004-a7b4-dbdf-e0a2-b69c0f1466ec/Summary_of_118th_Conference_Amendments.01.pdf)
     * Ensuring open access to the House and Capitol Grounds [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
-    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee.[Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert)
+    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert)
     * [Amendment 3](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_3.pdf) (Palmer)
     * Ensure all Members of the Republican Conference are given an ability to participate in Conference meetings [Amendment 4](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_4.pdf) (Norman)
     * Allow certain staff in Conference meetings. [Amendment 5](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_5.pdf) (Perry)
