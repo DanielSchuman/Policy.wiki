@@ -1,4 +1,18 @@
 # Caucus and Conference Rules
+##118th Congress
+### Official documents
+* House Democrats
+* House Republicans
+* Senate Democrats
+* Senate Republicans
+
+### Modernization Recommendations
+* Lincoln Network: [Modernizing the People's House: Reform Proposals for the 118th Congress](https://lincolnpolicy.org/wp-content/uploads/2022/11/ModernizationRecsFinal-1.pdf)
+* Summary of [Amendments to House Republican Conference Rules](https://mcusercontent.com/301a28247b80ab82279e92afb/files/bd2c8004-a7b4-dbdf-e0a2-b69c0f1466ec/Summary_of_118th_Conference_Amendments.01.pdf)
+* Freedom Caucus: [What's Next: A Road Map for Incoming Republican Members of Congress](https://s3.amazonaws.com/demandprogress/documents/house-freedom-caucus-road-map-for-new-members-of-congress-118th.pdf)
+** Freedom Caucus Event: [House Republican Rules for the 118th Congress](https://www.c-span.org/video/?524220-1/house-republican-rules-118th-congress)
+* Demand Progress Education Fund: [Recommendations for Updating the House Democratic Caucus Rules: 118th Congress](https://s3.amazonaws.com/demandprogress/reports/Recommendations_for_Updating_the_House_Democratic_Caucus_Rules_118th_Congress.pdf)
+
 ## 117th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/DEM_CAUCUS_RULES_117TH_January_2021.pdf)
 * [House Republicans](https://www.gop.gov/conference-rules-of-the-117th-congress/)
