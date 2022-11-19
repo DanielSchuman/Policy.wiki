@@ -25,10 +25,10 @@
 * If the Speaker’s nominee for Rules Committee Chair is rejected by the Conference, the Republican Conference shall nominate and elect the Chair — [Amendment 18](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_18.pdf) (Perry)
 * The Republican Conference shall nominate and elect the Republican Members of the Committee on Rules — [Amendment 19](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_19.pdf) (Perry)
 * Ensure that business brought by Members of the Conference is considered in a timely manner without repeated Motions to Table — [Amendment 1 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_20.pdf) (Bishop)
-*  — [Amendment 1 ]() ()
-*  — [Amendment 1 ]() ()
-*  — [Amendment 1 ]() ()
-*  — [Amendment 1 ]() ()
+* Requires that any legislation scheduled for floor consideration be supported by a majority of the Republican Conference — [Amendment 21](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_21.pdf) (Perry)
+* Requires Conference rules to be considered and agreed upon by the whole Conference, prior to Leadership elections — [Amendment 22](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_22.pdf) (Cloud)
+*  — [Amendment 23](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_23.pdf) (Reschenthaler)
+* Establishes “Guidelines on Special Rules” to prioritize the reporting of all legislation under open or structured rules and require all amendments cosponsored by 10% of the Conference to be made in order by the Republican Members of the Rules Committee — [Amendment 24](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_24.pdf) (Roy)
 
 
 * Senate Democrats
