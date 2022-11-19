@@ -4,7 +4,7 @@
 * House Democrats
 
 * House Republicans
-  * 24 Proposed [Amendments to House Republican Conference Rules](https://mcusercontent.com/301a28247b80ab82279e92afb/files/bd2c8004-a7b4-dbdf-e0a2-b69c0f1466ec/Summary_of_118th_Conference_Amendments.01.pdf)
+  * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
     * Ensuring open access to the House and Capitol Grounds — [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
     * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert)
     * Prohibits a bill from being considered under suspension of the rules if the cost estimate exceeds $250 million — [Amendment 3](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_3.pdf) (Palmer)
