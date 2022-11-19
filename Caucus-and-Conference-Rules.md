@@ -39,7 +39,7 @@
 * Lincoln Network: [Modernizing the People's House: Reform Proposals for the 118th Congress](https://lincolnpolicy.org/wp-content/uploads/2022/11/ModernizationRecsFinal-1.pdf)
 * Freedom Caucus: [Rules Reform Proposals](https://s3.amazonaws.com/demandprogress/documents/hfc_rules_reforms_proposal_7.25.2022.pdf) (7/25/2022)
 * Freedom Caucus: [What's Next: A Road Map for Incoming Republican Members of Congress](https://s3.amazonaws.com/demandprogress/documents/house-freedom-caucus-road-map-for-new-members-of-congress-118th.pdf)
-** Freedom Caucus Event: [House Republican Rules for the 118th Congress](https://www.c-span.org/video/?524220-1/house-republican-rules-118th-congress)
+    * Freedom Caucus Event: [House Republican Rules for the 118th Congress](https://www.c-span.org/video/?524220-1/house-republican-rules-118th-congress)
 * Demand Progress Education Fund: [Recommendations for Updating the House Democratic Caucus Rules: 118th Congress](https://s3.amazonaws.com/demandprogress/reports/Recommendations_for_Updating_the_House_Democratic_Caucus_Rules_118th_Congress.pdf)
 
 ## 117th Congress
