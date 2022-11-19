@@ -6,7 +6,7 @@
 * House Republicans
   * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
     * Ensuring open access to the House and Capitol Grounds — [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
-    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert)
+    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert) -- reportedly adopted by voice vote
     * Prohibits a bill from being considered under suspension of the rules if the cost estimate exceeds $250 million — [Amendment 3](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_3.pdf) (Palmer)
     * Ensure all Members of the Republican Conference are given an ability to participate in Conference meetings — [Amendment 4](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_4.pdf) (Norman)
     * Allow certain staff in Conference meetings  — [Amendment 5](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_5.pdf) (Perry)
@@ -16,7 +16,7 @@
     * Create a privileged resolution to direct the scheduling of legislation for floor consideration from within the Conference  — [Amendment 9](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_9.pdf) (Bishop)
     * Establishes Guidelines on Appropriations in Conference rules  — [Amendment 10](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_10.pdf)
     * Significantly increase the number of Regional Representatives on Steering Committee by capping the size of regions to 7 Members — [Amendment 11 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_11.pdf) (Norman)
-    * Ensures that a Democrat minority does not get to choose the Speaker — [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner)
+    * Ensures that a Democrat minority does not get to choose the Speaker — [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner) -- reportedly adopted by voice vote
     * The Appropriations Subcommittee Chairs shall be approve by the Republican Conference — [Amendment 13](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_13.pdf) (Perry)
     * Requires any legislation scheduled under suspension of House Rules be noticed to the Conference at least 10 days prior to floor consideration — [Amendment 14](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_14.pdf) (Roy)
     * Establishes Guidelines on when legislation can be voted on by the full House and prioritizes legislation that eliminates or reduces spending and existing federal programs — [Amendment 15](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_15.pdf) (Norman)
