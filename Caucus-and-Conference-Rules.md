@@ -4,7 +4,7 @@
 * House Democrats
 
 * House Republicans
-* * 24 Proposed [Amendments to House Republican Conference Rules](https://mcusercontent.com/301a28247b80ab82279e92afb/files/bd2c8004-a7b4-dbdf-e0a2-b69c0f1466ec/Summary_of_118th_Conference_Amendments.01.pdf)
+    ** 24 Proposed [Amendments to House Republican Conference Rules](https://mcusercontent.com/301a28247b80ab82279e92afb/files/bd2c8004-a7b4-dbdf-e0a2-b69c0f1466ec/Summary_of_118th_Conference_Amendments.01.pdf)
 
 * Senate Democrats
 
