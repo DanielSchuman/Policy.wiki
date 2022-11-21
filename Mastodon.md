@@ -20,14 +20,14 @@
 * [Fediverse/Mastodon Public Officials and Offices](https://docs.google.com/spreadsheets/d/1gBj_7JpQl4SOnQ6wCU6fKJjmnqjiEJ2E74urPK6OqvI/edit?usp=sharing)
 * [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
 
-
 # Data About Mastodon
 * [Mastodon User Account Numbers](https://bitcoinhackers.org/@mastodonusercount), maintained by @mastodonusercount@bitcoinhackers.org
 
 # Additional Tools
 * [Build your own follow list](https://followlists.online/)
 
-
+# Apps for your mobile device?
+* For iPhone, I'm using [Toot](https://apps.apple.com/us/app/toot/id1229021451) and [Metatext](https://apps.apple.com/us/app/metatext/id1523996615). (I did not like Mastodon and Tootle as much.) 
 
 
 
