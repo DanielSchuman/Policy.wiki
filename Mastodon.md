@@ -8,9 +8,22 @@
 * [Crossposter](https://crossposter.masto.donte.com.br/) -- lets you tweet on Twitter what you post on Mastodon. I don't recommend folks use this tool.
 
 # Lists of People on Twitter by Interest, Recommendation, or Verification
+* [Walt Shaub's List of Notables on Mastodon](https://docs.google.com/spreadsheets/d/1rNfUosPSiMwRbUAbnI3h-7D9grP6ULgS/edit)
 * [Political Scientists on Mastodon](https://brentonpeterson.github.io/Mastodon-PoliScientists/), managed by Brenton Peterson
 * [Journalists on Mastodon](https://docs.google.com/spreadsheets/d/13No4yxY-oFrN8PigC2jBWXreFCHWwVRTftwP6HcREtA/edit?usp=sharing), maintained by @tchambers@indieweb.social 
 * [National Security experts on Mastodon](https://docs.google.com/spreadsheets/d/1260uZHvJzZCVjTvhgYc4PgF8BmsyhmHmlbo7aj-zJBA/edit?usp=sharing)
+* [Tech Policy/ Defense People on Mastodon](https://docs.google.com/spreadsheets/d/1iAMJN3X6WHTmvkKxSVRYl8UAD_dxbIuDAjJ_q0VzNIg/edit?usp=sharing)
+* [Lawyers and Academics on Mastodon](https://docs.google.com/spreadsheets/d/1nE8WxgwTFCuVeFA8ZfOW0qonJTSnI_d6EBSJ4E9JqtI/edit)
+* [Immigration Experts on Mastodon](https://docs.google.com/spreadsheets/d/14cRj3a9ZfF7QLi0dA6m76xkJJrwZLC7Q/edit?usp=sharing&ouid=112550960798401599397&rtpof=true&sd=true)
+* [Members of Congress on Mastodon](https://docs.google.com/spreadsheets/d/1nE8WxgwTFCuVeFA8ZfOW0qonJTSnI_d6EBSJ4E9JqtI/edit?usp=sharing), confirmed by Daniel Schuman @danielschuman@mastodon.social
+* [Fediverse/Mastodon Public Officials and Offices](https://docs.google.com/spreadsheets/d/1gBj_7JpQl4SOnQ6wCU6fKJjmnqjiEJ2E74urPK6OqvI/edit?usp=sharing)
+
+
+# Data About Mastodon
+* [Mastodon User Account Numbers](https://bitcoinhackers.org/@mastodonusercount), maintained by @mastodonusercount@bitcoinhackers.org
+
+# Additional Tools
+* [Build your own follow list](https://followlists.online/)
 
 
 
