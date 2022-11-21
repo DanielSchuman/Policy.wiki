@@ -18,6 +18,7 @@
 * [Immigration Experts on Mastodon](https://docs.google.com/spreadsheets/d/14cRj3a9ZfF7QLi0dA6m76xkJJrwZLC7Q/edit?usp=sharing&ouid=112550960798401599397&rtpof=true&sd=true)
 * [Members of Congress on Mastodon](https://docs.google.com/spreadsheets/d/1egupogzhZgPgcM1NcIxBC4iW2xgvs1qJPAG568YaCuY/edit?usp=sharing), confirmed by Daniel Schuman @danielschuman@mastodon.social
 * [Fediverse/Mastodon Public Officials and Offices](https://docs.google.com/spreadsheets/d/1gBj_7JpQl4SOnQ6wCU6fKJjmnqjiEJ2E74urPK6OqvI/edit?usp=sharing)
+* [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
 
 
 # Data About Mastodon
