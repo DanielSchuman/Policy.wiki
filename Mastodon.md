@@ -22,7 +22,7 @@
 
 # Mastodon communities
 * [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
-* [A community for Public Interest Tech folks, Civic Tech people, Govpunks, and other civillian government folks(https://www.publicinterest.town/)
+* [A community for Public Interest Tech folks, Civic Tech people, Govpunks, and other civillian government folks](https://www.publicinterest.town/)
 * [A home for working and retired journalists, academics focused on the media, and others who are clearly journalism-related professionals](https://journa.host/) 
 
 # Data About Mastodon
