@@ -20,6 +20,11 @@
 * [Fediverse/Mastodon Public Officials and Offices](https://docs.google.com/spreadsheets/d/1gBj_7JpQl4SOnQ6wCU6fKJjmnqjiEJ2E74urPK6OqvI/edit?usp=sharing)
 * [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
 
+# Mastodon communities
+* [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
+* [A community for Public Interest Tech folks, Civic Tech people, Govpunks, and other civillian government folks(https://www.publicinterest.town/)
+* [A home for working and retired journalists, academics focused on the media, and others who are clearly journalism-related professionals](https://journa.host/) 
+
 # Data About Mastodon
 * [Mastodon User Account Numbers](https://bitcoinhackers.org/@mastodonusercount), maintained by @mastodonusercount@bitcoinhackers.org
 
