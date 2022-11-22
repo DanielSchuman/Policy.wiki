@@ -5,6 +5,7 @@
 
 # Tools for Leaving Twitter
 * [Debirdify](https://debirdify.pruvisto.org/) -- provides a downloadable list of people that you follow on Twitter who indicated they have an account on Mastodon in a format that you can upload to Mastodon to repopulate your follow list
+* [Fedifinder](https://fedifinder.glitch.me/) -- extract the fediverse handles of your Twitter followings or list members and import them on Mastodon to follow them all at once
 * [Semiphemeral](https://semiphemeral.com/dashboard) -- deletes your DMs on Twitter (and, if you want, your tweets too)
 * [Crossposter](https://crossposter.masto.donte.com.br/) -- lets you tweet on Twitter what you post on Mastodon. I don't recommend folks use this tool.
 
