@@ -31,6 +31,9 @@
 
 # Additional Tools
 * [Build your own follow list](https://followlists.online/)
+* [How to automatically see content hidden by content warnings](https://mastodon.social/@danielschuman/109310728640704626)
+* [How to use Mastodon's edit feature](https://mastodon.social/@danielschuman/109298807246637475)
+* [How to set up two-factor authentication on your Mastodon account](https://mastodon.social/@danielschuman/109297340629876059)
 
 # Apps for your mobile device?
 * For iPhone, I'm using [Toot](https://apps.apple.com/us/app/toot/id1229021451) and [Metatext](https://apps.apple.com/us/app/metatext/id1523996615). (I did not like Mastodon and Tootle as much.) 
