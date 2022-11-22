@@ -9,7 +9,7 @@
 * [Semiphemeral](https://semiphemeral.com/dashboard) -- deletes your DMs on Twitter (and, if you want, your tweets too)
 * [Crossposter](https://crossposter.masto.donte.com.br/) -- lets you tweet on Twitter what you post on Mastodon. I don't recommend folks use this tool.
 
-# Lists of People on Twitter by Interest, Recommendation, or Verification
+# Lists of People on Mastodon by Interest, Recommendation, or Verification
 * [Walt Shaub's List of Notables on Mastodon](https://docs.google.com/spreadsheets/d/1rNfUosPSiMwRbUAbnI3h-7D9grP6ULgS/edit)
 * [Political Scientists on Mastodon](https://brentonpeterson.github.io/Mastodon-PoliScientists/), managed by Brenton Peterson
 * [Journalists on Mastodon](https://docs.google.com/spreadsheets/d/13No4yxY-oFrN8PigC2jBWXreFCHWwVRTftwP6HcREtA/edit?usp=sharing), maintained by @tchambers@indieweb.social 
@@ -34,7 +34,3 @@
 
 # Apps for your mobile device?
 * For iPhone, I'm using [Toot](https://apps.apple.com/us/app/toot/id1229021451) and [Metatext](https://apps.apple.com/us/app/metatext/id1523996615). (I did not like Mastodon and Tootle as much.) 
-
-
-
-
