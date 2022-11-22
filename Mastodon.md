@@ -20,17 +20,20 @@
 * [Members of Congress on Mastodon](https://docs.google.com/spreadsheets/d/1egupogzhZgPgcM1NcIxBC4iW2xgvs1qJPAG568YaCuY/edit?usp=sharing), confirmed by Daniel Schuman @danielschuman@mastodon.social
 * [Fediverse/Mastodon Public Officials and Offices](https://docs.google.com/spreadsheets/d/1gBj_7JpQl4SOnQ6wCU6fKJjmnqjiEJ2E74urPK6OqvI/edit?usp=sharing)
 * [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
+* [Civic Tech Users in the Fediverse](https://civictech.club/)
 
 # Mastodon communities
 * [Academics on Mastodon: A list of lists!](https://github.com/nathanlesage/academics-on-mastodon) + a list a servers build around particular communities
 * [A community for Public Interest Tech folks, Civic Tech people, Govpunks, and other civillian government folks](https://www.publicinterest.town/)
 * [A home for working and retired journalists, academics focused on the media, and others who are clearly journalism-related professionals](https://journa.host/) 
+* [All the Mastodon servers](https://joinmastodon.org/servers)
 
 # Data About Mastodon
 * [Mastodon User Account Numbers](https://bitcoinhackers.org/@mastodonusercount), maintained by @mastodonusercount@bitcoinhackers.org
 
 # Additional Tools
 * [Build your own follow list](https://followlists.online/)
+* [How to migrate a mastodon account](https://codingitwrong.com/2022/10/10/migrating-a-mastodon-account.html)
 * [How to automatically see content hidden by content warnings](https://mastodon.social/@danielschuman/109310728640704626)
 * [How to use Mastodon's edit feature](https://mastodon.social/@danielschuman/109298807246637475)
 * [How to set up two-factor authentication on your Mastodon account](https://mastodon.social/@danielschuman/109297340629876059)
