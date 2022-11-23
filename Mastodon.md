@@ -33,6 +33,7 @@
 
 # Additional Tools
 * [Build your own follow list](https://followlists.online/)
+* [How to filter someone's Mastodon timeline by whether it contains a specific tag](https://chaos.social/@foosel/109392901526954762)
 * [How to migrate a mastodon account](https://codingitwrong.com/2022/10/10/migrating-a-mastodon-account.html)
 * [How to automatically see content hidden by content warnings](https://mastodon.social/@danielschuman/109310728640704626)
 * [How to use Mastodon's edit feature](https://mastodon.social/@danielschuman/109298807246637475)
