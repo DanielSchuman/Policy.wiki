@@ -2,6 +2,7 @@
 * "[A Guide to Diving In](https://medium.com/whither-news/on-joining-mastodon-d539eed5e41a)," by Jeff Jarvis
 * "[10 Quick Mastodon Tips](https://axbom.com/mastodon-tips/)," by Per Axbom
 * [Fedi.Tips: An Unofficial Guide to Mastodon and the Fediverse](https://fedi.tips/)
+* [Noëlle Anthony's Guide to Mastodon](https://github.com/joyeusenoelle/GuideToMastodon)
 
 # Tools for Leaving Twitter
 * [Debirdify](https://debirdify.pruvisto.org/) -- provides a downloadable list of people that you follow on Twitter who indicated they have an account on Mastodon in a format that you can upload to Mastodon to repopulate your follow list
