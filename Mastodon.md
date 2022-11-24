@@ -8,6 +8,7 @@
 * [Fedifinder](https://fedifinder.glitch.me/) -- extract the fediverse handles of your Twitter followings or list members and import them on Mastodon to follow them all at once
 * [Semiphemeral](https://semiphemeral.com/dashboard) -- deletes your DMs on Twitter (and, if you want, your tweets too)
 * [Crossposter](https://crossposter.masto.donte.com.br/) -- lets you tweet on Twitter what you post on Mastodon. I don't recommend folks use this tool.
+* [Mastofind.me](https://mastofind.me/) -- let's you properly link to your profile no matter what sever you or the person clicking the link are using. 
 
 # Lists of People on Mastodon by Interest, Recommendation, or Verification
 * [Walt Shaub's List of Notables on Mastodon](https://docs.google.com/spreadsheets/d/1rNfUosPSiMwRbUAbnI3h-7D9grP6ULgS/edit)
