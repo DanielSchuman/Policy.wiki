@@ -1,7 +1,8 @@
 # How to Use Mastodon
 * "[A Guide to Diving In](https://medium.com/whither-news/on-joining-mastodon-d539eed5e41a)," by Jeff Jarvis
 * "[10 Quick Mastodon Tips](https://axbom.com/mastodon-tips/)," by Per Axbom
-* [Fedi.Tips: An Unofficial Guide to Mastodon and the Fediverse](https://fedi.tips/)
+* [A guide for newbies](https://docs.google.com/file/d/1D3VmoLQWB7D-XF6dEXstJuAgo66Nk9Pq/edit?filetype=msword)
+* [Fedi.Tips: An Unofficial Guide to Mastodon and the Fediverse](https://fedi.tips/) -- @robert@mstdn.ca
 * [Noëlle Anthony's Guide to Mastodon](https://github.com/joyeusenoelle/GuideToMastodon)
 
 # Tools for Leaving Twitter
