@@ -4,27 +4,29 @@
 * House Democrats
   * 11 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf). The following is our interpretation
 
-    * Amendment 1.  Using ranked choice voting for contested caucus elections. (Beyer)
+    * Amendment 1.  Using ranked choice voting for contested caucus elections. (Beyer) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 2. Allows the caucus to vote by 2/3s of its members to waive the requirement that the Caucus vote by secret ballot to approve or disapprove the [Steering and Policy Committee chosen] nominee to chair a standing committee (Eshoo)
+    * Amendment 2. Allows the caucus to vote by 2/3s of its members to waive the requirement that the Caucus vote by secret ballot to approve or disapprove the [Steering and Policy Committee chosen] nominee to chair a standing committee (Eshoo) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 3. Requires a secret standing committee chair retention election whereby a chair who wishes to serve more than 6 years needs an affirmative vote from a majority of the caucus. (Foster)
+    * Amendment 3. Requires a secret standing committee chair retention election whereby a chair who wishes to serve more than 6 years needs an affirmative vote from a majority of the caucus. (Foster) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 4. Democratic Leader nominates the chair of the DCCC by Feb 15; caucus votes on that nomination (and any others made by 5 caucus members) by March 1. (Current rule doesn’t have the leader make a recommendation.) (DelBene, Schneider, Pocan)
+    * Amendment 4. Democratic Leader nominates the chair of the DCCC by Feb 15; caucus votes on that nomination (and any others made by 5 caucus members) by March 1. (Current rule doesn’t have the leader make a recommendation.) (DelBene, Schneider, Pocan) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 5. Creates the position of Chair of the Democratic Policy and Communications Committee. (Cicilline)
+    * Amendment 5. Creates the position of Chair of the Democratic Policy and Communications Committee. (Cicilline) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 6. Creates another party position akin to the regional reps, the Battleground Leadership Representative, elected by a majority vote of “Battleground Members.” (Lee)
+    * Amendment 6. Creates another party position akin to the regional reps, the Battleground Leadership Representative, elected by a majority vote of “Battleground Members.” (Lee) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 7. Allows members who temporarily serve on a committee to gain seniority over other members who also have temporarily served on the committee. (Kelly)
+    * Amendment 7. Allows members who temporarily serve on a committee to gain seniority over other members who also have temporarily served on the committee. (Kelly) -- Dem Committee on Caucus Procedures made [tabled amendment](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 8. I don’t understand this amendment. I think it allows a member whose bid, made in order of seniority, to serve as a subcommittee chair was rejected by the committee to stand for another election before the committee for that position, this time against everyone who has declared themselves interested in the subcommittee chair spot. (Sherman)
+    * Amendment 8. I don’t understand this amendment. I think it allows a member whose bid, made in order of seniority, to serve as a subcommittee chair was rejected by the committee to stand for another election before the committee for that position, this time against everyone who has declared themselves interested in the subcommittee chair spot. (Sherman) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 9. Significantly increases rank-and-file influence on the currently-leadership dominated Steering and Policy Committee by increasing the numbers of regional representatives and reducing the number of members who get to serve on the committee by virtue of their office. Specifically, it would allow for two representatives from each region instead of one, reduce the number of members appointed by the Speaker to 5 from 15, and eliminate the ex officio appointments of the senior chief deputy whip, all chief deputy whips, a member of the freshman class, and committee chairs. (Case)
+    * Amendment 9. Significantly increases rank-and-file influence on the currently-leadership dominated Steering and Policy Committee by increasing the numbers of regional representatives and reducing the number of members who get to serve on the committee by virtue of their office. Specifically, it would allow for two representatives from each region instead of one, reduce the number of members appointed by the Speaker to 5 from 15, and eliminate the ex officio appointments of the senior chief deputy whip, all chief deputy whips, a member of the freshman class, and committee chairs. (Case) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 10. Improves the ability of rank-and-file to get legislation considered in committees and on the floor. Requires committee chairs to markup any bill co-sponsored by both a majority of the Democratic Caucus and a majority of Democratic members of the committee of jurisdiction. Also requires Democratic Leadership to bring to the floor any bill cosponsored by two-thirds of the Democratic Caucus. (Larson)
+    * Amendment 10. Improves the ability of rank-and-file to get legislation considered in committees and on the floor. Requires committee chairs to markup any bill co-sponsored by both a majority of the Democratic Caucus and a majority of Democratic members of the committee of jurisdiction. Also requires Democratic Leadership to bring to the floor any bill cosponsored by two-thirds of the Democratic Caucus. (Larson) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
-    * Amendment 11. Directs the Caucus to provide technical support for Members to participate in hybrid/remote caucus proceedings and also to ensure that the meetings are secure. (Jackson Lee)
+    * Amendment 11. Directs the Caucus to provide technical support for Members to participate in hybrid/remote caucus proceedings and also to ensure that the meetings are secure. (Jackson Lee) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
+
+    * Amendment 12. DPCC Structure Amendment (Jackson Lee) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
 * House Republicans
   * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
