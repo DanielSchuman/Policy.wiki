@@ -8,6 +8,8 @@
 ## Civil Society Proposals
 ### 118th Congress
 * **Bipartisan Recommendations to Reform the House Rules** Jointly issued by Demand Progress and the Lincoln Network ([November 2022](https://s3.amazonaws.com/demandprogress/reports/Bipartisan_House_Rules_Recommendations_118th_Congress.pdf))
+* **Modernizing the People’s House: Reform Proposals for the New Congress** Issued by the Lincoln Network ([November 2020](https://lincolnpolicy.org/wp-content/uploads/2022/11/ModernizationRecsFinal-1.pdf))
+
 ### 117th Congress
 * **Legislative Language Proposals for the 117th Congress House Rules** Prepared by Daniel Schuman and Taylor J. Swift, Demand Progress ([2020](https://s3.amazonaws.com/demandprogress/letters/Ideas_for_Updating_the_House_Democratic_Caucus_Rules__117th_Congress.pdf))
 * **Bipartisan Coalition Letter** Urging Congress to Include Inherent Contempt Fines Provision in House Rules Package ([2020-10-22](https://goodgovernmentnow.org/2020/10/22/bipartisan-coalition-letter-urging-congress-to-include-inherent-contempt-fines-in-house-rules-package/))
