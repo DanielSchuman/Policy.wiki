@@ -12,7 +12,8 @@
 * [Semiphemeral](https://semiphemeral.com/dashboard) -- deletes your DMs on Twitter (and, if you want, your tweets too)
 * [Crossposter](https://crossposter.masto.donte.com.br/) -- lets you tweet on Twitter what you post on Mastodon. I don't recommend folks use this tool.
 * [Mastofind.me](https://mastofind.me/) -- let's you properly link to your profile no matter what sever you or the person clicking the link are using.
-* [A chrome bookmarklet/extension that makes it easier to follow users on other Mastodon instances](https://gist.github.com/bramus/d8bce55dab1881cde18aa2169c66ac33). More [info](https://front-end.social/@bramus/109382713177862052). A Firefox extension is coming soon.
+* [A chrome or firefox bookmarklet/extension that makes it easier to follow users on other Mastodon instances](https://github.com/bramus/mastodon-profile-redirect/). More [info](https://front-end.social/@bramus/109382713177862052). 
+* [How to save your twitter threads with context as PDFs](https://social.perma.cc/)
 
 # Lists of People on Mastodon by Interest, Recommendation, or Verification
 * [Walt Shaub's List of Notables on Mastodon](https://docs.google.com/spreadsheets/d/1rNfUosPSiMwRbUAbnI3h-7D9grP6ULgS/edit)
