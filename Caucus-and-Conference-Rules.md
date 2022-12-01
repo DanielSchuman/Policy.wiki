@@ -21,7 +21,7 @@
 
 
     * **Amendment 5**. Creates the position of Chair of the Democratic Policy and Communications Committee. (Cicilline) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_: [amendment approved](https://twitter.com/lindsemcpherson/status/1598333141294391299)
 
 
     * **Amendment 6**. Creates another party position akin to the regional reps, the Battleground Leadership Representative, elected by a majority vote of “Battleground Members.” (Lee) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
