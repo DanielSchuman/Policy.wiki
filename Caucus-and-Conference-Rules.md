@@ -2,7 +2,7 @@
 ## 118th Congress
 ### Official documents
 * House Democrats
-  * 11 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf). The following is our interpretation
+  * 12 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf) (we only have text of first 11). The following is our interpretation
 
     * Amendment 1.  Using ranked choice voting for contested caucus elections. (Beyer) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
 
