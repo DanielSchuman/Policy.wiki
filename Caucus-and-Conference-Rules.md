@@ -54,13 +54,13 @@
 * House Republicans
   * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
     * Ensuring open access to the House and Capitol Grounds — [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_: [adopted by voice vote](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
 
-    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert) -- reportedly adopted by voice vote
-      * _**Amendment Disposition**_:
+    * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert) 
+      * _**Amendment Disposition**_: [adopted by voice vote](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
 
     * Prohibits a bill from being considered under suspension of the rules if the cost estimate exceeds $250 million — [Amendment 3](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_3.pdf) (Palmer)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_:[adopted by voice vote](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
 
     * Ensure all Members of the Republican Conference are given an ability to participate in Conference meetings — [Amendment 4](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_4.pdf) (Norman)
       * _**Amendment Disposition**_:
@@ -83,11 +83,11 @@
     * Establishes Guidelines on Appropriations in Conference rules  — [Amendment 10](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_10.pdf)
       * _**Amendment Disposition**_:
 
-    * Significantly increase the number of Regional Representatives on Steering Committee by capping the size of regions to 7 Members — [Amendment 11 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_11.pdf) (Norman) Disposition: [amendment failed](https://twitter.com/Olivia_Beavers/status/1598067781374980096)
-      * _**Amendment Disposition**_:
+    * Significantly increase the number of Regional Representatives on Steering Committee by capping the size of regions to 7 Members (and number of regions from 13 to 19) — [Amendment 11 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_11.pdf) (Norman) 
+      * _**Amendment Disposition**_: [amendment passed](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
 
-    * Ensures that a Democrat minority does not get to choose the Speaker — [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner) -- reportedly adopted by voice vote
-      * _**Amendment Disposition**_:
+    * Ensures that a Democrat minority does not get to choose the Speaker (i.e., motion to vacate the chair can be made only by the R conference)— [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner)
+      * _**Amendment Disposition**_: [adopted](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
 
     * The Appropriations Subcommittee Chairs shall be approve by the Republican Conference — [Amendment 13](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_13.pdf) (Perry)
       * _**Amendment Disposition**_:
