@@ -54,29 +54,77 @@
 * House Republicans
   * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
     * Ensuring open access to the House and Capitol Grounds — [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
+      * _**Amendment Disposition**_:
+
     * No Steering Committee Member, except Elected Leadership, shall serve on the NRCC Executive Committee — [Amendment 2](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_2.pdf) (Boebert) -- reportedly adopted by voice vote
+      * _**Amendment Disposition**_:
+
     * Prohibits a bill from being considered under suspension of the rules if the cost estimate exceeds $250 million — [Amendment 3](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_3.pdf) (Palmer)
+      * _**Amendment Disposition**_:
+
     * Ensure all Members of the Republican Conference are given an ability to participate in Conference meetings — [Amendment 4](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_4.pdf) (Norman)
+      * _**Amendment Disposition**_:
+
     * Allow certain staff in Conference meetings  — [Amendment 5](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_5.pdf) (Perry)
+      * _**Amendment Disposition**_:
+
     * Requiring authorizing committees to review unauthorized agencies and programs and forbidding the waiving of points of order against unauthorized appropriations after one year  — [Amendment 6](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_6.pdf) (McClintock Amdt. 1)
-    * Prohibiting earmarks and consideration of legislation containing earmarks  — [Amendment 7](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_7.pdf) (McClintock Amdt. 2) Disposition: [amendment failed](https://twitter.com/Olivia_Beavers/status/1598051376286027776) [58-158-1](https://twitter.com/Olivia_Beavers/status/1598051751521026050)
+      * _**Amendment Disposition**_:
+
+    * Prohibiting earmarks and consideration of legislation containing earmarks  — [Amendment 7](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_7.pdf) (McClintock Amdt. 2)
+      * _**Amendment Disposition**_: [amendment failed](https://twitter.com/Olivia_Beavers/status/1598051376286027776) [58-158-1](https://twitter.com/Olivia_Beavers/status/1598051751521026050)
+
     * Allows the Members of each Committee to elect their own Chair  — [Amendment 8](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_8.pdf) (Perry)
+      * _**Amendment Disposition**_:
+
     * Create a privileged resolution to direct the scheduling of legislation for floor consideration from within the Conference  — [Amendment 9](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_9.pdf) (Bishop)
+      * _**Amendment Disposition**_:
+
     * Establishes Guidelines on Appropriations in Conference rules  — [Amendment 10](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_10.pdf)
+      * _**Amendment Disposition**_:
+
     * Significantly increase the number of Regional Representatives on Steering Committee by capping the size of regions to 7 Members — [Amendment 11 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_11.pdf) (Norman) Disposition: [amendment failed](https://twitter.com/Olivia_Beavers/status/1598067781374980096)
+      * _**Amendment Disposition**_:
+
     * Ensures that a Democrat minority does not get to choose the Speaker — [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner) -- reportedly adopted by voice vote
+      * _**Amendment Disposition**_:
+
     * The Appropriations Subcommittee Chairs shall be approve by the Republican Conference — [Amendment 13](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_13.pdf) (Perry)
-    * Requires any legislation scheduled under suspension of House Rules be noticed to the Conference at least 10 days prior to floor consideration — [Amendment 14](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_14.pdf) (Roy)
+      * _**Amendment Disposition**_:
+
+    * Requires any legislation scheduled under suspension of House Rules be noticed to the Conference at least 10 days prior to floor consideration — [Amendment 14](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_14.pdf) (Roy). Provision was [revised to 5 days](https://republicans-rules.house.gov/sites/republicans.rules.house.gov/files/118-1/118th%20Proposed%20Rules/REVISED/Roy%2014%20Amendment%20Proposal.pdf).
+      * _**Amendment Disposition**_: [Adopted by voice vote](https://punchbowl.news/archive/12122-punchbowl-news-am/)
+
     * Establishes Guidelines on when legislation can be voted on by the full House and prioritizes legislation that eliminates or reduces spending and existing federal programs — [Amendment 15](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_15.pdf) (Norman)
+      * _**Amendment Disposition**_:
+
     * The amendment would amend Rule 29 to require that any waiver of Rule 29, Guidelines on Suspension of House Rules, be shared with the Conference and would prohibits a waiver unless the legislation is fully offset and accompanied by a cost estimate — [Amendment 16](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_16.pdf) (Biggs)
+      * _**Amendment Disposition**_:
+
     * Reform the Steering Committee to increase the number Regional Representatives, cut others from the body, and relieve it of the responsibility to recommend committee chairs — [Amendment 17](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_17.pdf) (Perry)
+      * _**Amendment Disposition**_:
+
     * If the Speaker’s nominee for Rules Committee Chair is rejected by the Conference, the Republican Conference shall nominate and elect the Chair — [Amendment 18](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_18.pdf) (Perry)
+      * _**Amendment Disposition**_:
+
     * The Republican Conference shall nominate and elect the Republican Members of the Committee on Rules — [Amendment 19](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_19.pdf) (Perry)
+      * _**Amendment Disposition**_:
+
     * Ensure that business brought by Members of the Conference is considered in a timely manner without repeated Motions to Table — [Amendment 1 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_20.pdf) (Bishop)
+      * _**Amendment Disposition**_:[Adopted by voice vote](https://punchbowl.news/archive/12122-punchbowl-news-am/)
+
     * Requires that any legislation scheduled for floor consideration be supported by a majority of the Republican Conference — [Amendment 21](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_21.pdf) (Perry)
+      * _**Amendment Disposition**_:[Adopted by voice vote](https://punchbowl.news/archive/12122-punchbowl-news-am/)
+
     * Requires Conference rules to be considered and agreed upon by the whole Conference, prior to Leadership elections — [Amendment 22](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_22.pdf) (Cloud)
+      * _**Amendment Disposition**_:
+
     * States that it is the policy of the House Republican Conference that if a member of the conference submits an amendment to the Rules Committee that is made in order under the rule, that member shall support final passage of the underlying measure — [Amendment 23](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_23.pdf) (Reschenthaler)
-    * Establishes “Guidelines on Special Rules” to prioritize the reporting of all legislation under open or structured rules and require all amendments cosponsored by 10% of the Conference to be made in order by the Republican Members of the Rules Committee — [Amendment 24](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_24.pdf) (Roy)
+      * _**Amendment Disposition**_:
+
+    * Establishes “Guidelines on Special Rules” to prioritize the reporting of all legislation under open or structured rules and require all amendments cosponsored by 10% of the Conference to be made in order by the Republican Members of the Rules Committee — [Amendment 24](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_24.pdf) (Roy). [Substantially revised](https://punchbowl.news/roy-24-amendment-proposal/) (per Punchbowl) to "require the Rules Committee to consider amendments that have the support of 20% of the conference."
+      * _**Amendment Disposition**_:[Passed by voice vote](https://punchbowl.news/archive/12122-punchbowl-news-am/)
+
 
 
 * Senate Democrats
