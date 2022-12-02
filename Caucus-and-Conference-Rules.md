@@ -84,7 +84,7 @@
       * _**Amendment Disposition**_:
 
     * Significantly increase the number of Regional Representatives on Steering Committee by capping the size of regions to 7 Members (and number of regions from 13 to 19) — [Amendment 11 ](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_11.pdf) (Norman) 
-      * _**Amendment Disposition**_: [amendment passed](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
+      * _**Amendment Disposition**_: I believe this failed
 
     * Ensures that a Democrat minority does not get to choose the Speaker (i.e., motion to vacate the chair can be made only by the R conference)— [Amendment 12](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_12.pdf) (Turner)
       * _**Amendment Disposition**_: [adopted](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
