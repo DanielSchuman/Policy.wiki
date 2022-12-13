@@ -5,7 +5,7 @@
   * 12 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf) (we only have text of first 11). The following is our interpretation
 
     * **Amendment 1**.  Using ranked choice voting for contested caucus elections. (Beyer) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_: [amendment failed](https://twitter.com/nicholaswu12/status/1602718217763524609?s=20&t=-_AmN6g1Iw23esEFy4osPQ)
 
 
     * **Amendment 2**. Allows the caucus to vote by 2/3s of its members to waive the requirement that the Caucus vote by secret ballot to approve or disapprove the [Steering and Policy Committee chosen] nominee to chair a standing committee (Eshoo) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
@@ -41,7 +41,7 @@
 
 
     * **Amendment 10**. Improves the ability of rank-and-file to get legislation considered in committees and on the floor. Requires committee chairs to markup any bill co-sponsored by both a majority of the Democratic Caucus and a majority of Democratic members of the committee of jurisdiction. Also requires Democratic Leadership to bring to the floor any bill cosponsored by two-thirds of the Democratic Caucus. (Larson) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_:[amendment failed](https://twitter.com/nicholaswu12/status/1602718217763524609?s=20&t=-_AmN6g1Iw23esEFy4osPQ)
 
 
     * **Amendment 11**. Directs the Caucus to provide technical support for Members to participate in hybrid/remote caucus proceedings and also to ensure that the meetings are secure. (Jackson Lee) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
