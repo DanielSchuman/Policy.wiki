@@ -13,7 +13,7 @@
 
 
     * **Amendment 3**. Requires a secret standing committee chair retention election whereby a chair who wishes to serve more than 6 years needs an affirmative vote from a majority of the caucus. (Foster) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
-      * _**Amendment Disposition**_:
+      * _**Amendment Disposition**_: [amendment failed](https://www.politico.com/minutes/congress/12-13-2022/term-limits-proposal-fail-foster-dems/)
 
 
     * **Amendment 4**. Democratic Leader nominates the chair of the DCCC by Feb 15; caucus votes on that nomination (and any others made by 5 caucus members) by March 1. (Current rule doesn’t have the leader make a recommendation.) (DelBene, Schneider, Pocan) -- Dem Committee on Caucus Procedures made [favorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
