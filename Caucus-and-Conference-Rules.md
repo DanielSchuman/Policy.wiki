@@ -5,7 +5,7 @@
   * 12 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf) (we only have text of first 11). The following is our interpretation
 
     * **Amendment 1**.  Using ranked choice voting for contested caucus elections. (Beyer) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
-      * _**Amendment Disposition**_: [amendment failed](https://twitter.com/nicholaswu12/status/1602718217763524609?s=20&t=-_AmN6g1Iw23esEFy4osPQ)
+      * _**Amendment Disposition**_: [amendment failed 92-90](https://twitter.com/Fritschner/status/1603030432089767936)
 
 
     * **Amendment 2**. Allows the caucus to vote by 2/3s of its members to waive the requirement that the Caucus vote by secret ballot to approve or disapprove the [Steering and Policy Committee chosen] nominee to chair a standing committee (Eshoo) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
