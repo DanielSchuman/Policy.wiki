@@ -52,3 +52,4 @@
 * [How to write a good image description](https://uxdesign.cc/how-to-write-an-image-description-2f30d3bf5546)
 * [How to search across bios for people who have a particular hashtag](https://fediverse.info/explore/people)
 * [How to run an Mastodon instance on various flavors of Linux](https://www.undrground.org/2022/11/13/building-a-mastodon-instance-to-vacate-birdsite-on-rhel-in-podman/)
+* [A legal primer on user-generated content and the fediverse](https://www.eff.org/deeplinks/2022/12/user-generated-content-and-fediverse-legal-primer)
