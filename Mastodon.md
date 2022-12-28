@@ -47,6 +47,7 @@
 * [How to set up two-factor authentication on your Mastodon account](https://mastodon.social/@danielschuman/109297340629876059)
 
 # Apps for your mobile device?
+* [A giant spreadsheet comparison all the different mobile apps](https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuIdAXE/edit?usp=sharing)
 * For iPhone, I'm using [Toot](https://apps.apple.com/us/app/toot/id1229021451) and [Metatext](https://apps.apple.com/us/app/metatext/id1523996615). (I did not like Mastodon and Tootle as much.) 
 
 # Guidance / Free Advice
