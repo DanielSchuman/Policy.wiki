@@ -54,3 +54,6 @@
 * [How to search across bios for people who have a particular hashtag](https://fediverse.info/explore/people)
 * [How to run an Mastodon instance on various flavors of Linux](https://www.undrground.org/2022/11/13/building-a-mastodon-instance-to-vacate-birdsite-on-rhel-in-podman/)
 * [A legal primer on user-generated content and the fediverse](https://www.eff.org/deeplinks/2022/12/user-generated-content-and-fediverse-legal-primer)
+
+# How to Support Mastodon
+* [Donate to support Mastodon (its developers and main instances)](https://www.patreon.com/mastodon)
