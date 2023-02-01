@@ -32,6 +32,7 @@
 * **Task Force 1-6 Report: Capitol Security Review**, published by Speaker Pelosi (2021-03-05) [Full report](https://www.speaker.gov/sites/speaker.house.gov/files/20210315_Final_Report_Task_Force_1.6_Capitol_Security_Review_SHORT.pdf) 
 
 ### GAO Reports
+* **Capitol Attack: Federal Agencies Identified Some Threats, but Did Not Fully Process and Share Information Prior to January 6, 2021**, US Government Accountability Office (GAO-23-104793SU) (2023-01-31) -- RESTRICTED REPORT
 * [**Capitol Attack: Additional Actions Needed to Better Prepare Capitol Police Officers for Violent Demonstrations**](https://www.gao.gov/products/gao-22-104829), US Government Accountability Office (GAO-22-104829) (2022-03-07)
 * [**Capitol Attack: The Capitol Police Need Clearer Emergency Procedures and a Comprehensive Security Risk Assessment Process**](https://www.gao.gov/assets/gao-17-112.pdf), US Government Accountability Office (GAO-22-105001) (2022-02) [GAO Report](https://www.gao.gov/assets/gao-22-105001.pdf)
 * [**GAO-21-105255 Capitol Attack: Special Event Designations Could Have Been Requested for January 6, 2021, But Not all DHS Guidance Is Clear**](https://www.gao.gov/assets/gao-21-105255.pdf), US Government Accountability Office (GAO-21-105255) (2021-08)
