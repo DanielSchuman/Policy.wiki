@@ -28,17 +28,11 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * Sergeant at Arms of the Senate: Senate
 * US Capitol Police : [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508) | Senate
 
-* Member / Public Witness Testimony [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115451)
+## Member Testimony: [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115451)
 
-### Civil Society
-* [Demand Progress Appropriations Requests for FY 2024](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2024_Appropriations_Requests.pdf)
+## Public Witness Testimony: [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115451)
 
-* Public/Demand Progress Testimony - 
-
-
-* House Public Witness Hearing & Testimony  
-
-* Senate Public Witness Testimony - 
+##: Demand Progress [Aggregated Requests for FY2024](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2024_Appropriations_Requests.pdf)
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
