@@ -15,18 +15,18 @@ Subcommittee Print -  _not available yet_
 Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearings - _not available yet_
 
 ## Agency and Office Written testimony
-* Architect of the Capitol House [Senate](https://www.appropriations.senate.gov/imo/media/doc/AOC%20FY2024%20Written%20Testimony.pdf)
-* Chief Administrative Office of the House
-* Clerk of the House
-* Congressional Budget Office [House](https://docs.house.gov/meetings/AP/AP24/20230308/115421/HMTG-118-AP24-Wstate-SwagelP-20230308.pdf) [Senate](https://www.appropriations.senate.gov/imo/media/doc/CBO%20budget-request-testimony-senate2.pdf)
-* Congressional Research Service [House only](https://docs.house.gov/meetings/AP/AP24/20230323/115509/HHRG-118-AP24-TTF-MazanecM-20230323.pdf)
-* Government Accountability Office [House](https://docs.house.gov/meetings/AP/AP24/20230323/115425/HHRG-118-AP24-TTF-DodaroG-20230323.pdf) [Senate](https://www.appropriations.senate.gov/imo/media/doc/GAO%20Witness%20Testimony.pdf)
-* Government Publishing Office [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115424) [Senate](https://www.appropriations.senate.gov/imo/media/doc/GPOFY24BudgetSenateStatementFNL-Submitted2.pdf)
-* Library of Congress [House](https://docs.house.gov/meetings/AP/AP24/20230323/115509/HHRG-118-AP24-TTF-HaydenC-20230323.pdf) [Senate](https://www.appropriations.senate.gov/imo/media/doc/FY2024%20Testimony%20Senate%20Approp_Hayden.pdf)
-* Office of Congressional Workplace Rights [House only](https://docs.house.gov/meetings/AP/AP24/20230308/115418/HHRG-118-AP24-Wstate-FindlayP-20230308.pdf)
-* Sergeant at Arms of the House
-* Sergeant at Arms of the Senate
-* US Capitol Police [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508) Senate
+* Architect of the Capitol: House | [Senate](https://www.appropriations.senate.gov/imo/media/doc/AOC%20FY2024%20Written%20Testimony.pdf)
+* Chief Administrative Office of the House: House
+* Clerk of the House: House
+* Congressional Budget Office:[House](https://docs.house.gov/meetings/AP/AP24/20230308/115421/HMTG-118-AP24-Wstate-SwagelP-20230308.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/CBO%20budget-request-testimony-senate2.pdf)
+* Congressional Research Service: [House only](https://docs.house.gov/meetings/AP/AP24/20230323/115509/HHRG-118-AP24-TTF-MazanecM-20230323.pdf)
+* Government Accountability Office: [House](https://docs.house.gov/meetings/AP/AP24/20230323/115425/HHRG-118-AP24-TTF-DodaroG-20230323.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/GAO%20Witness%20Testimony.pdf)
+* Government Publishing Office: [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115424) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/GPOFY24BudgetSenateStatementFNL-Submitted2.pdf)
+* Library of Congress: [House](https://docs.house.gov/meetings/AP/AP24/20230323/115509/HHRG-118-AP24-TTF-HaydenC-20230323.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/FY2024%20Testimony%20Senate%20Approp_Hayden.pdf)
+* Office of Congressional Workplace Rights: [House only](https://docs.house.gov/meetings/AP/AP24/20230308/115418/HHRG-118-AP24-Wstate-FindlayP-20230308.pdf)
+* Sergeant at Arms of the House: House
+* Sergeant at Arms of the Senate: Senate
+* US Capitol Police : [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508) | Senate
 
 * Member / Public Witness Testimony [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115451)
 
