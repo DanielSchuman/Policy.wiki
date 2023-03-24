@@ -32,15 +32,16 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * [Rep. Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-K000381-20230324.pdf) 
 
 ## Public Witness Testimony
-* [Dan Lips, Lincoln Network](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-LipsD-20230324.pdf) -- Urging support for GAO's budget request
 * [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-McClanahanK-20230324.pdf) - Urging Congress to validate GAO's jurisdiction to investigate intelligence-related matters
-* [Daniel Schuman, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SchumanD-20230324.pdf) - Urging public availability of historical CRS reports and publication of current reports in HTML
-* [Taylor Swift, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SwiftT-20230324.pdf) - Urging public availability of final reports from the House of Representatives Office of the Inspector General
 * [Zach Graves, Lincoln Network](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-GravesZ-20230324.pdf) - Urging key reforms to help advance capacity and modernization of Congress: (1) establish an AI working group; (2) elevate the House Digital Service within the CAO; (3) Establish a Chief Science and Tech Advisor; (4) Ask CAO to create a HouseNet help desk for accessing expert policy resources
-* [Michael Stern](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SternM-20230324.pdf) - Urging an enhanced public-facing role for the House OFfice of General Counsel and greater transparency for the Bipartisan Legal Advisory Group
+* [Dan Lips, Lincoln Network](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-LipsD-20230324.pdf) -- Urging support for GAO's budget request
 * [J. D. Rackey, Sunwater institute](https://sunwater.org/research/sunwater-scholar-provides-testimony-on-legislative-branch-appropriations/#) - Urging an improved casework management system that aggregates anonymized data across the institution to improve Congress's ability to engage in evidence-based oversight activities
+* [Daniel Schuman, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SchumanD-20230324.pdf) - Urging public availability of historical CRS reports and publication of current reports in HTML
+* [Michael Stern](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SternM-20230324.pdf) - Urging an enhanced public-facing role for the House OFfice of General Counsel and greater transparency for the Bipartisan Legal Advisory Group
+* [Taylor Swift, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SwiftT-20230324.pdf) - Urging public availability of final reports from the House of Representatives Office of the Inspector General
 
-##: Demand Progress [Aggregated Requests for FY2024](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2024_Appropriations_Requests.pdf)
+## Demand Progress Aggregated Appropriations Requests for FY 2024
+* Demand Progress [Aggregated Requests for FY2024](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2024_Appropriations_Requests.pdf)
 
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
