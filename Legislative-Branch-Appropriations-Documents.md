@@ -34,7 +34,7 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * US Capitol Police : [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508) | Senate
 
 ## Member Testimony
-* [Rep. Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-K000381-20230324.pdf) 
+* [Rep. Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-K000381-20230324.pdf) - Focused on the work of the Select Committee on the Modernization of Congress
 
 ## Public Witness Testimony
 * [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-McClanahanK-20230324.pdf) - Urging Congress to validate GAO's jurisdiction to investigate intelligence-related matters
