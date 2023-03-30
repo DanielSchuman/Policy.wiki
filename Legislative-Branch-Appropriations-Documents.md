@@ -31,7 +31,7 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * Office of Congressional Workplace Rights: [House only](https://docs.house.gov/meetings/AP/AP24/20230308/115418/HHRG-118-AP24-Wstate-FindlayP-20230308.pdf)
 * Sergeant at Arms of the House: [House](docs.house.gov/meetings/AP/AP24/20230328/115570/HHRG-118-AP24-Wstate-McFarlandW-20230328.pdf)
 * Sergeant at Arms of the Senate: Senate
-* US Capitol Police : [House Placeholder](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508) | Senate
+* US Capitol Police : [House](https://docs.house.gov/meetings/AP/AP24/20230329/115508/HHRG-118-AP24-Wstate-MangerJ-20230329.pdf) | Senate
 
 ## Member Testimony
 * [Rep. Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-K000381-20230324.pdf) - Focused on the work of the Select Committee on the Modernization of Congress
