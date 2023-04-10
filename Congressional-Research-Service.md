@@ -356,7 +356,7 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 *Note: CRS historically has released to the public a truncated version of its annual report after it has been voted upon by Congress. CRS removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources and as a result of a FOIA-like request to CRS.* CRS's new policy is to release the full reports, but as of this update they are about two years behind releasing their reports.
 
 * CRS Annual Report Fiscal Year 2022 -- unavailable as of July 2022 (the 2022 fiscal year ends on September 30, 2022)
-* CRS Annual Report Fiscal Year 2021 ([full](https://www.loc.gov/crsinfo/about/CRS_AnnualReportFY2021_Final.pdf]
+* CRS Annual Report Fiscal Year 2021 ([full](https://www.loc.gov/crsinfo/about/CRS_AnnualReportFY2021_Final.pdf))
 * CRS Annual Report Fiscal Year 2020 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2020.pdf))
 * CRS Annual Report Fiscal Year 2019 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2019.pdf))
 * CRS Annual Report Fiscal Year 2018 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2018.pdf))
