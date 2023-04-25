@@ -37,6 +37,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
 * [Foreign Agent Registration Act](https://github.com/DanielSchuman/Policy/wiki/Foreign-Agents-Registration-Act-(FARA))
 * [Presidential Signing Statements](https://github.com/DanielSchuman/Policy/wiki/Presidential-Signing-Statements)
+* [Clearances data](https://github.com/DanielSchuman/Policy/wiki/Clearances-Data)
 
 ## Other
 * [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
