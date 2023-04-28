@@ -30,20 +30,26 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * Library of Congress: [House](https://docs.house.gov/meetings/AP/AP24/20230323/115509/HHRG-118-AP24-TTF-HaydenC-20230323.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/FY2024%20Testimony%20Senate%20Approp_Hayden.pdf)
 * Office of Congressional Workplace Rights: [House only](https://docs.house.gov/meetings/AP/AP24/20230308/115418/HHRG-118-AP24-Wstate-FindlayP-20230308.pdf)
 * Sergeant at Arms of the House: [House](docs.house.gov/meetings/AP/AP24/20230328/115570/HHRG-118-AP24-Wstate-McFarlandW-20230328.pdf)
-* Sergeant at Arms of the Senate: Senate
-* US Capitol Police : [House](https://docs.house.gov/meetings/AP/AP24/20230329/115508/HHRG-118-AP24-Wstate-MangerJ-20230329.pdf) | Senate
+* Sergeant at Arms of the Senate: [Senate](https://www.appropriations.senate.gov/imo/media/doc/FY24%20SAA%20Written%20Testimony%20FINAL.pdf)
+* US Capitol Police : [House](https://docs.house.gov/meetings/AP/AP24/20230329/115508/HHRG-118-AP24-Wstate-MangerJ-20230329.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/USCP%20FY%2024%20Budget%20Request%20Testimony%20-%20SAC%20-%20FINAL1.pdf)
 
 ## Member Testimony
 * [Rep. Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-K000381-20230324.pdf) - Focused on the work of the Select Committee on the Modernization of Congress
 
-## Public Witness Testimony
+## House Public Witness Testimony
 * [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-McClanahanK-20230324.pdf) - Urging Congress to validate GAO's jurisdiction to investigate intelligence-related matters
 * [Zach Graves, Lincoln Network](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-GravesZ-20230324.pdf) - Urging key reforms to help advance capacity and modernization of Congress: (1) establish an AI working group; (2) elevate the House Digital Service within the CAO; (3) Establish a Chief Science and Tech Advisor; (4) Ask CAO to create a HouseNet help desk for accessing expert policy resources
 * [Dan Lips, Lincoln Network](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-LipsD-20230324.pdf) -- Urging support for GAO's budget request
-* [J. D. Rackey, Sunwater institute](https://sunwater.org/research/sunwater-scholar-provides-testimony-on-legislative-branch-appropriations/#) - Urging an improved casework management system that aggregates anonymized data across the institution to improve Congress's ability to engage in evidence-based oversight activities
+* [J. D. Rackey, Sunwater Institute](https://sunwater.org/research/sunwater-scholar-provides-testimony-on-legislative-branch-appropriations/#) - Urging an improved casework management system that aggregates anonymized data across the institution to improve Congress's ability to engage in evidence-based oversight activities
 * [Daniel Schuman, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SchumanD-20230324.pdf) - Urging public availability of historical CRS reports and publication of current reports in HTML
-* [Michael Stern](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SternM-20230324.pdf) - Urging an enhanced public-facing role for the House OFfice of General Counsel and greater transparency for the Bipartisan Legal Advisory Group
+* [Michael Stern](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SternM-20230324.pdf) - Urging an enhanced public-facing role for the House Office of General Counsel and greater transparency for the Bipartisan Legal Advisory Group
 * [Taylor Swift, Demand Progress](https://docs.house.gov/meetings/AP/AP24/20230324/115451/HHRG-118-AP24-Wstate-SwiftT-20230324.pdf) - Urging public availability of final reports from the House of Representatives Office of the Inspector General
+
+## Senate Public Witness Testimony
+* [Daniel Schuman, Demand Progress](https://s3.amazonaws.com/demandprogress/testimony/DanielSchumanCRS_Reports_Testimony_S_Leg_Branch_FY24.pdf) - Urging public availability of historical CRS reports and publication of current reports in HTML
+* [Demand Progress, NALEO Educational Fund, and the Joint Center](https://s3.amazonaws.com/demandprogress/testimony/Testimony_-_FY_2024_-_Senate_Legislative_Branch_Appropriations_Subcommittee_Request_on_Office_of_Human_Capital.pdf) - Urging the Creation of a Senate Office of Human Capital
+* [Kel McClanahan, National Security Counselors](https://s3.amazonaws.com/demandprogress/testimony/KelMcClanahan2023-04-20_-_Senate_Leg_Approps_testimony.pdf) - Urging Congress to validate GAO's jurisdiction to investigate intelligence-related matters
+* [Lorelei Kelly](https://s3.amazonaws.com/demandprogress/testimony/LoreleiKellySenate_Leg_Branch_Approps_testimony_L._Kelly2.pdf) - Concerning the Establishment of a Senate Modernization Task Force, Subcommittee, or Caucus
 
 ## Demand Progress Aggregated Appropriations Requests for FY 2024
 * Demand Progress [Aggregated Requests for FY2024](https://s3.amazonaws.com/demandprogress/reports/Demand_Progress_FY_2024_Appropriations_Requests.pdf)
