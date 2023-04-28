@@ -53,6 +53,11 @@
 
 ## **Hearings**
 
+### 2023
+**Hearing: A Review of the President’s Fiscal Year 2024 Budget Requests for the Sergeant at Arms and Doorkeeper of the Senate and the United States Capitol Police**, Senate Legislative Branch Appropriations Subcommittee (2023-04-25) [Committee website](https://www.appropriations.senate.gov/hearings/a-review-of-the-presidents-fiscal-year-2024-budget-requests-for-the-sergeant-at-arms-and-doorkeeper-of-the-senate-and-the-united-states-capitol-police)
+
+**Hearing: Fiscal Year 2024 Request for the United States Capitol Police**, House Legislative Branch Appropriations Subcommittee (2023-03-29) [Committee website](https://appropriations.house.gov/legislation/hearings/budget-hearing-fiscal-year-2024-request-united-states-capitol-police) | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115508)
+
 ### 2022
 **Hearing: Oversight of the January 6th Capitol Attack: Ongoing Review of the United States Capitol Police Inspector General Flash Reports**, Committee on House Administration (2022-02-17) [Committee website](https://cha.house.gov/committee-activity/hearings/oversight-january-6th-capitol-attack-ongoing-review-united-states) | [Document repository](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114404)
 
