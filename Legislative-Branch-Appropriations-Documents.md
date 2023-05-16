@@ -57,7 +57,7 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 ## Legislative Branch Appropriations Bill(s)
 #### Regular Appropriations
 * House Subcommittee Bill -- 
-** Released prior to House subcommittee consideration on 5/16/2023: [bill text](https://docs.house.gov/meetings/AP/AP24/20230517/115986/BILLS-118--AP--LegBranch-FY24LegBranchSubcommitteeMark.pdf); [bill summary](https://appropriations.house.gov/sites/republicans.appropriations.house.gov/files/documents/FY24%20Legislative%20Branch%20-%20Bill%20Summary_0.pdf)
+* * Released prior to House subcommittee consideration on 5/16/2023: [bill text](https://docs.house.gov/meetings/AP/AP24/20230517/115986/BILLS-118--AP--LegBranch-FY24LegBranchSubcommitteeMark.pdf); [bill summary](https://appropriations.house.gov/sites/republicans.appropriations.house.gov/files/documents/FY24%20Legislative%20Branch%20-%20Bill%20Summary_0.pdf)
 * Senate Subcommittee Bill -- _not introduced yet_
 * Enacted law -- _not introduced yet_
 
