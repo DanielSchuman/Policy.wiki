@@ -28,6 +28,7 @@
 
 ### Congressional and Leadership Reports
 * **Senate Rules & Senate Homeland Security and Governmental Affairs Committee Joint Report** Examining the US Capitol Attack (2021-06-08) [Full report](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesFullReport_ExaminingU.S.CapitolAttack.pdf) | [Executive summary](https://www.hsgac.senate.gov/imo/media/doc/HSGAC&RulesReport_ExaminingU.S.CapitolAttack_%20ExecutiveSummary.pdf)
+* **HSGAC Majority Report** Planned in Plain Sight: A Review of the Intelligence Failures in Advance of January 6, 2021 (June 2023) [Full Report](https://www.hsgac.senate.gov/wp-content/uploads/230627_HSGAC-Majority-Report_Jan-6-Intel.pdf)
 
 * **Task Force 1-6 Report: Capitol Security Review**, published by Speaker Pelosi (2021-03-05) [Full report](https://www.speaker.gov/sites/speaker.house.gov/files/20210315_Final_Report_Task_Force_1.6_Capitol_Security_Review_SHORT.pdf) 
 
