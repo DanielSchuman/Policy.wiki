@@ -76,12 +76,12 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 * [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- Washington Post
 
 ## Clinton Administration
-* 2000
-* 1999
-* 1998
-* 1997
-* 1996
- *1995
+* [2000] (https://s3.amazonaws.com/demandprogress/documents/2000_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* [1999](https://s3.amazonaws.com/demandprogress/documents/1999_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* [1998](https://s3.amazonaws.com/demandprogress/documents/1998_White_House_Staff_Salaries_Report_FOIA_reponse.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* 1997 -- This was not apparently produced as a response to my FOIA request
+* [1996](https://s3.amazonaws.com/demandprogress/documents/1996_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* [1995](https://s3.amazonaws.com/demandprogress/documents/1995_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
 
 ## Possible Sources for the Documents
 * The White House
