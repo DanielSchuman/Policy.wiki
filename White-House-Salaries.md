@@ -45,35 +45,35 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 
 ## Annual Salary Reports for White House Officials
 ### Biden Administration
-* [2023](https://www.whitehouse.gov/wp-content/uploads/2023/06/July-1-2023-Report-Final-Version.pdf) This is a PDF
-* [2022](https://www.whitehouse.gov/wp-content/uploads/2022/07/July-1-2022-Report-Final.pdf) This is a PDF
-* [2021](https://www.whitehouse.gov/wp-content/uploads/2021/07/July-1-2021-Report-Final.pdf) This is a PDF
+* [2023](https://www.whitehouse.gov/wp-content/uploads/2023/06/July-1-2023-Report-Final-Version.pdf) This is a PDF from the White House
+* [2022](https://www.whitehouse.gov/wp-content/uploads/2022/07/July-1-2022-Report-Final.pdf) This is a PDF from the White House
+* [2021](https://www.whitehouse.gov/wp-content/uploads/2021/07/July-1-2021-Report-Final.pdf) This is a PDF from the White House
 
 ### Trump Administration
-* [2020](https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/July-1-2020-Report-FINAL.pdf) This is a PDF
-* [2019](https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/06/July-1-2019-Report-FINAL.pdf) This is a PDF
-* [2018](https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/06/07012018-report-final.pdf) This is a PDF
-* [2017](https://trumpwhitehouse.archives.gov/sites/whitehouse.gov/files/docs/disclosures/07012017-report-final.pdf) This is a PDF
+* [2020](https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/July-1-2020-Report-FINAL.pdf) This is a PDF from the White House
+* [2019](https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/06/July-1-2019-Report-FINAL.pdf) This is a PDF from the White House
+* [2018](https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/06/07012018-report-final.pdf) This is a PDF from the White House
+* [2017](https://trumpwhitehouse.archives.gov/sites/whitehouse.gov/files/docs/disclosures/07012017-report-final.pdf) This is a PDF from the White House
 
 ### Obama Administration
-* [2016](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2016) -- This is a spreadsheet
-* [2015](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2015) -- This is a spreadsheet
-* [2014](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2014) -- This is a spreadsheet
-* [2013](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2013) -- This is a spreadsheet
-* [2012](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2012) -- This is a spreadsheet
-* [2011](https://open.obamawhitehouse.archives.gov/dataset/2011-report-congress-white-house-staff/resource/b3ad8086-7543-479b-8083-ef6e7d09637a#{}) -- This is a spreadsheet
-* [2010](https://open.obamawhitehouse.archives.gov/dataset/2010-report-congress-white-house-staff/resource/3119e83b-de2a-471a-ac4d-47b61488823d#{}) -- This is a spreadsheet
-* [2009](https://open.obamawhitehouse.archives.gov/dataset/2009-report-congress-white-house-staff/resource/4f012006-520e-4f0e-b350-9ccb9e749c11#{}) -- This is a spreadsheet
+* [2016](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2016) -- This is a spreadsheet from the White House
+* [2015](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2015) -- This is a spreadsheet from the White House
+* [2014](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2014) -- This is a spreadsheet from the White House
+* [2013](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2013) -- This is a spreadsheet from the White House
+* [2012](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2012) -- This is a spreadsheet from the White House
+* [2011](https://open.obamawhitehouse.archives.gov/dataset/2011-report-congress-white-house-staff/resource/b3ad8086-7543-479b-8083-ef6e7d09637a#{}) -- This is a spreadsheet from the White House
+* [2010](https://open.obamawhitehouse.archives.gov/dataset/2010-report-congress-white-house-staff/resource/3119e83b-de2a-471a-ac4d-47b61488823d#{}) -- This is a spreadsheet from the White House
+* [2009](https://open.obamawhitehouse.archives.gov/dataset/2009-report-congress-white-house-staff/resource/4f012006-520e-4f0e-b350-9ccb9e749c11#{}) -- This is a spreadsheet from the White House
 
 ## Bush Administration
-* [2008](http://www.washingtonpost.com/wp-srv/opinions/graphics/2008stafflistsalary.html) -- Washington Post
-* [2007](http://www.washingtonpost.com/wp-srv/opinions/graphics/2007stafflistsalary.html) -- Washington Post
-* [2006](http://www.washingtonpost.com/wp-srv/opinions/graphics/2006stafflistsalary.html) -- Washington Post
-* [2005](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2005stafflistb.html) -- Washington Post
-* [2004](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2004stafflistb.html) -- Washington Post
-* [2003](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html) -- Washington Post
+* [2008](https://web.archive.org/web/20081010231913/http://www.washingtonpost.com/wp-srv/opinions/graphics/2008stafflistsalary.html) -- This is a news story from the Washington Post with information published as a table
+* [2007](https://web.archive.org/web/20080829191757/http://www.washingtonpost.com/wp-srv/opinions/graphics/2007stafflistsalary.html) -- This is a news story from the Washington Post with information published as a table 
+* [2006](https://web.archive.org/web/20100106075057/http://www.washingtonpost.com/wp-srv/opinions/graphics/2006stafflistsalary.html) -- This is a news story from the Washington Post with information published as a table
+* [2005](https://web.archive.org/web/20080726152812/http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2005stafflistb.html) -- This is a news story from the Washington Post with information published as a table
+* [2004](https://web.archive.org/web/20110208070818/http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/2004stafflistb.html) -- This is a news story from the Washington Post with information published as a table
+* [2003](https://web.archive.org/web/20110208070557/http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html) -- This is a news story from the Washington Post with information published as a table
 * 2002
-* [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- Washington Post
+* [2001](https://web.archive.org/web/20160320171658/https://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- This is a news story from the Washington Post with information published as a table
 
 ## Clinton Administration
 * [2000] (https://s3.amazonaws.com/demandprogress/documents/2000_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
