@@ -35,12 +35,12 @@ Since 1995, the White House is required to report to Congress the names, pay, an
 * [2001](https://web.archive.org/web/20160320171658/https://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- This is a news story from the Washington Post with information published as a table
 
 ## Clinton Administration
-* [2000] (https://s3.amazonaws.com/demandprogress/documents/2000_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
-* [1999](https://s3.amazonaws.com/demandprogress/documents/1999_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
-* [1998](https://s3.amazonaws.com/demandprogress/documents/1998_White_House_Staff_Salaries_Report_FOIA_reponse.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* [2000](https://s3.amazonaws.com/demandprogress/documents/2000_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a White House FOIA request by Daniel Schuman
+* [1999](https://s3.amazonaws.com/demandprogress/documents/1999_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a White House FOIA request by Daniel Schuman
+* [1998](https://s3.amazonaws.com/demandprogress/documents/1998_White_House_Staff_Salaries_Report_FOIA_reponse.pdf) PDF as a result of a White House FOIA request by Daniel Schuman
 * 1997 -- This was not apparently produced as a response to my FOIA request
-* [1996](https://s3.amazonaws.com/demandprogress/documents/1996_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
-* [1995](https://s3.amazonaws.com/demandprogress/documents/1995_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a FOIA request by Daniel Schuman
+* [1996](https://s3.amazonaws.com/demandprogress/documents/1996_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a White House FOIA request by Daniel Schuman
+* [1995](https://s3.amazonaws.com/demandprogress/documents/1995_White_House_Staff_Salaries_Report_FOIA_response.pdf) PDF as a result of a White House FOIA request by Daniel Schuman
 
 ## Statutory Basis
 
