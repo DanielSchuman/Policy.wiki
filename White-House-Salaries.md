@@ -44,13 +44,28 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 
 
 ## Annual Salary Reports for White House Officials
+### Biden Administration
+* [2023](https://www.whitehouse.gov/wp-content/uploads/2023/06/July-1-2023-Report-Final-Version.pdf) This is a PDF
+* [2022](https://www.whitehouse.gov/wp-content/uploads/2022/07/July-1-2022-Report-Final.pdf) This is a PDF
+* [2021](https://www.whitehouse.gov/wp-content/uploads/2021/07/July-1-2021-Report-Final.pdf) This is a PDF
 
-* [2014](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2014) -- Obama White House
-* [2013](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2013) -- Obama White House
-* [2012](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2012) -- Obama White House
-* [2011](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2011) -- Obama White House
-* [2010](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2010) -- Obama White House
-* [2009](http://www.whitehouse.gov/briefing-room/disclosures/annual-records/2009) -- Obama White House
+### Trump Administration
+* [2020](https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/July-1-2020-Report-FINAL.pdf) This is a PDF
+* [2019](https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/06/July-1-2019-Report-FINAL.pdf) This is a PDF
+* [2018](https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/06/07012018-report-final.pdf) This is a PDF
+* [2017](https://trumpwhitehouse.archives.gov/sites/whitehouse.gov/files/docs/disclosures/07012017-report-final.pdf) This is a PDF
+
+### Obama Administration
+* [2016](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2016) -- This is a spreadsheet
+* [2015](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2015) -- This is a spreadsheet
+* [2014](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2014) -- This is a spreadsheet
+* [2013](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2013) -- This is a spreadsheet
+* [2012](https://obamawhitehouse.archives.gov/briefing-room/disclosures/annual-records/2012) -- This is a spreadsheet
+* [2011](https://open.obamawhitehouse.archives.gov/dataset/2011-report-congress-white-house-staff/resource/b3ad8086-7543-479b-8083-ef6e7d09637a#{}) -- This is a spreadsheet
+* [2010](https://open.obamawhitehouse.archives.gov/dataset/2010-report-congress-white-house-staff/resource/3119e83b-de2a-471a-ac4d-47b61488823d#{}) -- This is a spreadsheet
+* [2009](https://open.obamawhitehouse.archives.gov/dataset/2009-report-congress-white-house-staff/resource/4f012006-520e-4f0e-b350-9ccb9e749c11#{}) -- This is a spreadsheet
+
+## Bush Administration
 * [2008](http://www.washingtonpost.com/wp-srv/opinions/graphics/2008stafflistsalary.html) -- Washington Post
 * [2007](http://www.washingtonpost.com/wp-srv/opinions/graphics/2007stafflistsalary.html) -- Washington Post
 * [2006](http://www.washingtonpost.com/wp-srv/opinions/graphics/2006stafflistsalary.html) -- Washington Post
@@ -59,6 +74,8 @@ Public Law [103-270](http://www.gpo.gov/fdsys/pkg/STATUTE-108/pdf/STATUTE-108-Pg
 * [2003](http://www.washingtonpost.com/wp-srv/politics/administration/whbriefing/stafflistb.html) -- Washington Post
 * 2002
 * [2001](http://www.washingtonpost.com/wp-srv/onpolitics/transcripts/whitehousesalaries.htm) -- Washington Post
+
+## Clinton Administration
 * 2000
 * 1999
 * 1998
