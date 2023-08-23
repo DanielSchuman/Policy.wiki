@@ -142,8 +142,8 @@
 ## 117th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/DEM_CAUCUS_RULES_117TH_January_2021.pdf)
 * [House Republicans](https://www.gop.gov/conference-rules-of-the-117th-congress/)
-* Senate Democrats
-* Senate Republicans
+* [Senate Democrats](https://www.democrats.senate.gov/rules-for-the-democratic-conference)
+* [Senate Republicans](https://www.republican.senate.gov/wp-content/uploads/2022/09/4AD00AC45F860D42FAD37C556CB6A01F.-117th-congresss-rules-and-precedents.pdf)
 
 ## 116th Congress
 * [House Democrats](https://s3.amazonaws.com/demandprogress/documents/Democratic_Caucus_Rules_116th_Congress.pdf)
