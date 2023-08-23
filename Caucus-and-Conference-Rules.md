@@ -1,7 +1,12 @@
 # Caucus and Conference Rules
 ## 118th Congress
 ### Official documents
-* House Democrats
+* [House Democratic Caucus Rules](https://www.dems.gov/imo/media/doc/democratic_caucus_rules_118th.pdf)
+* [House Republican Conference Rules](https://www.gop.gov/conference-rules-of-the-118th-congress/) // [House Republican Steering Committee Members](https://www.gop.gov/steering-committee/)
+* [Senate Democrats](https://web.archive.org/web/20221224230913/https://www.democrats.senate.gov/rules-for-the-democratic-conference) // [Senate Democratic Steering and Outreach Committee](https://www.democrats.senate.gov/about-senate-dems/dsoc)
+* Senate Republicans
+
+#### Proposed Amendments to Democratic Caucus Rules
   * 12 Proposed [Amendments to the House Democratic Caucus Rules](https://s3.amazonaws.com/demandprogress/documents/House_Dem_Caucus_Rules_Proposed_Amendments-2022-11-26.pdf) (we only have text of first 11). The following is our interpretation
 
     * **Amendment 1**.  Using ranked choice voting for contested caucus elections. (Beyer) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
@@ -51,7 +56,8 @@
     * **Amendment 12**. DPCC Structure Amendment (Jackson Lee) -- Dem Committee on Caucus Procedures made [unfavorable recommendation](https://twitter.com/sarahnferris/status/1597377105297293314)
       * _**Amendment Disposition**_:
 
-* House Republicans
+#### Proposed Amendments to House Republican Conference Rules
+
   * 24 Proposed [Amendments to House Republican Conference Rules](https://s3.amazonaws.com/demandprogress/documents/Summary_of_118th_Republican_Conference_Amendments_118th.pdf)
     * Ensuring open access to the House and Capitol Grounds — [Amendment 1](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_1.pdf) (Clyde)
       * _**Amendment Disposition**_: [adopted by voice vote](https://thehill.com/homenews/house/3739010-house-gop-hashes-out-internal-rules-with-mccarthy-speakership-on-the-line/)
@@ -125,11 +131,6 @@
     * Establishes “Guidelines on Special Rules” to prioritize the reporting of all legislation under open or structured rules and require all amendments cosponsored by 10% of the Conference to be made in order by the Republican Members of the Rules Committee — [Amendment 24](https://s3.amazonaws.com/demandprogress/documents/R_118_Conference_Rules_Amdt_24.pdf) (Roy). [Substantially revised](https://punchbowl.news/roy-24-amendment-proposal/) (per Punchbowl) to "require the Rules Committee to consider amendments that have the support of 20% of the conference."
       * _**Amendment Disposition**_:[Passed by voice vote](https://punchbowl.news/archive/12122-punchbowl-news-am/)
 
-
-
-* [Senate Democrats](https://web.archive.org/web/20221224230913/https://www.democrats.senate.gov/rules-for-the-democratic-conference)
-
-* Senate Republicans
 
 ### Modernization Recommendations
 * Lincoln Network: [Modernizing the People's House: Reform Proposals for the 118th Congress](https://lincolnpolicy.org/wp-content/uploads/2022/11/ModernizationRecsFinal-1.pdf)
