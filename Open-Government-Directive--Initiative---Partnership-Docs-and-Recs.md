@@ -28,3 +28,7 @@
 * [Blogposts on OpenGov](https://obamawhitehouse.archives.gov/open/blog)
 * 2015 White House [Open Government Workshop](https://obamawhitehouse.archives.gov/photos-and-video/video/2015/03/17/white-house-open-government-workshop)
 * 2014 on [Public Participation](https://obamawhitehouse.archives.gov/blog/2014/04/30/open-government-public-participation-we-can-t-do-it-without-you)
+
+# Public Comments
+* [Comments on National Action Plan 3.0](https://web.archive.org/web/20160327145145/https://hackpad.com/How-to-participate-in-development-of-the-U.S.-Open-Government-National-Action-Plan-3.0-lYDkyBe1aCZ)
+* Demand Progress [Comments on 2015 National Action Plan](https://medium.com/demand-progress/opengov-national-action-plan-recommendations-3f6783b17a1d)
