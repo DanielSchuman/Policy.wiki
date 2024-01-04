@@ -5,6 +5,8 @@
 
 # Organization Specific Documents
 * Sunlight Foundation [Blogposts on the Open Government Directive](https://sunlightfoundation.com/taxonomy/term/open-government-directive/)
+* Sunlight Foundation [Spreadsheet with Agency Open Government Plans](https://sunlightfoundation.com/2016/09/16/half-of-u-s-cabinet-agencies-fail-to-comply-with-open-government-directive/)
+* OpenTheGovernment.org [Audit of First Round of Open Government Plans](https://web.archive.org/web/20120915100913/https://sites.google.com/site/opengovtplans/home)
 
 # National Action Plans
 * 2013 [Second National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/docs/us_national_action_plan_6p.pdf)
