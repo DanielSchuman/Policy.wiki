@@ -1,0 +1,25 @@
+# Civil Society-wide Documents
+* [Accountability 2021](https://web.archive.org/web/20220526043737/https://www.accountability2021.org/open-government/)
+* [Openness Floor (2011): Comments Submitted on the Development of the U.S. Action Plan for the Open Government Partnership by OpenTheGovernment.org, a Coalition Chaired by POGO](https://www.pogo.org/policy-letters/openness-floor)
+* [Presidential Advisory Committee on Open Government (2010)](https://www.pogo.org/policy-letters/pogo-and-partners-call-for-a-presidential-advisory-committee-on-open-government)
+
+# Organization Specific Documents
+* Sunlight Foundation [Blogposts on the Open Government Directive](https://sunlightfoundation.com/taxonomy/term/open-government-directive/)
+
+# National Action Plans
+* 2013 [Second National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/docs/us_national_action_plan_6p.pdf)
+* 2011 [First National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/us_national_action_plan_final_2.pdf)
+
+# Directives
+* 2016 OMB Memo on [Agency Open Government Plans](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m-16-16.pdf) 
+* 2015 [Public Participation Playbook](https://obamawhitehouse.archives.gov/blog/2015/02/03/announcing-us-public-participation-playbook)
+* 2013 OMB Memorandum on [open data](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2013/m-13-13.pdf) work
+* December 2009 [Open Government Directive](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/memoranda_2010/m10-06.pdf)
+* January 20, 2009 [Memorandum on Transparency and Open Government](https://obamawhitehouse.archives.gov/the_press_office/TransparencyandOpenGovernment)
+
+
+# Obama Administration Archives
+* [Open Government Dashboard](https://web.archive.org/web/20110219082228/http://www.whitehouse.gov/open/around) -- monitors and links to agency compliance with the OGD
+* [Blogposts on OpenGov](https://obamawhitehouse.archives.gov/open/blog)
+* 2015 White House [Open Government Workshop](https://obamawhitehouse.archives.gov/photos-and-video/video/2015/03/17/white-house-open-government-workshop)
+* 2014 on [Public Participation](https://obamawhitehouse.archives.gov/blog/2014/04/30/open-government-public-participation-we-can-t-do-it-without-you)
