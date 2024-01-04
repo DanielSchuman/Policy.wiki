@@ -43,3 +43,4 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
 * [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
 * [Mastodon Resources](https://github.com/DanielSchuman/Policy/wiki/Mastodon)
+* [Open Government Initiative/ Partnership/ Directive Resources](https://github.com/DanielSchuman/Policy/wiki/OGD)
