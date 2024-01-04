@@ -32,3 +32,4 @@
 # Public Comments
 * [Comments on National Action Plan 3.0](https://web.archive.org/web/20160327145145/https://hackpad.com/How-to-participate-in-development-of-the-U.S.-Open-Government-National-Action-Plan-3.0-lYDkyBe1aCZ)
 * Demand Progress [Comments on 2015 National Action Plan](https://medium.com/demand-progress/opengov-national-action-plan-recommendations-3f6783b17a1d)
+* [How Agencies Can Improve Proactive Disclosure](https://medium.com/demand-progress/how-agencies-can-improve-proactive-disclosure-fa25776f6ab9)
