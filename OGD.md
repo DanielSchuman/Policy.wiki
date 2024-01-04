@@ -1,4 +1,5 @@
 # Civil Society-wide Documents
+* 2023 [Letter to President Biden on Advancing Ambitious New Commitments on Open Government to Defend Democracy](https://governing.digital/letters/letter-to-president-biden-on-advancing-ambitious-new-commitments-on-open-government-to-defend-democracy/)
 * [Accountability 2021](https://web.archive.org/web/20220526043737/https://www.accountability2021.org/open-government/)
 * [Openness Floor (2011): Comments Submitted on the Development of the U.S. Action Plan for the Open Government Partnership by OpenTheGovernment.org, a Coalition Chaired by POGO](https://www.pogo.org/policy-letters/openness-floor)
 * [Presidential Advisory Committee on Open Government (2010)](https://www.pogo.org/policy-letters/pogo-and-partners-call-for-a-presidential-advisory-committee-on-open-government)
