@@ -46,6 +46,9 @@
 * Third Model: [Comments on GitHub for NAP 4](https://github.com/GSA/participate-nap4/issues)
 
 # Select recent enacted transparency legislation
+### _2023-2024_
+
+
 ### _2021-2022_
 * **Access to Congressionally Mandated Reports Act** §7241 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776)) -- Requires agencies who are required by law to submit reports to Congress to also submit some of those reports to GPO's online repository, and tracks what reports are due and when they are submitted
 * **Periodically Listing Updates to Management (PLUM) Act** §5321 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776)) -- Requires OPM to annually publish an online list of senior government officials, including appointed positions, including information about those individuals and whether the position is vacant
