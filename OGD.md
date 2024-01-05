@@ -46,9 +46,9 @@
 * Third Model: [Comments on GitHub for NAP 4](https://github.com/GSA/participate-nap4/issues)
 
 # Select transparency legislation
-* Access to Congressionally Mandated Reports Act §7241 (2022) ([PL 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776))
-* Periodically Listing Updates to Management (PLUM) Act §5321 (2022) ([PL 117-263]((https://www.congress.gov/bill/117th-congress/house-bill/7776))
-* Congressional Budget Justification Transparency Act (2021) ([PL 117-40](https://www.congress.gov/bill/117th-congress/senate-bill/272))
-* Open, Public, Electronic and Necessary (OPEN) Government Data Act §201 (2019) ([PL 115-435](https://www.congress.gov/bill/115th-congress/house-bill/4174))
-* FOIA Improvement Act of 2016 (2016) ([PL 114-185](https://www.congress.gov/bill/114th-congress/senate-bill/337))
-* The Digital Accountability and Transparency Act (2014) ([PL 113-101](https://www.congress.gov/bill/113th-congress/senate-bill/994))
+* Access to Congressionally Mandated Reports Act §7241 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776))
+* Periodically Listing Updates to Management (PLUM) Act §5321 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776))
+* Congressional Budget Justification Transparency Act (2021) ([P.L. 117-40](https://www.congress.gov/bill/117th-congress/senate-bill/272))
+* Open, Public, Electronic and Necessary (OPEN) Government Data Act §201 (2019) ([P.L. 115-435](https://www.congress.gov/bill/115th-congress/house-bill/4174))
+* FOIA Improvement Act of 2016 (2016) ([P.L. 114-185](https://www.congress.gov/bill/114th-congress/senate-bill/337))
+* The Digital Accountability and Transparency Act (2014) ([P.L. 113-101](https://www.congress.gov/bill/113th-congress/senate-bill/994))
