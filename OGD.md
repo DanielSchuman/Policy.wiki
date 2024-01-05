@@ -1,5 +1,7 @@
 # Civil Society-wide Documents
 * 2023 [Letter to President Biden on Advancing Ambitious New Commitments on Open Government to Defend Democracy](https://governing.digital/letters/letter-to-president-biden-on-advancing-ambitious-new-commitments-on-open-government-to-defend-democracy/)
+* 2021 [Letter to President Biden on Making Transparency a Top Priority](https://knightcolumbia.org/documents/67353af9e3)
+* 2021 [Letter with Open Questions on Transparency](https://governing.digital/letters/letter-to-biden-white-house-on-open-government/)
 * [Accountability 2021](https://web.archive.org/web/20220526043737/https://www.accountability2021.org/open-government/)
 * [Openness Floor (2011): Comments Submitted on the Development of the U.S. Action Plan for the Open Government Partnership by OpenTheGovernment.org, a Coalition Chaired by POGO](https://www.pogo.org/policy-letters/openness-floor)
 * [Presidential Advisory Committee on Open Government (2010)](https://www.pogo.org/policy-letters/pogo-and-partners-call-for-a-presidential-advisory-committee-on-open-government)
@@ -12,15 +14,16 @@
 # National Action Plans
 * 2022 [Fifth National Action Plan](https://open.usa.gov/national-action-plan/5/)
 * 2019 [Fourth National Action Plan](https://open.usa.gov/assets/files/NAP4-fourth-open-government-national-action-plan.pdf)
-* 2015 [Third National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/final_us_open_government_national_action_plan_3_0.pdf)
-* 2013 [Second National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/docs/us_national_action_plan_6p.pdf)
-* 2011 [First National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/us_national_action_plan_final_2.pdf)
+* 2015 [Third National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/final_us_open_government_national_action_plan_3_0.pdf) -- [Mid-term Self Assessment](https://open.usa.gov/assets/files/nap_3_self_assessment_final.pdf)
+* 2013 [Second National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/docs/us_national_action_plan_6p.pdf) -- [Final Self-Assessment](https://open.usa.gov/assets/files/NAP2SA.pdf)
+* 2011 [First National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/us_national_action_plan_final_2.pdf) -- [Final Self-Assessment](https://open.usa.gov/assets/files/NAP1SA.pdf)
 
 # Directives
 * 2016 OMB Memo on [Agency Open Government Plans](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m-16-16.pdf) 
 * 2015 [Public Participation Playbook](https://obamawhitehouse.archives.gov/blog/2015/02/03/announcing-us-public-participation-playbook)
 * 2013 OMB Memorandum on [open data](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2013/m-13-13.pdf) work
 * December 2009 [Open Government Directive](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/memoranda_2010/m10-06.pdf)
+* January 21, 2009 [FOIA Memorandum](https://obamawhitehouse.archives.gov/the-press-office/freedom-information-act)
 * January 20, 2009 [Memorandum on Transparency and Open Government](https://obamawhitehouse.archives.gov/the_press_office/TransparencyandOpenGovernment)
 
 
@@ -32,7 +35,12 @@
 
 # Public Comments
 * [Comments on National Action Plan 3.0](https://web.archive.org/web/20160327145145/https://hackpad.com/How-to-participate-in-development-of-the-U.S.-Open-Government-National-Action-Plan-3.0-lYDkyBe1aCZ)
-* Demand Progress [Comments on 2015 National Action Plan](https://medium.com/demand-progress/opengov-national-action-plan-recommendations-3f6783b17a1d)
 * Recommendations from Demand Progress to the Department of Justice on [Items for Inclusion in its 2016 Open Government Plan](https://s3.amazonaws.com/demandprogress/reports/2016-04-05_Demand_Progress_Recommendations_for_DOJ_Open_Government_Plan_2016.pdf)
 * [How Agencies Can Improve Proactive Disclosure](https://medium.com/demand-progress/how-agencies-can-improve-proactive-disclosure-fa25776f6ab9)
 * 2016 [Sunlight’s recommendations for the Justice Department’s next Plan for Open Government](https://sunlightfoundation.com/2016/04/22/sunlights-recommendations-for-the-justice-departments-next-plan-for-open-government/)
+
+# Civil Society Recs for National Action Plans
+* Demand Progress [Comments on 2015 National Action Plan](https://medium.com/demand-progress/opengov-national-action-plan-recommendations-3f6783b17a1d)
+* First Model Plan -- Open The Government [Civil Society Comments on NAP 2](https://web.archive.org/web/20160921063209/https://sites.google.com/site/draftingnap2/)
+* Second Model Plan -- Open the Government [Civil Society Comments on NAP 3](https://web.archive.org/web/20210508071918/https://www.openthegovernment.org/join-with-us-to-turn-rhetoric-into-results-with-a-civil-society-model-national-action-plan-for-open-government/)
+* Third Model: [Comments on GitHub for NAP 4](https://github.com/GSA/participate-nap4/issues)
