@@ -49,6 +49,7 @@
 * Access to Congressionally Mandated Reports Act §7241 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776))
 * Periodically Listing Updates to Management (PLUM) Act §5321 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776))
 * Congressional Budget Justification Transparency Act (2021) ([P.L. 117-40](https://www.congress.gov/bill/117th-congress/senate-bill/272))
+* Taxpayer First Act (2019) §3101 ([P.L. 116-25](https://www.congress.gov/bill/116th-congress/house-bill/3151)) -- Mandates electronic filing and online publication of 990 (non-profit) tax forms
 * Open, Public, Electronic and Necessary (OPEN) Government Data Act §201 (2019) ([P.L. 115-435](https://www.congress.gov/bill/115th-congress/house-bill/4174))
 * GAO-IG Act (2019) ([P.L. 115-331](https://www.congress.gov/bill/115th-congress/senate-bill/2276))
 * Equal Access to Congressional Research Reports Act §154 (2018) ([P.L. 115-141](https://www.congress.gov/bill/115th-congress/house-bill/1625))
