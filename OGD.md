@@ -46,6 +46,7 @@
 * Third Model: [Comments on GitHub for NAP 4](https://github.com/GSA/participate-nap4/issues)
 
 # Select recent enacted transparency legislation
+## _2021-2022_
 * **Access to Congressionally Mandated Reports Act** §7241 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776)) -- Requires agencies who are required by law to submit reports to Congress to also submit some of those reports to GPO's online repository, and tracks what reports are due and when they are submitted
 * **Periodically Listing Updates to Management (PLUM) Act** §5321 (2022) ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776)) -- Requires OPM to annually publish an online list of senior government officials, including appointed positions, including information about those individuals and whether the position is vacant
 * **Financial Data Transparency Act** (2022) §5801 ([P.L. 117-263](https://www.congress.gov/bill/117th-congress/house-bill/7776)) -- Requires federal financial regulatory agencies to adopt specified data standards with respect to format, searchability, and transparency
@@ -54,13 +55,23 @@
 * **Congressional Budget Justification Transparency Act** (2021) ([P.L. 117-40](https://www.congress.gov/bill/117th-congress/senate-bill/272)) -- Requires federal agencies to publish their Congressional Budget Justifications online and directs OMB to compile this into a single searchable website, and to track when the reports are submitted
 * **Corporate Transparency Act** (2021) §6401 ([P.L. 116-283](https://www.congress.gov/bill/116th-congress/house-bill/6395)) -- Requires certain business entities (each defined as a “reporting company”) to file information on their “beneficial owners” with the Financial Crimes Enforcement Network (“FinCEN”) of the U.S. Department of Treasury
 * **Taxpayers' Right to Know Act** (2021) §9601 ([P.L. 116-283](https://www.congress.gov/bill/116th-congress/house-bill/6395)) -- Requires OMB  to create a public inventory of federal programs and provide for regular updates to the information
+
+## _2019-2020_
 * **Oversight.gov** (2020) §621 ([P.L. 116-6](https://www.congress.gov/bill/116th-congress/house-joint-resolution/31)) Provides funding for Oversight.gov, a website containing reports from most federal Inspectors General
 * **Grant Reporting Efficiency and Agreements Transparency Act of 2019** (2019) ([P.L. 116-103](https://www.congress.gov/bill/116th-congress/house-bill/150)) -- Requires the establishment and use of data standards for information reported by recipients of federal grants and the publication of recipient-reported data collected from all agencies on a single public website.
 * **Taxpayer First Act** (2019) §3101 ([P.L. 116-25](https://www.congress.gov/bill/116th-congress/house-bill/3151)) -- Mandates electronic filing and online publication of 990 (non-profit) tax forms
 * **Open, Public, Electronic and Necessary (OPEN) Government Data Act** §201 (2019) ([P.L. 115-435](https://www.congress.gov/bill/115th-congress/house-bill/4174)) -- Defines the term open data, creates minimal standards for making federal government data available to the public, requires the federal government to use open data to improve decision making, and establishes and formalizes Chief Data Officer (CDO) at federal agencies, codifies data.gov 
 * **GAO-IG Act** (2019) ([P.L. 115-331](https://www.congress.gov/bill/115th-congress/senate-bill/2276)) -- Requires federal agencies to report in their annual Congressional Budget Justifications information about open and closed GAO recommendations 
+
+## _2017-2018_
 * **Equal Access to Congressional Research Reports Act** §154 (2018) ([P.L. 115-141](https://www.congress.gov/bill/115th-congress/house-bill/1625)) -- Requires CRS Reports to be made publicly available as of the date of enactment
 * **Filing by Senate Candidates with Commission** Division D, Title I (2018) ([P.L. 115-244](https://www.congress.gov/bill/115th-congress/house-bill/5895/text)) -- Requires all Senate candidates to file their election reports electronically with the FEC
+
+## _2015-2016_
 * **FOIA Improvement Act of 2016** (2016) ([P.L. 114-185](https://www.congress.gov/bill/114th-congress/senate-bill/337)) -- Strengths FOIA's public disclosure provisions, requires records requested 3 times to published online automatically, limits the timeframe wherein agencies can withhold agency communications, codifies FOIA.gov
+
+## _2013-2014_
 * **The Digital Accountability and Transparency Act** (2014) ([P.L. 113-101](https://www.congress.gov/bill/113th-congress/senate-bill/994)) -- Establishes a website where the federal government discloses its expenditures and sets data standards for those disclosures
+
+## _2011-2012_
 * **STOCK Act** (2012) ([P.L. 112-105](https://www.congress.gov/bill/112th-congress/senate-bill/2038)) -- Requires disclosures of stock trading by some government officials
