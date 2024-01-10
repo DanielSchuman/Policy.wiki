@@ -78,3 +78,6 @@
 
 ### _2011-2012_
 * **STOCK Act** (2012) ([P.L. 112-105](https://www.congress.gov/bill/112th-congress/senate-bill/2038)) -- Requires disclosures of stock trading by some government officials
+
+### _2010-201_
+* **Reducing Overclassification Act** (2010) ([P.L. 111-258](https://www.congress.gov/bill/111th-congress/house-bill/553/)) -- requires DHS to train and educate law enforcement on responding to requests for classified material; require the DNI to standardize formats for un/classified intel products to promote sharing of those products; allows agency heads to reward employees for properly classifying documents; directs ISOO to assess whether agencies are properly administering classification practices; requires training for employees with original classification authority
