@@ -72,12 +72,14 @@
 
 ### _2015-2016_
 * **FOIA Improvement Act of 2016** (2016) ([P.L. 114-185](https://www.congress.gov/bill/114th-congress/senate-bill/337)) -- Strengths FOIA's public disclosure provisions, requires records requested 3 times to published online automatically, limits the timeframe wherein agencies can withhold agency communications, codifies FOIA.gov
+* **Whistleblower Protection Enhancement Act of 2016** (2016) ([P.L. 114-302](https://www.congress.gov/bill/114th-congress/house-bill/5790)) --  Prohibits an FBI employee from taking or failing to take a personnel action (e.g., demotion) with respect to an FBI employee or applicant because of a protected disclosure, i.e., one concerning (1) a violation of a law, rule, or regulation; or (2) waste, fraud, or abuse. 
 
 ### _2013-2014_
 * **The Digital Accountability and Transparency Act** (2014) ([P.L. 113-101](https://www.congress.gov/bill/113th-congress/senate-bill/994)) -- Establishes a website where the federal government discloses its expenditures and sets data standards for those disclosures
+* **Intelligence Community Whistleblower Protections** (2013) Title VI ([P.L. 113-126](https://www.congress.gov/bill/113th-congress/senate-bill/1681)) -- Extends whistleblower protections to agencies the principal function of which is the conduct of foreign intelligence or counterintelligence activities; extends some reprisal protections; allows appeals of clearance determinations; creates a conflict of interest provision regarding an IG's transmission of communications to Congress; etc.
 
 ### _2011-2012_
 * **STOCK Act** (2012) ([P.L. 112-105](https://www.congress.gov/bill/112th-congress/senate-bill/2038)) -- Requires disclosures of stock trading by some government officials
 
-### _2010-201_
+### _2010-2011_
 * **Reducing Overclassification Act** (2010) ([P.L. 111-258](https://www.congress.gov/bill/111th-congress/house-bill/553/)) -- requires DHS to train and educate law enforcement on responding to requests for classified material; require the DNI to standardize formats for un/classified intel products to promote sharing of those products; allows agency heads to reward employees for properly classifying documents; directs ISOO to assess whether agencies are properly administering classification practices; requires training for employees with original classification authority
