@@ -10,7 +10,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 ### House
 Subcommittee Print - _not available yet_
 
-Part I: Justification of the Budget Estimates - _not available yet_
+Part I: [Justification of the Budget Estimates](https://www.govinfo.gov/content/pkg/CHRG-118hhrg52984/pdf/CHRG-118hhrg52984.pdf)
 
 Part II: Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearings
 
