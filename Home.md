@@ -32,6 +32,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Press Galleries](https://github.com/DanielSchuman/Policy/wiki/Congressional-Press-Galleries)
 * [Congressional Research Service](https://github.com/DanielSchuman/Policy/wiki/Congressional-Research-Service)
 * [Demand Progress Datasets](https://github.com/DanielSchuman/demand-progress/wiki/Demand-Progress-Data-Sets)
+* [Appropriations Tracking](https://github.com/DanielSchuman/Policy/wiki/Appropriations-Tracking)
 
 ## Executive Branch
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
