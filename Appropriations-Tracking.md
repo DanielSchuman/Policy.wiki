@@ -1,6 +1,6 @@
 Quick Links
-* FY 2024
-* FY 2023
+* [FY 2024](https://github.com/DanielSchuman/Policy/wiki/Appropriations-Tracking#fy-2024)
+* [FY 2023](https://github.com/DanielSchuman/Policy/wiki/Appropriations-Tracking#fy-2023)
 * FY 2022
 * FY 2021
 * FY 2020
