@@ -1,6 +1,61 @@
 This page consolidates Legislative Branch appropriations documents for Fiscal Years 2013-2020, including budget requests, hearing records, introduced legislation, enacted legislation, bill reports, and more -- all in one place.
 
-# Fiscal Year 2024 — 118th Congress, Second Session
+# Fiscal Year 2025 - 118th Congress, Second Session
+
+## Information Trackers
+* List of Members of the House and Senate Appropriations Committee and their Subcommittee Assignments -- TK
+* Calendar of FY 2025 House and Senate Appropriations Testimony and Hearing Deadlines -- TK
+
+## Requests and Deliberations
+
+## Agency and Office Written Testimony and Budget Justifications
+
+* Architect of the Capitol: CBJ | House | Senate
+* Chief Administrative Officer of the House: CBJ | House
+* Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | House | Senate
+* Clerk of the House: CBJ | House
+* Congressional Research Service: CBJ | House | Senate
+* Government Accountability Office: CBJ | House | Senate
+* Library of Congress: CBJ | House | Senate
+* Office of Congressional Workplace Rights: CBJ | House
+* Sergeant at Arms of the House: CBJ | House
+* Sergeant at Arms of the Senate: CBJ | Senate
+* US Capitol Police: CBJ | House | Senate
+
+## Aggregated Appropriations Requests for FY 2025
+
+* Popvox Foundation TK
+
+## Legislative Branch Appropriations Bills
+
+House Bill as Introduced (prior to House subcommittee consideration): bill text | bill summary
+House Report As Introduced (released prior to full committee consideration): report
+
+Senate bill as Introduced (prior to subcommittee consideration: bill text | bill summary
+Senate report as introduced (released with full committee consideration): report
+
+### House
+
+Subcommittee Print -- TK
+Part I: Justification of the Budget Estimates
+Part II: Record of the FY 2024 Leg Branch Appropriations Requests Hearings
+
+### Senate
+
+Subcommittee print -- not available yet
+Record of the FY 2024 Leg Branch Appropriations Request Hearings
+
+### Member Testimony
+TK
+
+### House Public Witness Testimony
+TK
+
+## Senate Public Witness Testimony
+TK
+
+
+# Fiscal Year 2024 — 118th Congress, First Session
 
 ## Information Trackers
 * List of [Members of the House and Senate Appropriations Committee and their Subcommittee Assignments](https://firstbranchforecast.com/2023/03/15/tracker-list-of-appropriations-committee-members-for-fy-2024/)
@@ -59,12 +114,12 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * House Subcommittee Bill -- 
 * * Released prior to House subcommittee consideration on 5/16/2023: [bill text](https://docs.house.gov/meetings/AP/AP24/20230517/115986/BILLS-118--AP--LegBranch-FY24LegBranchSubcommitteeMark.pdf); [bill summary](https://appropriations.house.gov/sites/republicans.appropriations.house.gov/files/documents/FY24%20Legislative%20Branch%20-%20Bill%20Summary_0.pdf)
 * Senate Subcommittee Bill -- _not introduced yet_
-* Enacted law -- _not introduced yet_
+* Enacted law -- [HR 2882](https://www.congress.gov/bill/118th-congress/house-bill/2882)
 
 #### Bill Reports
-* House Committee report -- _not introduced yet_
-* Senate Committee report -- _not introduced yet_
-* Joint Explanatory Statement -- _not introduced yet_
+* House Committee report -- [H. Rept. 118-120](https://www.congress.gov/118/crpt/hrpt120/CRPT-118hrpt120.pdf)
+* Senate Committee report -- [S. Rept. 118-60](https://www.congress.gov/118/crpt/srpt60/CRPT-118srpt60.pdf)
+* Joint Explanatory Statement -- [available here](https://docs.house.gov/billsthisweek/20240318/Division%20E%20LB.pdf)
 
 #### Continuing Resolution(s)
 * 
