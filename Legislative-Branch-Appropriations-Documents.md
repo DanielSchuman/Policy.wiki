@@ -121,6 +121,8 @@ Record of the Fiscal Year 2024 Legislative Branch Appropriations Requests Hearin
 * Senate Committee report -- [S. Rept. 118-60](https://www.congress.gov/118/crpt/srpt60/CRPT-118srpt60.pdf)
 * Joint Explanatory Statement -- [available here](https://docs.house.gov/billsthisweek/20240318/Division%20E%20LB.pdf)
 
+* [Summary of Enacted Legislation](https://appropriations.house.gov/sites/republicans.appropriations.house.gov/files/Second%20FY24%20Package%20-%20Further%20Consolidated%20Appropriations%20Act%2C%202024.pdf)
+
 #### Continuing Resolution(s)
 * 
 
