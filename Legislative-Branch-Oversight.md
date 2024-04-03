@@ -1,7 +1,8 @@
 #118th Congress
 ##2024
 * "**Safety on Capitol Hill: DC Crime's Impact on Congressional Operations and Visitors**" -- Full Committee (March 21, 2024): [Docs.House.Gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117006) | Video| Transcript
-* "**Full Committee Markup of Various Measures**" -- Electronic Filing of Electioneering Communication Reports Act, Hiring Preference for Veterans and Americans with Disabilities Act, End Zuckerbucks Act, HR. 4486, End Zuckerbucks Act of 2024, Electronic Filing of Electioneering Communications Reports Act : [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116864) | Video | Transcript
+* "**Full Committee Markup of Various Measures**" -- Full Committee (February 14, 2024) Electronic Filing of Electioneering Communication Reports Act, Hiring Preference for Veterans and Americans with Disabilities Act, End Zuckerbucks Act, HR. 4486, End Zuckerbucks Act of 2024, Electronic Filing of Electioneering Communications Reports Act: [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116864) | Video | Transcript
+* "**Artificial Intelligence (AI): Innovations within the Legislative Branch** -- Admin Oversight Subcommittee (January 30, 2024) -- various flash reports on AI: [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116707) | Video | Transcript
 
 ##2023
 * "**Oversight of the Smithsonian Institution**" -- Full Committee (December 12, 2023): [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116621) | Video | Transcript
