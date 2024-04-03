@@ -1,0 +1,4 @@
+#118th Congress
+* "Safety on Capitol Hill: DC Crime's Impact on Congressional Operations and Visitors" -- Full Committee (March 21, 2024): [Docs.House.Gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117006) | Video| Transcript
+* "American Confidence in Elections: Confronting Zuckerbucks, Private Funding of Election Administration" -- Full Committee (February 7, 2024): [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116804) | Video | Transcript 
+* "Full Committee Markup of Various Measures" -- Electronic Filing of Electioneering Communication Reports Act, Hiring Preference for Veterans and Americans with Disabilities Act, End Zuckerbucks Act, HR. 4486, End Zuckerbucks Act of 2024, Electronic Filing of Electioneering Communications Reports Act : [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116864) | Video | Transcript
