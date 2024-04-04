@@ -12,15 +12,16 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 * Architect of the Capitol: CBJ | House | Senate
 * Chief Administrative Officer of the House: CBJ | House
-* Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | House | Senate
 * Clerk of the House: CBJ | House
+* Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | Senate
 * Congressional Research Service: CBJ | House | Senate
-* Government Accountability Office: CBJ | House | Senate
+* Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | Senate
+* Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | Senate
 * Library of Congress: CBJ | House | Senate
 * Office of Congressional Workplace Rights: CBJ | House
 * Sergeant at Arms of the House: CBJ | House
 * Sergeant at Arms of the Senate: CBJ | Senate
-* US Capitol Police: CBJ | House | Senate
+* US Capitol Police: CBJ | [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117081) | Senate
 
 ## Aggregated Appropriations Requests for FY 2025
 
