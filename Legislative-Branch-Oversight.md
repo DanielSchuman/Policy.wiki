@@ -1,4 +1,4 @@
-# 118th Congress
+# 118th Congress: House Administration Committee
 ## 2024
 * "**Safety on Capitol Hill: DC Crime's Impact on Congressional Operations and Visitors**" -- Full Committee (March 21, 2024): [Docs.House.Gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117006) | Video| Transcript | [Congress.gov](https://www.congress.gov/event/118th-congress/house-event/117006)
 * "**Legislative Proposals to Support Modernizing the Congressional Research Service and the Use of Federal Data** -- Admin Modernization Committee (March 20, 2024) -- make CONAN digital-only; modernize CRS access to data; evidence-based policymaking  : [Docs.House.gov]() | [Committee Webpage](https://cha.house.gov/hearings?ID=91FE17EE-9EA9-446C-9FCF-032F5DAF9F78) | [Video](https://www.youtube.com/live/pDdB0CJeRFU?feature=share) | Transcript | [Congress.gov](https://www.congress.gov/event/118th-congress/house-event/116991)
@@ -34,6 +34,26 @@
 * "**The Looking Ahead Series: The Architect of the Capitol’s Strategic Plan for the 118th Congress** -- Full Committee (February 9, 2023): [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115282) | Video | [Transcript](https://www.congress.gov/event/118th-congress/house-event/115282/text) | [Congress.gov](https://www.congress.gov/event/118th-congress/house-event/115282)
 * "**Full Committee Organizational Meeting** -- Full Committee (February 2, 2023) -- various resolutions, including committee rules, appointments, parking policy, harassment training: [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=115274) | Video | [Transcript](https://www.congress.gov/event/118th-congress/house-event/115274/text)
 
+# 118th Congress: Senate Rules Committee
+## 2024
 
-Template:
-* "** ** -- Full Committee (): [Docs.House.gov]() | [Committee Webpage]() | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Oversight of the Smithsonian Institution** -- Full Committee (April 9, 2024) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**The Use of Artificial Intelligence at the Library of Congress, Government Publishing Office, and Smithsonian Institution**  (January 24, 2024) -- [Full Committee](https://www.rules.senate.gov/hearings/the-use-of-artificial-intelligence-at-the-library-of-congress-government-publishing-office-and-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
+
+## 2023
+* "**Oversight of the U.S. Government Publishing Office** -- Full Committee ([date](https://www.rules.senate.gov/hearings/oversight-of-the-us-government-publishing-office)) | [Committee Webpage](https://www.rules.senate.gov/hearings/04/02/2024/oversight-of-the-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Business Meeting** -- Full Committee (November 14, 2023) -- resolution on providing for the consideration of military nominations en bloc | [Committee Webpage](https://www.rules.senate.gov/hearings/04/02/2024/oversight-of-the-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Oversight of the Capitol Police Board** -- Joint Committee (June 26th 2023) | [Committee Webpage](https://www.rules.senate.gov/hearings/oversight-of-the-library-of-congress) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Oversight of the Library of Congress** -- Full Committee (May 10, 2023) | [Committee Webpage](https://www.rules.senate.gov/hearings/04/02/2024/oversight-of-the-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Joint Committee on Printing** -- Full Committee (March 8, 2023) | [Committee Webpage](https://www.rules.senate.gov/hearings/03/01/2023/joint-committee-on-printing) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Joint Committee on the Library** -- Full Committee (March 8, 2023) | [Committee Webpage](https://www.rules.senate.gov/hearings/03/01/2023/joint-committee-on-the-library) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Business Meeting** -- Full Committee (February 13, 2023) -- committee rules and budget resolution, omnibus committee funding resolution| [Committee Webpage](https://www.rules.senate.gov/hearings/02/07/2023/business-meeting) | [Video]() | [Transcript]() | [Congress.gov]()
+
+
+
+Template House:
+* "** ** -- Full Committee (date) | [Docs.House.gov]() | [Committee Webpage]() | [Video]() | [Transcript]() | [Congress.gov]()
+
+Template Senate:
+* "** ** -- Full Committee (date) | [Committee Webpage](https://www.rules.senate.gov/hearings/04/02/2024/oversight-of-the-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
+
