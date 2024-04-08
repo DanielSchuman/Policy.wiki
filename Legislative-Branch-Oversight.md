@@ -37,7 +37,7 @@
 # 118th Congress: Senate Rules Committee
 ## 2024
 
-* "**Oversight of the Smithsonian Institution** -- Full Committee (April 9, 2024) | [Video]() | [Transcript]() | [Congress.gov]()
+* "**Oversight of the Smithsonian Institution** -- Full Committee (April 9, 2024) | [Video]() | [Transcript](https://www.congress.gov/event/118th-congress/senate-event/LC72480/text) | [Congress.gov]()
 * "**The Use of Artificial Intelligence at the Library of Congress, Government Publishing Office, and Smithsonian Institution**  (January 24, 2024) -- [Full Committee](https://www.rules.senate.gov/hearings/the-use-of-artificial-intelligence-at-the-library-of-congress-government-publishing-office-and-smithsonian-institution) | [Video]() | [Transcript]() | [Congress.gov]()
 
 ## 2023
