@@ -10,18 +10,21 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Agency and Office Written Testimony and Budget Justifications
 
-* Architect of the Capitol: CBJ | House | Senate
+* Architect of the Capitol: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-DiPietroJ-20240416.pdf) | Senate
 * Chief Administrative Officer of the House: CBJ | House
 * Clerk of the House: CBJ | House
 * Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | Senate
-* Congressional Research Service: CBJ | House | Senate
+* Congressional Office for International Leadership: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-SargusJ-20240416.pdf) 
+* Congressional Research Service: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-NewlenR-20240416.pdf) | Senate
 * Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | Senate
 * Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | Senate
-* Library of Congress: CBJ | House | Senate
-* Office of Congressional Workplace Rights: CBJ | House
+* Library of Congress: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-HaydenC-20240416.pdf) | Senate
+* Office of Congressional Workplace Rights: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-CraneM-20240416.pdf) | Senate
 * Sergeant at Arms of the House: CBJ | House
 * Sergeant at Arms of the Senate: CBJ | Senate
+* Stennis Center: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-PughB-20240416.pdf) | Senate
 * US Capitol Police: CBJ | [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117081) | Senate
+* US Copyright Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-PerlmutterS-20240416.pdf) | Senate
 
 ## Aggregated Appropriations Requests for FY 2025
 
@@ -47,7 +50,8 @@ Subcommittee print -- not available yet
 Record of the FY 2024 Leg Branch Appropriations Request Hearings
 
 ### Member Testimony
-TK
+* The Honorable Derek Kilmer
+* The Honorable [Jasmine Crockett](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-CrockettJ-20240417.pdf)
 
 ### House Public Witness Testimony
 TK
