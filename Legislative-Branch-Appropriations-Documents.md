@@ -11,16 +11,20 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 ## Agency and Office Written Testimony and Budget Justifications
 
 * Architect of the Capitol: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-DiPietroJ-20240416.pdf) | Senate
-* Chief Administrative Officer of the House: CBJ | House
-* Clerk of the House: CBJ | House
+* Chief Administrative Officer of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-SzpindorC-20240417.pdf)
+* Clerk of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-McCumberK-20240417.pdf)
 * Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | Senate
 * Congressional Office for International Leadership: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-SargusJ-20240416.pdf) 
 * Congressional Research Service: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-NewlenR-20240416.pdf) | Senate
 * Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | Senate
 * Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | Senate
+* House Office of Inspector General: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-PicollaJ-20240417.pdf)
 * Library of Congress: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-HaydenC-20240416.pdf) | Senate
 * Office of Congressional Workplace Rights: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-CraneM-20240416.pdf) | Senate
-* Sergeant at Arms of the House: CBJ | House
+* Office of General Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-BerryM-20240417.pdf)
+* Office of Law Revision Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-SeepR-20240417.pdf)
+* Office of Legislative Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-BallouE-20240417.pdf)
+* Sergeant at Arms of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-McFarlandW-20240417.pdf)
 * Sergeant at Arms of the Senate: CBJ | Senate
 * Stennis Center: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-PughB-20240416.pdf) | Senate
 * US Capitol Police: CBJ | [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117081) | Senate
