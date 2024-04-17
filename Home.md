@@ -10,7 +10,7 @@ Welcome to the Policy wiki! This is where I keep resources on policy issues on w
 * [Unionization in Congress](https://github.com/DanielSchuman/Policy/wiki/Unionization-in-Congress)
 * [Unions in Congress](https://github.com/DanielSchuman/Policy/wiki/Unions-in-Congress)
 * [Resources for newly elected members](https://github.com/DanielSchuman/Policy/wiki/Resources-for-Newly-Elected-Members)
-* [Congressional Clearances](https://github.com/DanielSchuman/Policy/wiki/Congressional Clearances)
+* [Congressional Clearances](https://github.com/DanielSchuman/Policy/wiki/Congressional-Clearances)
 
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
