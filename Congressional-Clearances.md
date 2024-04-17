@@ -9,10 +9,11 @@ A resource page on efforts to provide some or all Congressional staff with TS/SC
 * "[Reducing Overclassification Through Accountability](https://www.brennancenter.org/sites/default/files/2019-08/Report_Reducing_Overclassification.pdf)"  Elizabeth Goitein and David M. Shapiro (2011)
 * "[Protection of Classified Information by Congress: Practices and Proposals](https://www.everycrsreport.com/reports/RS20748.html#ifn6) (2011) -- see in particular footnote 6 -- Congressional Research Service
 * "[Congress as a Consumer of Intelligence Information](https://www.everycrsreport.com/reports/R40136.html) (2011) Congressional Research Service
-* "[Executive Branch Classified National Security Information and Congress(https://www.archives.gov/files/declassification/pidb/meetings/06-22-07-carpenter.pdf)" (June 2007) Information Security Oversight Office for the Public Declassification Board
+* "[Executive Branch Classified National Security Information and Congress](https://www.archives.gov/files/declassification/pidb/meetings/06-22-07-carpenter.pdf)" (June 2007) Information Security Oversight Office for the Public Declassification Board
 * "[Congress as a User of Intelligence](https://web.archive.org/web/20170312062506/https://www.cia.gov/library/center-for-the-study-of-intelligence/kent-csi/vol41no5/pdf/v41i5a02p.pdf)" by L. Britt Snider, Special Counsel to the Director of Central Intelligence
 * "[The Church Committee Report](https://www.intelligence.senate.gov/resources/intelligence-related-commissions)" (1975-1976)
 * "[The Pike Committee Report](https://search.worldcat.org/title/cia-the-pike-report/oclc/3707054) (1977)
+* "[To Create a Senate Select Committee on Intelligence: A Legislative History of Senate Resolution 400](https://sgp.fas.org/crs/intel/76-149.pdf) (August 12, 1976) by the Congressional Research Service
 
 
 # Other Documents
@@ -30,9 +31,11 @@ A resource page on efforts to provide some or all Congressional staff with TS/SC
 * "[Strengthening Congressional Oversight of the Intelligence Community](https://s3.amazonaws.com/demandprogress/letters/Strengthening_Congressional_Oversight_of_the_IC_Letter_Sept_2016.pdf) (September 13, 2016) by 36 organizations
 
 # Legislation and Testimony
+* [Amendment Offered by The Hon. Susan Davis to Rules Committee Print 116-22 to Require a Report on the Number of Staff with Clearances](https://amendments-rules.house.gov/amendments/DAVICA_024_xml%5B2%5D71019180323323.pdf) -- this was an unsucessful amendment to the [NDAA for FY2020](https://rules.house.gov/bill/116/hr-3494) 
 * [Committee Report Accompanying the House Legislative Branch Appropriations Bill, 2020 (H. Rept. 116-64)](https://congress.gov/116/crpt/hrpt64/CRPT-116hrpt64.pdf) -- see page 9, where the committee requests the House Sergeant at Arms provide an unclassified report on the average and median length of time required to obtain security clearances
 * [Testimony of the Hon. Susan Davis before the House Appropriations Leg Branch Subcommittee](https://docs.house.gov/meetings/ap/ap24/20190402/109211/hhrg-116-ap24-wstate-d000598-20190402.pdf) (April 2, 2019)
 * [Testimony of Mandy Smithberger before House Legislative Branch Appropriations concerning a public-facing report on the costs of providing TS/SCI clearances to one staff member for every member of the House](https://docs.house.gov/meetings/ap/ap24/20190402/109212/hhrg-116-ap24-wstate-smithbergerm-20190402.pdf) (April 2, 2019) by Mandy Smithberger
+* [S. Res 243: A resolution to establish the Office of Senate Security](https://www.congress.gov/bill/100th-congress/senate-resolution/243) (1987) and [accompanying debate](https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt14/pdf/GPO-CRECB-1987-pt14-1-1.pdf) on pp. 18506-18507
 
 # News Coverage 
 * "[In Wake of Pentagon leak, 'antiquated' staff clearance system looks hard to change: Senstivie compartmented information often unavailable to House staff](https://rollcall.com/2023/04/27/in-wake-of-pentagon-leak-antiquated-staff-clearance-system-looks-hard-to-change/) (April 27, 2023) by Justin Papp
