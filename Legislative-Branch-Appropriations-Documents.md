@@ -71,11 +71,24 @@ Subcommittee print -- not available yet
 Record of the FY 2024 Leg Branch Appropriations Request Hearings
 
 ### Member Testimony
-* The Honorable Derek Kilmer
+* The Honorable [Derek Kilmer](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-KilmerD-20240417.pdf)
 * The Honorable [Jasmine Crockett](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-CrockettJ-20240417.pdf)
+* The Honorable [Mark Takano](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-TakanoM-20240417.pdf)
+* The Honorable [Silvia Garcia](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-G000587-20240417.pdf)
 
 ### House Public Witness Testimony
-TK
+* [Daniel Schuman](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-SchumanD-20240417.pdf)
+* [John Rackey, BPC](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-RackeyJ-20240417.pdf)
+* [Zach Graves, FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-GravesZ-20240417.pdf)
+* [Anne Meeker, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-MeekerA-20240417.pdf)
+* [Dan Lips, the FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-LipsD-20240417.pdf)
+* [Aubrey Wilson, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-WilsonA-20240417.pdf)
+* [Taylor Swift, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-SwiftT-20240417.pdf)
+* [Debra Perlin, CREW](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-PerlinD-20240417.pdf)
+* [Gabriella Cantor, CREW](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-CantorG-20240417.pdf)
+* [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-McClanahanK-20240417.pdf)
+* [Joshua Manuel Bonet, Issue One](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-BonetJ-20240417.pdf)
+
 
 ## Senate Public Witness Testimony
 TK
