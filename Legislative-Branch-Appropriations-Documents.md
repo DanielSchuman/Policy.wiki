@@ -22,6 +22,8 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 ## Information Trackers
 * List of Members of the House and Senate Appropriations Committee and their Subcommittee Assignments -- TK
 * Calendar of FY 2025 House and Senate Appropriations Testimony and Hearing Deadlines -- TK
+* Budget Estimate FY 2025 Contained in the [President Budget](https://www.whitehouse.gov/wp-content/uploads/2024/03/leg_fy2025.pdf)
+* Federal Budget by Agency and Account, FY 2025 [starts on page 2](https://www.whitehouse.gov/wp-content/uploads/2024/03/26-1_fy2025.pdf)
 
 ## Requests and Deliberations
 
