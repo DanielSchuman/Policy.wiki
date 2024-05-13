@@ -32,11 +32,11 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * Architect of the Capitol: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-DiPietroJ-20240416.pdf) | Senate
 * Chief Administrative Officer of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-SzpindorC-20240417.pdf)
 * Clerk of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-McCumberK-20240417.pdf)
-* Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | Senate
+* Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony44.pdf)
 * Congressional Office for International Leadership: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-SargusJ-20240416.pdf) 
 * Congressional Research Service: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-NewlenR-20240416.pdf) | Senate
-* Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | Senate
-* Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | Senate
+* Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony46.pdf)
+* Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony47.pdf)
 * House Office of Inspector General: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-PicollaJ-20240417.pdf)
 * Library of Congress: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-HaydenC-20240416.pdf) | Senate
 * Office of Congressional Workplace Rights: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-CraneM-20240416.pdf) | Senate
