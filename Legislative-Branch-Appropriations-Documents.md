@@ -55,7 +55,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Legislative Branch Appropriations Bills
 
-House Bill as Introduced (prior to House subcommittee consideration): bill text | bill summary
+House Bill as Introduced (prior to House subcommittee consideration): [bill text](https://docs.house.gov/meetings/AP/AP24/20240523/117366/BILLS-118-SC-AP-FY2025-LegBranch-FY25LegBranchSubcommitteeMark.pdf) | [bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-legislative-branch-bill-summary.pdf)
 House Report As Introduced (released prior to full committee consideration): report
 
 Senate bill as Introduced (prior to subcommittee consideration: bill text | bill summary
