@@ -51,12 +51,17 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Aggregated Appropriations Requests for FY 2025
 
-* Popvox Foundation TK
+* Aggregate Appropriations Requests TK
 
 ## Legislative Branch Appropriations Bills
 
-House Bill as Introduced (prior to House subcommittee consideration): [bill text](https://docs.house.gov/meetings/AP/AP24/20240523/117366/BILLS-118-SC-AP-FY2025-LegBranch-FY25LegBranchSubcommitteeMark.pdf) | [bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-legislative-branch-bill-summary.pdf)
-House Report As Introduced (released prior to full committee consideration): report
+**House**: 
+* House Bill as Introduced (prior to House subcommittee consideration): [bill text](https://docs.house.gov/meetings/AP/AP24/20240523/117366/BILLS-118-SC-AP-FY2025-LegBranch-FY25LegBranchSubcommitteeMark.pdf) | [bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-legislative-branch-bill-summary.pdf)
+* House Report As Introduced (released prior to full committee consideration): [report]()
+* House Bill considered by the full committee: [bill text](https://docs.house.gov/meetings/AP/AP00/20240613/117435/HMKP-118-AP00-20240613-SD004.pdf) | [report language](https://docs.house.gov/meetings/AP/AP00/20240613/117435/HMKP-118-AP00-20240613-SD004.pdf) | [bill summary](https://appropriations.house.gov/sites/evo-subsites/appropriations.house.gov/files/evo-media-document/fy25-legislative-branch-full-committee-bill-summary.pdf)
+* Amendments adopted in committee: [managers' amendment](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-leg-branch-valadao-1-managers-amendment.pdf)
+* Amendments offered and withdrawn in committee: [creating a chief AI officer](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-leg-branch-morelle-1.pdf), [allowing for Jan 6th defendants to reimburse the AOC](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-leg-branch-morelle-2.pdf)
+* Amendments that failed: [omnibus to restore the ODI, strike provisions that allow doctors/dentists to receive outside funds, regarding marriage between one man and one woman, no DEI funds, long term leases](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-leg-branch-espaillat-1.pdf), [DACA](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy25-leg-branch-aguilar-1.pdf)
 
 Senate bill as Introduced (prior to subcommittee consideration: bill text | bill summary
 Senate report as introduced (released with full committee consideration): report
