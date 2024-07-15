@@ -3,7 +3,7 @@
 </p>
 
 
-Welcome to LegWiki! This is where I keep resources on policy issues on which I'm working. Most of the information relates to work by the American Governance Institute. Many of our finished reports can be found at firstbranchforecast.com.
+Welcome to LegWiki! This is where I keep resources on policy issues on which I'm working. Most of the information relates to work by the American Governance Institute. Many of our finished reports can be found at firstbranchforecast.com. The URL for this page is <a href="https://legwiki.org/">legwiki.org</a>.
 
 ## Topical Research
 * [US Capitol Police](https://github.com/DanielSchuman/Policy/wiki/Capitol-Police)
