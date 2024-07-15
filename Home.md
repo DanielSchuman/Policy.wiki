@@ -1,4 +1,4 @@
-![LegWiki.org Logo](https://i0.wp.com/americalabs.org/wp-content/uploads/2024/07/LegWiki-Inverted-Color.png?w=210)
+![LegWiki.org Logo](https://i0.wp.com/americalabs.org/wp-content/uploads/2024/07/LegWiki-Inverted-Color.png?w=320)
 
 Welcome to LegWiki! This is where I keep resources on policy issues on which I'm working. Most of the information relates to work by the American Governance Institute. Many of our finished reports can be found at firstbranchforecast.com.
 
