@@ -1,7 +1,5 @@
-![LegWiki.org Logo](https://i0.wp.com/americalabs.org/wp-content/uploads/2024/07/LegWiki-Inverted-Color.png?w=320)
-
 <p align="center">
-  <img src="https://i0.wp.com/americalabs.org/wp-content/uploads/2024/07/LegWiki-Inverted-Color.png?w=320" />
+  <img src="https://i0.wp.com/americalabs.org/wp-content/uploads/2024/07/LegWiki-Inverted-Color.png?w=320" alt="LegWiki.org Logo">
 </p>
 
 
