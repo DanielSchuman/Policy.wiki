@@ -6,7 +6,7 @@
 * [Other Resources and Historic Reports](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#other-resources--historic-reports)
 
 ## Civil Society Proposals
-###119th Congress
+### 119th Congress
 * **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
 
 
@@ -70,6 +70,9 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * Letter from 8 Democrats on HPSCI on Security Clearances for Staff ([2016-03-22](https://s3.amazonaws.com/demandprogress/documents/2016-03-22_House_Intel_Members_request_staff_designees.pdf))
 
 ## News Stories
+### 2024
+* **Rules rumination for the next Congress**, Katherine Tully-McManus, Politico ([https://www.politico.com/newsletters/inside-congress/2024/08/06/rules-rumination-for-the-next-congress-00172906](August 6, 2024))
+
 ### 2018
 * **More Problem Solvers Members Pledge to Tie Speaker Vote to Rule Changes**, Lindsey McPherson, Roll Call ([2018-09-27](https://www.rollcall.com/news/politics/problem-solvers-members-pledge-tie-speaker-vote-rule-changes))
 * **A New Petition From House Democrats Could Complicate Nancy Pelosi’s Future**, Elaina Plott, The Atlantic ([2018-09-19](https://www.theatlantic.com/politics/archive/2018/09/nancy-pelosi-house-democrats/570781/))
