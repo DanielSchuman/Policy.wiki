@@ -6,6 +6,10 @@
 * [Other Resources and Historic Reports](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#other-resources--historic-reports)
 
 ## Civil Society Proposals
+###119th Congress
+* **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
+
+
 ### 118th Congress
 * **Bipartisan Recommendations to Reform the House Rules** Jointly issued by Demand Progress and the Lincoln Network ([November 2022](https://s3.amazonaws.com/demandprogress/reports/Bipartisan_House_Rules_Recommendations_118th_Congress.pdf))
 * **Modernizing the People’s House: Reform Proposals for the New Congress** Issued by the Lincoln Network ([November 2020](https://lincolnpolicy.org/wp-content/uploads/2022/11/ModernizationRecsFinal-1.pdf))
