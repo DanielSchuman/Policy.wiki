@@ -150,12 +150,6 @@
 
 * Follow the Republican lawsuit challenging proxy voting (McCarthy v. Pelosi) [here](https://web.archive.org/web/20230326144220/https://www.courtlistener.com/docket/17193884/mccarthy-v-pelosi/?order_by=desc).
 
-## Research
-
-* “[Continuity of Congress: A Timeline of Remote Deliberations and Voting](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/05/01/continuity-of-congress-a-timeline-of-remote-deliberations-and-voting/#more-2460),” Taylor J. Swift, First Branch Forecast (updated weekly)
-
-* “[Where Each Member of Congress Stands on Remote Voting,](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/04/01/where-each-member-stands-on-remote-voting-in-congress-4/)” Demand Progress (continuously updated)
-
 # Constitutionality
 
 * [Decision of GOP lawsuit against remote covid voting rules in House of Representatives,](https://web.archive.org/web/20230326144220/https://www.cadc.uscourts.gov/internet/opinions.nsf/0/9B22C2D63E3CE68385258718005123FA/$file/20-5240-1906976.pdf) States Court of Appeals For The District of District Circuit (July 20, 2021)
@@ -267,6 +261,10 @@
 * Resource Webpage: “[Technology Transfer for Remote Parliamentary Systems](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/index_eng.html),” Federal Senate of Brazil (includes “[Manual of Technology Transfer for Remote Sessions](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/pdf/SDR_SF_DS_V162_eng.pdf)” and “[Voting Panel - Parliaments Template](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/pdf/Voting_Panel.xlsx)”)
 
 # Research
+
+* “[Continuity of Congress: A Timeline of Remote Deliberations and Voting](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/05/01/continuity-of-congress-a-timeline-of-remote-deliberations-and-voting/#more-2460),” Taylor J. Swift, First Branch Forecast (updated weekly)
+
+* “[Where Each Member of Congress Stands on Remote Voting,](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/04/01/where-each-member-stands-on-remote-voting-in-congress-4/)” Demand Progress (continuously updated)
 
 * “[Quorum Requirements During the Pandemic and Potential Future Implications](https://web.archive.org/web/20230326144220/https://www.yalejreg.com/nc/quorum-requirements-during-the-pandemic-and-potential-future-implications/),” Sam Wice, Yale Journal on Regulation (April 6, 2020)
 
