@@ -8,6 +8,8 @@
 ## Civil Society Proposals
 ### 119th Congress
 * **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
+* **Governing the House with Multiple Parties** New America Foundation ([August 2024](https://www.newamerica.org/political-reform/reports/governing-the-house-with-multiple-parties/))
+* **119th House Rules Recommendations** POPVOX Foundation ([August 2024](https://static1.squarespace.com/static/60450e1de0fb2a6f5771b1be/t/66bcbeec4325c86d25e7f6d8/1723645677458/119th_House_Rules_Recommendations.pdf))
 
 
 ### 118th Congress
