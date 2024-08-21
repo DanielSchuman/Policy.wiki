@@ -1,6 +1,20 @@
-# Index
-* Congressional Actions
-* * House of Representatives
+# [Index]()
+* [Congressional Actions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#congressional-actions)
+  * [House of Representatives](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#house-of-representatives)
+    * [117th Congress COVID-related Rules and Announcements](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#117th-congress-covid-related-rules-and-announcements)
+    * [117th Congress Remote Voting Notices & Extensions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#117th-congress-remote-voting-notices--extensions)
+    * [116th Congress Remote Voting Notices & Extensions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#116th-congress-remote-voting-notices--extensions)
+    * [116th Congress Additional Materials and Provisions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#116th-congress-additional-materials-and-provisions)
+  * [Senate](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#senate)
+* [Litigation](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#litigation)
+* [Research](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#research)
+* [Constitutionality](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#constitutionality)
+* [Implementation of Remote Proceedings](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#implementation-of-remote-proceedings)
+* [Video Briefings & Simulations](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#video-briefings--simulations)
+* [State and International](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#state-and-international)
+* [Research](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#research-1)
+* [Opinions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#opinions)
+* [News](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#news)
 
 # Congressional Actions
 
