@@ -1,6 +1,6 @@
 # Congressional Actions
 
-## ~ House of Representatives ~
+## House of Representatives
 
 ### 117th Congress COVID-related Rules and Announcements:
 
@@ -114,7 +114,7 @@
 
 * [Coronavirus Information and FAQs](https://web.archive.org/web/20230326144220/https://cha.house.gov/coronavirus) (including guidance for House Offices) Committee on House Administration (constantly updated)
 
-### ~ Senate ~
+## Senate
 
 * [S.Res.201](https://web.archive.org/web/20230326144220/https://www.congress.gov/bill/117th-congress/senate-resolution/201?q=%7B%22search%22%3A%5B%22s%20res%20201%22%5D%7D&r=1&s=2) - A resolution amending the Standing Rules of the Senate to enable the participation of absent Senators during a national crisis. (April 29, 2021)
 
@@ -128,17 +128,17 @@
 
 * “[S. Res 548, A resolution amending the Standing Rules of the Senate to enable the participation of absent Senators during a national crisis](https://web.archive.org/web/20230326144220/https://www.congress.gov/bill/116th-congress/senate-resolution/548/cosponsors),” introduced by Sens. Portman and Durbin  (March 19, 2020)
 
-## ~ Litigation ~
+# Litigation
 
 * Follow the Republican lawsuit challenging proxy voting (McCarthy v. Pelosi) [here](https://web.archive.org/web/20230326144220/https://www.courtlistener.com/docket/17193884/mccarthy-v-pelosi/?order_by=desc).
 
-### ~ Research ~
+## Research
 
 * “[Continuity of Congress: A Timeline of Remote Deliberations and Voting](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/05/01/continuity-of-congress-a-timeline-of-remote-deliberations-and-voting/#more-2460),” Taylor J. Swift, First Branch Forecast (updated weekly)
 
 * “[Where Each Member of Congress Stands on Remote Voting,](https://web.archive.org/web/20230326144220/https://firstbranchforecast.com/2020/04/01/where-each-member-stands-on-remote-voting-in-congress-4/)” Demand Progress (continuously updated)
 
-## Constitutionality
+# Constitutionality
 
 * [Decision of GOP lawsuit against remote covid voting rules in House of Representatives,](https://web.archive.org/web/20230326144220/https://www.cadc.uscourts.gov/internet/opinions.nsf/0/9B22C2D63E3CE68385258718005123FA/$file/20-5240-1906976.pdf) States Court of Appeals For The District of District Circuit (July 20, 2021)
 
@@ -158,7 +158,7 @@
 
 * “[The Constitutionality of Remote Voting](https://web.archive.org/web/20230326144220/https://www.pointoforder.com/2020/04/11/the-constitutionality-of-remote-voting/),” Michael Stern, Point of Order (April 11, 2020)
 
-## Implementation of Remote Proceedings
+# Implementation of Remote Proceedings
 
 * President [signs into law the first bill passed using proxy voting](https://web.archive.org/web/20230326144220/https://twitter.com/cimarcos/status/1268946244526891013) (House GOP lawsuit challenging constitutionality of proxy voting is pending). (June 5, 2020).
 
@@ -192,7 +192,7 @@
 
 * “[Recommendations to the Select Committee on the Modernization of Congress Regarding First Branch Continuity of Government,](https://web.archive.org/web/20230326144220/https://s3.amazonaws.com/demandprogress/testimony/Recs_to_SCOMC_on_Continuity_of_Government_2019-10-19)” Beeck Center, PopVox and Demand Progress (October 19, 2019)
 
-## Video Briefings & Simulations
+# Video Briefings & Simulations
 
 * Video Briefing: “[Continuity of Congress: Virtual Panel Discussion](https://web.archive.org/web/20230326144220/https://www.youtube.com/watch?feature=youtu.be&v=n0Sfvk7Wrlc),” Future of Democracy Lecture Series, [GovLab et al](https://web.archive.org/web/20230326144220/https://ipk.nyu.edu/events/continuity-of-congress-future-of-democracy-virtual-panel-discussion/) (May 13, 2020)
 
@@ -212,7 +212,7 @@
 
 * Video Briefing: “[Continuity of Congress in the Wake of COVID-19](https://web.archive.org/web/20230326144220/https://www.youtube.com/watch?v=iPDb5jARr3Y&feature=youtu.be&t=0),” featuring Daniel Schuman, Marci Harris, Norm Ornstein, Lorelei Kelly, John Fortier (March 17, 2020)
 
-## State and International
+# State and International
 
 * “[Coronavirus and the Commons: how the hybrid parliament has enabled MPs to operate remotely](https://web.archive.org/web/20230326144220/https://constitution-unit.com/2020/05/13/coronavirus-and-the-commons-how-the-hybrid-parliament-has-enabled-mps-to-operate-remotely/amp/),” The Constitution Unit Blog (May 13, 2020)
 
@@ -248,7 +248,7 @@
 
 * Resource Webpage: “[Technology Transfer for Remote Parliamentary Systems](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/index_eng.html),” Federal Senate of Brazil (includes “[Manual of Technology Transfer for Remote Sessions](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/pdf/SDR_SF_DS_V162_eng.pdf)” and “[Voting Panel - Parliaments Template](https://web.archive.org/web/20230326144220/http://www.senado.leg.br/senado/hotsites/sdr/pdf/Voting_Panel.xlsx)”)
 
-## Research
+# Research
 
 * “[Quorum Requirements During the Pandemic and Potential Future Implications](https://web.archive.org/web/20230326144220/https://www.yalejreg.com/nc/quorum-requirements-during-the-pandemic-and-potential-future-implications/),” Sam Wice, Yale Journal on Regulation (April 6, 2020)
 
@@ -262,7 +262,7 @@
 
 * “[Affected Legislators in the U.S. Congress](https://web.archive.org/web/20230326144220/https://www.govtrack.us/covid-19),” GovTrack (constantly updated)
 
-## Opinions
+# Opinions
 
 * “[The House is at last moving toward being able to govern in a crisis,](https://web.archive.org/web/20230326144220/https://www.washingtonpost.com/opinions/the-house-is-at-last-moving-toward-being-able-to-govern-in-a-crisis/2020/05/13/34956788-9547-11ea-9f5e-56d8239bf9ad_story.html)” Washington Post Editorial Board (May 13, 2020)
 
@@ -292,7 +292,7 @@
 
 * “[Modernizing Congress is a national security imperative,](https://web.archive.org/web/20230326144220/https://thehill.com/opinion/technology/468687-modernizing-congress-is-a-national-security-imperative)” Marci Harris and Lorelei Kelly, the Hill (November 2, 2019)
 
-## News
+# News
 
 * “[Technical difficulties mar several remote hearings](https://web.archive.org/web/20230326144220/https://thehill.com/homenews/house/503315-technical-difficulties-mar-several-remote-house-hearings),” James Bikales, The Hill (June 17, 2020)
 
