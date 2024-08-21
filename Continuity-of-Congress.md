@@ -1,4 +1,7 @@
-# [Index]()
+# About
+The following are resources on Continuity of Congress, including legislative actions, reports & analyses, video briefings, simulated remote proceedings, state & international actions, news, and more. It was compiled from January 2020 until sometime in 2022 as Congress grappled with operating in the wake of the COVID-19 pandemic
+
+# Index
 * [Congressional Actions](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#congressional-actions)
   * [House of Representatives](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#house-of-representatives)
     * [117th Congress COVID-related Rules and Announcements](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress#117th-congress-covid-related-rules-and-announcements)
