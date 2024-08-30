@@ -47,6 +47,10 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * **House Rules Changes: Sunlight’s Proposals for the 112th Congress**. Daniel Schuman is the point of contact. ([2010-09-16](https://s3.amazonaws.com/demandprogress/documents/2010-09-16_Sunlight_Proposal_for_House_Rules_Changes_for_112th_Congress.pdf))
 
 ## Congressional Proposals
+### 118th Congress
+* Proposals for Modernizing House Rules — Summary of Committee Members’ Day Recs for 118th Congress ([2022-12-2](https://firstbranchforecast.com/2022/12/02/proposals-for-modernizing-house-rules-summary-of-committee-members-day-recs-for-118th-congress/))
+* Transcript of the Hearing (including written statements) ([2022-11-22](https://www.congress.gov/117/chrg/CHRG-117hhrg50346/CHRG-117hhrg50346.pdf))
+
 ### 117th Congress
 * Summary of the House Rules Committee Members' Day Hearing ([2020-10-14](https://firstbranchforecast.com/2020/10/14/what-happened-at-the-house-rules-committee-member-day-hearing/))
 * Congressional Progressive Caucus Center "Unrig the Rules Explainer" ([2020-10-06](https://static1.squarespace.com/static/5a5414caf9a61e90a854b98c/t/5f7c80d6a6e4a87041df1a62/1601994966517/6+Potential+Rules+Changes+in+the+117th+Congress.pdf))
