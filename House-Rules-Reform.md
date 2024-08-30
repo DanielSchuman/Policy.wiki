@@ -53,6 +53,7 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 
 ### 117th Congress
 * Summary of the House Rules Committee Members' Day Hearing ([2020-10-14](https://firstbranchforecast.com/2020/10/14/what-happened-at-the-house-rules-committee-member-day-hearing/))
+* Transcript of the Members' Day Hearing ([2020-10-01](https://www.govinfo.gov/content/pkg/CHRG-117hhrg49708/pdf/CHRG-117hhrg49708.pdf))
 * Congressional Progressive Caucus Center "Unrig the Rules Explainer" ([2020-10-06](https://static1.squarespace.com/static/5a5414caf9a61e90a854b98c/t/5f7c80d6a6e4a87041df1a62/1601994966517/6+Potential+Rules+Changes+in+the+117th+Congress.pdf))
 * Rules Committee Members' Day Hearing Video ([2020-10-1](https://rules.house.gov/video/rules-committee-members-day-hearing))
 * Select Committee on the Modernization of Congress [Recommendations](https://modernizecongress.house.gov/recommendations)
