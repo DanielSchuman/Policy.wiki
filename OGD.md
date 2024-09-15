@@ -1,3 +1,8 @@
+# Sixth National Action Plan Curated Resources and Other Open Government Resources
+* Federal Register Notice on 9/12/2024 seeking public comment on the NAP by 11/12/2024. ([9/12/2024](https://www.federalregister.gov/documents/2024/09/12/2024-20702/seeking-public-input-for-the-6th-us-open-government-national-action-plan)) Go here for [submitted comments](https://www.regulations.gov/document/GSA-GSA-2024-0016-0001/comment).
+* Open Government Secretariat email announcement regarding a RFI concerning the 6th NAP. ([9/12/2024](https://groups.google.com/g/us-open-government/c/XjeGoYkV9l0))
+* OGS announcement of newly redesigned website. ([8/29/2024](https://groups.google.com/g/us-open-government/c/NApk-6srHsg)) 
+
 # Civil Society-wide Documents
 * 2023 [Letter to President Biden on Advancing Ambitious New Commitments on Open Government to Defend Democracy](https://governing.digital/letters/letter-to-president-biden-on-advancing-ambitious-new-commitments-on-open-government-to-defend-democracy/)
 * 2021 [Letter to President Biden on Making Transparency a Top Priority](https://knightcolumbia.org/documents/67353af9e3)
