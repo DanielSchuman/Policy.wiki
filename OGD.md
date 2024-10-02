@@ -1,4 +1,5 @@
 # Sixth National Action Plan Curated Resources and Other Open Government Resources
+* Federal Register Notice on 10/1/2024 providing notice of the OG FAC meetings on 10/18/2024 and 10/23/2024. ([10/1/2024](https://www.federalregister.gov/documents/2024/10/01/2024-22406/notice-of-first-and-second-meetings-of-the-open-government-federal-advisory-committee))
 * Federal Register Notice on 9/12/2024 seeking public comment on the NAP by 11/12/2024. ([9/12/2024](https://www.federalregister.gov/documents/2024/09/12/2024-20702/seeking-public-input-for-the-6th-us-open-government-national-action-plan)) Go here for [submitted comments](https://www.regulations.gov/document/GSA-GSA-2024-0016-0001/comment).
 * Open Government Secretariat email announcement regarding a RFI concerning the 6th NAP. ([9/12/2024](https://groups.google.com/g/us-open-government/c/XjeGoYkV9l0))
 * OGS announcement of newly redesigned website. ([8/29/2024](https://groups.google.com/g/us-open-government/c/NApk-6srHsg))
@@ -8,6 +9,7 @@
 * 2023 [Letter to President Biden on Advancing Ambitious New Commitments on Open Government to Defend Democracy](https://governing.digital/letters/letter-to-president-biden-on-advancing-ambitious-new-commitments-on-open-government-to-defend-democracy/)
 * 2021 [Letter to President Biden on Making Transparency a Top Priority](https://knightcolumbia.org/documents/67353af9e3)
 * 2021 [Letter with Open Questions on Transparency](https://governing.digital/letters/letter-to-biden-white-house-on-open-government/)
+* [Blueprint for Accountability](https://blueprintforaccountability.us/)
 * [Accountability 2021](https://web.archive.org/web/20220526043737/https://www.accountability2021.org/open-government/)
 * [Openness Floor (2011): Comments Submitted on the Development of the U.S. Action Plan for the Open Government Partnership by OpenTheGovernment.org, a Coalition Chaired by POGO](https://www.pogo.org/policy-letters/openness-floor)
 * [Presidential Advisory Committee on Open Government (2010)](https://www.pogo.org/policy-letters/pogo-and-partners-call-for-a-presidential-advisory-committee-on-open-government)
