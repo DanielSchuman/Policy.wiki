@@ -2,24 +2,24 @@
 ## Index
 * 119th Congress
   * Official documents
-#### Modernization Recommendations
-### 119th Congress
-#### Official documents
-##### Proposed Amendments to House Democratic Caucus Rules
-##### Proposed Amendments to House Republican Conference Rules
-#### Modernization Recommendations
-### [117th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#117th-congress)
-### [116th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#116th-congress)
-### [115th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#115th-congress)
-### [114th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#114th-congress)
-### [113th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#113th-congress)
-### [112th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#112th-congress)
-### [110th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#110th-congress)
-### [105th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#105th-congress)
-### [104th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#104th-congress)
-### [100th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#100th-congress)
-### [94th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#94th-congress)
-### [Letter & Blogs on Availability of Conference and Caucus Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#letters--blogs-on-availability-of-conference-and-caucus-rules)
+  * Modernization Recommendations
+* 118th Congress
+  * Official documents
+      * Proposed Amendments to House Democratic Caucus Rules
+      * Proposed Amendments to House Republican Conference Rules
+  * Modernization Recommendations
+* [117th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#117th-congress)
+* [116th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#116th-congress)
+* [115th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#115th-congress)
+* [114th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#114th-congress)
+* [113th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#113th-congress)
+* [112th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#112th-congress)
+* [110th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#110th-congress)
+* [105th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#105th-congress)
+* [104th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#104th-congress)
+* [100th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#100th-congress)
+* [94th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#94th-congress)
+* [Letter & Blogs on Availability of Conference and Caucus Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#letters--blogs-on-availability-of-conference-and-caucus-rules)
 
 ## 119th Congress
 ### Official documents
