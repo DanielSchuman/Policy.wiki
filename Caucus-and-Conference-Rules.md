@@ -1,4 +1,3 @@
-# Caucus and Conference Rules
 ## Index
 * [119th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#119th-congress)
   * [Official documents](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#official-documents)
