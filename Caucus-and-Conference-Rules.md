@@ -1,7 +1,7 @@
 # Caucus and Conference Rules
 ## Index
 * 119th Congress
-* **Official documents
+  * Official documents
 #### Modernization Recommendations
 ### 119th Congress
 #### Official documents
