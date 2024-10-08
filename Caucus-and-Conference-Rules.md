@@ -24,7 +24,7 @@
 ### Official documents
 
 ### Modernization Recommendations
-
+* Sen. Lee Letter that proposes decentralizing power inside the Senate Republican Conference ([10/2024](https://www.politico.com/f/?id=00000192-69a8-d5a2-ad93-eda94a5c0000))
 
 
 ## 118th Congress
