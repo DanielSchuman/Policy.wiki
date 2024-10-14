@@ -17,6 +17,7 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [Resources for newly elected members](https://github.com/DanielSchuman/Policy/wiki/Resources-for-Newly-Elected-Members)
 * [Congressional Clearances](https://github.com/DanielSchuman/Policy/wiki/Congressional-Clearances)
 * [Continuity of Congress](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress)
+* [AI in Parliament](https://github.com/DanielSchuman/Policy/wiki/AI-in-Parliament)
 
 ## Congressional Documents
 * [Constitution Annotated](https://github.com/DanielSchuman/Policy/wiki/Constitution-Annotated)
