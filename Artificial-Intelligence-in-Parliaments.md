@@ -9,6 +9,8 @@ The following is a compilation of resources on the use of AI in parliaments arou
 # Case Studies and Implementation
 * *[Key considerations of Artificial Intelligence in parliaments](https://www.bussola-tech.co/key-consideration-ai-parliament)*, Bussola Tech (October 2024)
 * *[Use Cases for AI in Parliament](https://docs.google.com/document/d/1tBRg5CPiW9kBUlrsn5RBpFpaqAVuC9Bk-36w7CkDqf0/edit)*, Inter-Parliamentary Union (continuously updated)
+* *[Using Artificial Intelligence to support parliamentary work](https://comunicazione.camera.it/sites/comunicazione/files/notiz_prima_pag/allegati/Rappporto_IA_ENG_WEB_V2.pdf)*, Chamber of Deputies, Italy (February 2024)
+* *[Guidelines on the Introduction and Use of Artificial Intelligence in the Parliamentary Workspace](https://figshare.com/articles/online_resource/Guidelines_on_the_Introduction_and_Use_of_Artificial_Intelligence_in_the_Parliamentary_Workspace/22687414/1?file=40277062)*, Fotios Fitsilis, Jörn von Lucke, George Mikros, Jonathan Ruckert, João Alberto de Oliveira Lima, Ari Hershowitz, Bruce Philip Todd, Sotiris Leventis (April 2023)
 
 # General Resources
 * [Bussola Tech](https://www.bussola-tech.co/)
@@ -23,3 +25,9 @@ The following is a compilation of resources on the use of AI in parliaments arou
 # Other Notable Documents
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download" (July 25, 2024)
 * US Government [AI Use Case Inventory](https://ai.gov/ai-use-cases/)
+
+# United States Congress
+* Committee on House Administration AI Strategy and Implementation Flash Reports: [September 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD002.pdf), [October 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD003.pdf), [November 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD004.pdf), [December 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD005.pdf), [April 2024](https://web.archive.org/web/20240417172742/https://cha.house.gov/_cache/files/a/d/ad4d1279-c8f8-439b-9e3b-a95b01d61d03/56078B0226EDF1EAF76D863A2E7765A5.cha-q1-flash-report.pdf), [July 2024](https://web.archive.org/web/20240918184158/https://cha.house.gov/_cache/files/7/5/75fda5da-b1e4-4990-a543-6ca495f983ef/CD88E4BBA4CE5ABDD53A31C31931168B.cha-modernization-ai-flash-report-07-30-24-51-.pdf)
+* Agency and Office Use Case Inventory: [Government Publishing Office](https://www.gpo.gov/explore-and-research/government-information/ai), [Library of Congress](https://labs.loc.gov/work/experiments/machine-learning/), [Smithsonian Institution](https://www.si.edu/support/impact/age-of-ai), [Office of the Clerk of House of Representatives](https://clerk.house.gov/reference-files/Artificial-Intelligence-Use-Case-Inventory.pdf), Architect of the Capitol - *not made publicly available*, U.S. Capitol Police - *not made publicly available*, Chief Administrative Office - *not made publicly available*
+* Other agency resources: [Copyright Office](https://www.copyright.gov/ai/), Committee on House Administration and Chief Administrative Office Announce House of Representatives AI Policy
+* Relevant proceedings: Committee on House Administration hearing "Artificial Intelligence: Innovations within the Legislative Branch" (January 30, 2024): [committee documents](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=116707) | hearing transcript | [video](https://www.youtube.com/live/0KQ9y4rHmaQ?feature=share)
