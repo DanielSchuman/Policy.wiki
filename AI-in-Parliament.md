@@ -15,6 +15,7 @@ The following is a compilation of resources on the use of AI in parliaments arou
 * [Inter-parliamentary Union](https://www.ipu.org/) / [Centre for Innovation in Parliament](https://www.ipu.org/impact/democracy-and-strong-parliaments/centre-innovation-in-parliament)
 * [Westminster Foundation](https://westminsterfoundation.org.uk/)
 * [American Governance Institute](https://americalabs.org/) / [Congressional Data Coalition](https://congressionaldata.org/) / [First Branch Forecast](https://firstbranchforecast.com/)
+* [ParlAmericas]()
 
 # Other Notable Documents
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download" (July 25, 2024)
