@@ -19,3 +19,4 @@ The following is a compilation of resources on the use of AI in parliaments arou
 
 # Other Notable Documents
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download" (July 25, 2024)
+* US Government [AI Use Case Inventory](https://ai.gov/ai-use-cases/)
