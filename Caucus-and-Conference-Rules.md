@@ -25,7 +25,9 @@
 
 ### Modernization Recommendations
 * Sen. Lee Letter that proposes decentralizing power inside the Senate Republican Conference ([10/2024](https://www.politico.com/f/?id=00000192-69a8-d5a2-ad93-eda94a5c0000))
-* Sen. Tillis Letter arguing in favor of strengthening leadership inside the Senate Republican Conference ([6/2024](https://www.politico.com/f/?id=00000190-4563-de3a-adb6-e563c5680000))  -- opposes term limits for the Leader; seeks to expand ability to fill all open committee slots; empower leader to dominate agenda of conference meetings; allow to nominate NRSC chair; and more
+* Sens. Schmitt-Grassley Letter arguing in favor of amendment votes, a new Conference rule in support of ability to amend legislation on the floor, having the Leader not fill the amendment tree ([9/12/2024](https://www.politico.com/f/?id=00000191-e725-d786-a1bd-efe7cf8e0000))
+* Sen. Lee response to Tillis Letter arguing to maximize differences with the House ([6/25/2024](https://www.politico.com/f/?id=00000190-55b0-d7ad-a9b8-55b2db3f0000))
+* Sen. Tillis Letter arguing in favor of strengthening leadership inside the Senate Republican Conference ([6/24/2024](https://www.politico.com/f/?id=00000190-4563-de3a-adb6-e563c5680000))  -- opposes term limits for the Leader; seeks to expand ability to fill all open committee slots; empower leader to dominate agenda of conference meetings; allow to nominate NRSC chair; and more
 
 
 ## 118th Congress
