@@ -5,4 +5,4 @@ I'm the executive director and founder of the [American Governance Institute](ht
 
 If you want to learn more, you can read my [work bio](https://americalabs.org/daniel-schuman/), this [Wikipedia page](https://en.wikipedia.org/wiki/Daniel_Schuman), a recent [profile in Roll Call](https://rollcall.com/2024/07/30/daniel-schuman-wants-congress-to-have-nice-things-like-transparency/), or surf (do people still surf?) to [LinkedIn](https://www.linkedin.com/in/thedanielschuman). I'm also on Twitter, Mastodon, and Bluesky.
 
-From time to time I teach classes, give speeches, and testify before Congress. 
+From time to time I teach classes, give speeches, and testify before Congress. I like to tinker with technology in collaboration with friends who actually know what they're doing.
