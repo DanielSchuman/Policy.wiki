@@ -54,3 +54,4 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
 * [Mastodon Resources](https://github.com/DanielSchuman/Policy/wiki/Mastodon)
 * [Open Government Initiative/ Partnership/ Directive/ National Action Plan Resources](https://github.com/DanielSchuman/Policy/wiki/OGD)
+* [About Daniel Schuman](https://github.com/DanielSchuman/Policy/wiki/DanielSchuman)
