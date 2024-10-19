@@ -20,6 +20,7 @@
 * OpenTheGovernment.org [Audit of First Round of Open Government Plans](https://web.archive.org/web/20120915100913/https://sites.google.com/site/opengovtplans/home)
 
 # National Action Plans
+* 2025 Sixth National Action Plan is not yet completed
 * 2022 [Fifth National Action Plan](https://open.usa.gov/national-action-plan/5/)
 * 2019 [Fourth National Action Plan](https://open.usa.gov/assets/files/NAP4-fourth-open-government-national-action-plan.pdf)
 * 2015 [Third National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/final_us_open_government_national_action_plan_3_0.pdf) -- [Mid-term Self Assessment](https://open.usa.gov/assets/files/nap_3_self_assessment_final.pdf)
