@@ -1,4 +1,5 @@
 # Sixth National Action Plan Curated Resources and Other Open Government Resources
+* NAP 6.0 Listening Session ([10/9/2024](https://www.youtube.com/watch?v=ZdPVP6ov4uI))
 * Federal Register Notice on 10/1/2024 providing notice of the OG FAC meetings on 10/18/2024 and 10/23/2024. ([10/1/2024](https://www.federalregister.gov/documents/2024/10/01/2024-22406/notice-of-first-and-second-meetings-of-the-open-government-federal-advisory-committee))
 * Federal Register Notice on 9/12/2024 seeking public comment on the NAP by 11/12/2024. ([9/12/2024](https://www.federalregister.gov/documents/2024/09/12/2024-20702/seeking-public-input-for-the-6th-us-open-government-national-action-plan)) Go here for [submitted comments](https://www.regulations.gov/document/GSA-GSA-2024-0016-0001/comment).
 * Open Government Secretariat email announcement regarding a RFI concerning the 6th NAP. ([9/12/2024](https://groups.google.com/g/us-open-government/c/XjeGoYkV9l0))
