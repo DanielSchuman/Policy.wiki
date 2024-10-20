@@ -25,6 +25,7 @@ The following is a compilation of resources on the use of AI in parliaments arou
 # Other Notable Documents
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download) (July 25, 2024)
 * US Government [AI Use Case Inventory](https://ai.gov/ai-use-cases/)
+* Excellent discussion of [CAMINAR](https://library.bussola-tech.co/p/caminar-camara-diputadas-diputados-chile) in Chile
 
 # United States Congress
 * Committee on House Administration AI Strategy and Implementation Flash Reports: [September 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD002.pdf), [October 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD003.pdf), [November 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD004.pdf), [December 2023](https://docs.house.gov/meetings/HA/HA00/20240130/116707/HMTG-118-HA00-20240130-SD005.pdf), [April 2024](https://web.archive.org/web/20240417172742/https://cha.house.gov/_cache/files/a/d/ad4d1279-c8f8-439b-9e3b-a95b01d61d03/56078B0226EDF1EAF76D863A2E7765A5.cha-q1-flash-report.pdf), [July 2024](https://web.archive.org/web/20240918184158/https://cha.house.gov/_cache/files/7/5/75fda5da-b1e4-4990-a543-6ca495f983ef/CD88E4BBA4CE5ABDD53A31C31931168B.cha-modernization-ai-flash-report-07-30-24-51-.pdf)
