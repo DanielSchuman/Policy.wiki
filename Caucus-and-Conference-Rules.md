@@ -22,8 +22,9 @@
 
 ## 119th Congress
 ### Official documents
+* Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
 
-### Modernization Recommendations
+### Senate Modernization Recommendations
 * Senator Tillis Letter on a "strong versus weak" leadership model ([10/2024](https://punchbowl.news/tillis-letter/)) -- elect leader prior to negotiating terms; floats ending secret holds and preventing staff to request holds on behalf of members
 * Sen. Lee Letter that proposes decentralizing power inside the Senate Republican Conference ([10/2024](https://www.politico.com/f/?id=00000192-69a8-d5a2-ad93-eda94a5c0000))
 * Sens. Schmitt-Grassley Letter arguing in favor of amendment votes, a new Conference rule in support of ability to amend legislation on the floor, having the Leader not fill the amendment tree ([9/12/2024](https://www.politico.com/f/?id=00000191-e725-d786-a1bd-efe7cf8e0000))
