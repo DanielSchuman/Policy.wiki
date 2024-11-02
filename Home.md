@@ -5,6 +5,17 @@
 
 Welcome to LegWiki! This is where I keep resources on policy issues on which I'm working. Most of the information relates to work by the American Governance Institute. Many of our finished reports can be found at firstbranchforecast.com. The URL for this page is <a href="https://legwiki.org/">legwiki.org</a>.
 
+## Index
+* [Topical Research](https://github.com/DanielSchuman/Policy/wiki#topical-research)
+* [House Rules, Senate Rules, Party Rules](https://github.com/DanielSchuman/Policy/wiki#house-rules-senate-rules-party-rules)
+* [Legislative Branch Spending and Pay](https://github.com/DanielSchuman/Policy/wiki#legislative-branch-spending-and-pay)
+* [Congressional Committees](https://github.com/DanielSchuman/Policy/wiki#congressional-committees)
+* [Legislative Branch Support Agencies](https://github.com/DanielSchuman/Policy/wiki#legislative-branch-support-agencies)
+* [Congressional unions](https://github.com/DanielSchuman/Policy/wiki#congressional-unions)
+* [Executive Branch](https://github.com/DanielSchuman/Policy/wiki#executive-branch)
+* [National Security](https://github.com/DanielSchuman/Policy/wiki#national-security)
+* [Other](https://github.com/DanielSchuman/Policy/wiki#other)
+
 ## Topical Research
 * [AI in Parliament](https://github.com/DanielSchuman/Policy/wiki/Artificial-Intelligence-in-Parliaments)
 * [Ethics Disclosures](https://github.com/DanielSchuman/Policy/wiki/Ethics-disclosures)
