@@ -28,4 +28,7 @@ Thanks to Mike Stern, who writes at Point of Order, for [recommending several of
 
 # Legislation
 *  [Congressional Subpoena Compliance and Enforcement Act of 2017](https://www.congress.gov/bill/115th-congress/house-bill/4010), HR 4010, passed the House in the 115th Congress. 
+* See a series of inherent contempt resolutions from Reps. Lieu and Raskin: H.Res 136 ([118th](https://www.congress.gov/bill/118th-congress/house-resolution/136)); H.Res 406 ([117th](https://www.congress.gov/bill/117th-congress/house-resolution/406); H.Res 869 ([117th](https://www.congress.gov/bill/117th-congress/house-resolution/869)); H.Res 1029 ([116th](https://www.congress.gov/bill/116th-congress/house-resolution/1029). Also see relevant press releases: Raskin "[MEMBERS CALL FOR HOUSE VOTE ON INHERENT CONTEMPT RESOLUTION](https://raskin.house.gov/press-releases?ID=38C190C9-D634-4B9A-A765-C7D7F5D428BA)" (August 31, 2020); "[REP LIEU REINTRODUCES LEGISLATION TO STRENGTHEN CONGRESS’ INHERENT CONTEMPT POWER](https://lieu.house.gov/media-center/press-releases/rep-lieu-reintroduces-legislation-strengthen-congress-inherent-contempt)" (April 29, 2021)
+* Rep. Luna inherent contempt resolution, [H.Res 1344](https://www.congress.gov/bill/118th-congress/house-resolution/1344), failed in a floor vote on July 11, 2024 [204-210](https://clerk.house.gov/Votes/2024353?Page=2)
+* See also debate before the House Rules Committee at the Members' Day Hearing on Proposed Rules Changes for the 117th Congress ([October 1, 2020](https://www.congress.gov/event/116th-congress/house-event/111067))
 
