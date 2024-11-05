@@ -7,6 +7,7 @@ The following is a compilation of resources on the use of AI in parliaments arou
 *  *[Using generative AI in parliaments](https://www.ipu.org/resources/publications/issue-briefs/2024-04/using-generative-ai-in-parliaments)*, Inter-Parliamentary Union (April 2024)
 
 # Case Studies and Implementation
+* *[AI-based solutions for legislative drafting in the EU](https://op.europa.eu/en/publication-detail/-/publication/dece3782-90ed-11ef-a130-01aa75ed71a1/language-en) (September 2024)
 * *[Key considerations of Artificial Intelligence in parliaments](https://www.bussola-tech.co/key-consideration-ai-parliament)*, Bussola Tech (October 2024)
 * *[Use Cases for AI in Parliament](https://docs.google.com/document/d/1tBRg5CPiW9kBUlrsn5RBpFpaqAVuC9Bk-36w7CkDqf0/edit)*, Inter-Parliamentary Union (continuously updated)
 * *[Using Artificial Intelligence to support parliamentary work](https://comunicazione.camera.it/sites/comunicazione/files/notiz_prima_pag/allegati/Rappporto_IA_ENG_WEB_V2.pdf)*, Chamber of Deputies, Italy (February 2024)
