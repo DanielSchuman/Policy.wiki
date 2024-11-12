@@ -31,6 +31,8 @@
 * Sen. Lee response to Tillis Letter arguing to maximize differences with the House ([6/25/2024](https://www.politico.com/f/?id=00000190-55b0-d7ad-a9b8-55b2db3f0000))
 * Sen. Tillis Letter arguing in favor of strengthening leadership inside the Senate Republican Conference ([6/24/2024](https://www.politico.com/f/?id=00000190-4563-de3a-adb6-e563c5680000))  -- opposes term limits for the Leader; seeks to expand ability to fill all open committee slots; empower leader to dominate agenda of conference meetings; allow to nominate NRSC chair; and more
 
+### Senate Election Pledges
+* [Cornyn](https://x.com/UrsulaPerano/status/1856373929184473434/photo/2)
 
 ## 118th Congress
 ### Official documents
