@@ -22,7 +22,7 @@
 
 ## 119th Congress
 ### Official documents
-* [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
+* [Final Republican House Conference Rules](https://www.gop.gov/uploadedfiles/conference_rules_of_the_119th_congress.pdf) [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
 
 ### Senate Modernization Recommendations
 * Senator Tillis Letter on a "strong versus weak" leadership model ([10/2024](https://punchbowl.news/tillis-letter/)) -- elect leader prior to negotiating terms; floats ending secret holds and preventing staff to request holds on behalf of members
