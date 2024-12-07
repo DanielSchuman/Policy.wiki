@@ -3,6 +3,7 @@
 The following is a compilation of resources on the use of AI in parliaments around the world.
 
 # Ethics + Guidelines
+* *[Guidelines for AI in parliaments](https://www.ipu.org/resources/publications/reference/2024-12/guidelines-ai-in-parliaments)*, Interparliamentary Union (December 2024)
 * *[AI guidelines for parliaments](https://www.wfd.org/ai-guidelines-parliaments)*, Westminster Foundation (July 2024)  
 *  *[Using generative AI in parliaments](https://www.ipu.org/resources/publications/issue-briefs/2024-04/using-generative-ai-in-parliaments)*, Inter-Parliamentary Union (April 2024)
 
