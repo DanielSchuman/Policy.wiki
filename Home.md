@@ -17,7 +17,7 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [Other](https://github.com/DanielSchuman/Policy/wiki#other)
 
 ## Topical Research
-* [AI in Parliament](https://github.com/DanielSchuman/Policy/wiki/Artificial-Intelligence-in-Parliaments)
+* [Artificial Intelligence (AI) in Parliament](https://github.com/DanielSchuman/Policy/wiki/Artificial-Intelligence-in-Parliaments)
 * [Ethics Disclosures](https://github.com/DanielSchuman/Policy/wiki/Ethics-disclosures)
 * [Resources for newly elected members](https://github.com/DanielSchuman/Policy/wiki/Resources-for-Newly-Elected-Members)
 * [Continuity of Congress](https://github.com/DanielSchuman/Policy/wiki/Continuity-of-Congress)
