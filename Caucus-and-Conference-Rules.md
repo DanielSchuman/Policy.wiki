@@ -38,7 +38,7 @@
 
 * **Amendment 6**: Ensures that no individual shall serve as Chair of a Committee and a Steering Committee Regional or Class Representative. (Harris)
 
-* ** Amendment 7**: States that no individual shall serve more than three consecutive terms as Steering Committee Regional Representative. (Harris)
+* **Amendment 7**: States that no individual shall serve more than three consecutive terms as Steering Committee Regional Representative. (Harris)
 
 * **Amendment 8**: Requires any waiver of Rule 29 by the Elected Leadership Committee to be granted via a recorded vote and the results of the vote to be distributed to Members within 24 hours. (Cloud)
 
@@ -68,7 +68,7 @@
 
 #### Proposed Amendments to Democratic Caucus Rules (we do not know all the amendments
 
-* ** Amendment 1**: Ranked Choice Voting Amendment (Beyer) ([amendment text](https://x.com/AndrewSolender/status/1858711314308182484)) amendment failed 134-77 ([source](https://x.com/AndrewSolender/status/1869037328045649967))
+* **Amendment 1**: Ranked Choice Voting Amendment (Beyer) ([amendment text](https://x.com/AndrewSolender/status/1858711314308182484)) amendment failed 134-77 ([source](https://x.com/AndrewSolender/status/1869037328045649967))
 
 * **Amendment ?**: Rename the Committee on Caucus procedures (?) ([source](https://bsky.app/profile/fritschner.bsky.social/post/3ldj3742yvc2t))
 
