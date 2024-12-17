@@ -24,6 +24,55 @@
 ### Official documents
 * [Final Republican House Conference Rules](https://www.gop.gov/uploadedfiles/conference_rules_of_the_119th_congress.pdf) [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
 
+#### Proposed Amendments to Republican Conference Rules ([source](https://x.com/emilybrooksnews/status/1856523331547074871))
+
+* **Amendment 1**: Clarifies that the authorities of the Office of the Speaker exercised by an acting Speaker Pro Tempore (in the event of a vacancy in the Office of Speaker) are for the purpose of conducting an election of a Speaker Designate by the Republican Conference (Ogles) ([amendment text](https://x.com/emilybrooksnews/status/1856525659360608299))
+
+* **Amendment 2**: Allows for committees to select their own chairman (Perry)
+
+* **Amendment 3**: Enforces appropriations deadlines by prohibiting the consideration of legislation besides appropriations bills if the House or Senate fail to pass 12 individual appropriations bills. Cancels the August recess if the House has not passed all 12 individual appropriations bills. Includes a national security waiver. (Palmer)
+
+* **Amendment 4**: Prohibits Members from requesting earmarks, limited tax benefits, or limited tariff enefits under the House Republican Conference Standing Orders for the 119th Congress. (Cammack)
+
+* **Amendment 5**: States that no individual who has served three consecutie terms as chair or Ranking Member of a Committee shall serve in a consecutive term as chair or Ranking Member of another Committee. (Harris)
+
+* **Amendment 6**: Ensures that no individual shall serve as Chair of a Committee and a Steering Committee Regional or Class Representative. (Harris)
+
+* ** Amendment 7**: States that no individual shall serve more than three consecutive terms as Steering Committee Regional Representative. (Harris)
+
+* **Amendment 8**: Requires any waiver of Rule 29 by the Elected Leadership Committee to be granted via a recorded vote and the results of the vote to be distributed to Members within 24 hours. (Cloud)
+
+* **Amendment 9**: Establishes a new role within the Republican conference, Chair of the Debt Committee, to be elected by the conference in accordance with current rules. (Schweikert) ([press description](https://www.arnoldventures.org/newsroom/arnold-ventures-encourages-prioritization-of-fiscal-responsibility-in-house-gop-conference-rules))
+
+* **Amendment 10**: Limits the Leadership update at GOP Conference Meetings to facilitate better cooperation amongst Republicans. (Roy)
+
+* **Amendment 11**: Creates a "Majority of the Majority Rule" that allows any Member to offer a priviledged motion to hold a roll call vote in a Republican Conference Meeting on any pending bill or resolution to determine whether it has the support of the majority of the Republican Conference. (Roy)
+
+* **Amendment 12**: Lays out balloting procedures for Speaker. A candidate receiving 2/3 majority will become the Speaker Designate. Members who do not vote for Speaker Designate on the House Floor will lose committee assignments (or not receive them if they have not been seated yet) for 90 days and until Steering Committee conducts a review. (Huizenga) ([amendment text](https://x.com/emilybrooksnews/status/1856515761834983882/photo/2))
+
+* **Amendment 13**:Creates a penalty for a Member who do(es) not vote for an Adoption of the Rule on the House Floor. (Huizenga) ([amendment text](https://x.com/emilybrooksnews/status/1856515761834983882/photo/1))
+
+* **Amendment 14**: Amends Rule 29(a)(a) to prohibit consideration of bills on suspension that result in more than $100 million in outlays or authorize appropriations of more than $100 million. (Cloud)
+
+* **Amendment 15**: Prevents the scheduling of a bill on suspension that authorizes over $100 million unless fully offset by an equal resolution in current spending. (Palmer)
+
+* **Amendment 16**: Release the rule 29 section b elected leadership waiver authority. (Perry)
+
+* **Amendment 17**: Requires an elected leader first resign from their current office before becoming eligible to run for a different vacant leadership office. (Mast)
+
+* **Amendment 18**: Amends Rule 3 to stipulate that the Conference must vote on amendments and final passage of the conference rules package prior to electing leadership. (Cloud)
+
+* **Amendment 19**: Automatically, subject to House Floor vote, removes from committees any Conference Member who votes against the Conference on a procedural vote whose result is counter to the Conference position. (LaLota) -- amendment withdrawn
+
+* **Amendment 20**: Automatically, subject to a House Floor vote, removes from committees any Conference Member who votes to vacate a Republican speaker, or acts to facilitate a Motion to Vacate the Officer of the Speaker (MTV) vote, against the will of the Conference. (Van Orden) ([amendment text](https://x.com/emilybrooksnews/status/1856517545655754941)) -- amendment withdrawn
+
+#### Proposed Amendments to Democratic Caucus Rules (we do not know all the amendments
+
+* ** Amendment 1**: Ranked Choice Voting Amendment (Beyer) ([amendment text](https://x.com/AndrewSolender/status/1858711314308182484)) amendment failed 134-77 ([source](https://x.com/AndrewSolender/status/1869037328045649967))
+
+* **Amendment ?**: Rename the Committee on Caucus procedures (?) ([source](https://bsky.app/profile/fritschner.bsky.social/post/3ldj3742yvc2t))
+
+
 ### Senate Modernization Recommendations
 * Senator Tillis Letter on a "strong versus weak" leadership model ([10/2024](https://punchbowl.news/tillis-letter/)) -- elect leader prior to negotiating terms; floats ending secret holds and preventing staff to request holds on behalf of members
 * Sen. Lee Letter that proposes decentralizing power inside the Senate Republican Conference ([10/2024](https://www.politico.com/f/?id=00000192-69a8-d5a2-ad93-eda94a5c0000))
