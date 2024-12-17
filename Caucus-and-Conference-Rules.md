@@ -24,6 +24,8 @@
 ### Official documents
 * [Final Republican House Conference Rules](https://www.gop.gov/uploadedfiles/conference_rules_of_the_119th_congress.pdf) [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
 
+It appears GOP lawmakers struck a deal to withdraw proposed amendments to the Republican conference rules in return to raising the MTV in the House Rules to 9. ([source](https://www.washingtonexaminer.com/news/house/3230530/house-republicans-overcome-internal-drama-advance-conference-rules-package/))
+
 #### Proposed Amendments to Republican Conference Rules ([source](https://x.com/emilybrooksnews/status/1856523331547074871))
 
 * **Amendment 1**: Clarifies that the authorities of the Office of the Speaker exercised by an acting Speaker Pro Tempore (in the event of a vacancy in the Office of Speaker) are for the purpose of conducting an election of a Speaker Designate by the Republican Conference (Ogles) ([amendment text](https://x.com/emilybrooksnews/status/1856525659360608299))
