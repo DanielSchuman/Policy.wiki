@@ -2,7 +2,7 @@
 * [119th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#119th-congress)
   * [Official documents](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#official-documents)
     * [Proposed Amendments to Republican Conference Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#proposed-amendments-to-republican-conference-rules-source)
-    *[Proposed Amendments to Democratic Caucus Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#proposed-amendments-to-democratic-caucus-rules-we-do-not-know-all-the-amendments)
+    * [Proposed Amendments to Democratic Caucus Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#proposed-amendments-to-democratic-caucus-rules-we-do-not-know-all-the-amendments)
   * [Modernization Recommendations](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#modernization-recommendations)
 * [118th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#118th-congress)
   * [Official documents](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#official-documents-1)
