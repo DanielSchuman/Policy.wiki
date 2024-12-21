@@ -27,6 +27,7 @@
 * [Final Republican House Conference Rules](https://www.gop.gov/uploadedfiles/conference_rules_of_the_119th_congress.pdf) [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
 * [Final Democratic House Caucus Rules](https://www.dems.gov/rules-of-the-democratic-caucus)
 
+#### House Republicans Proposed Conference Rules
 It appears GOP lawmakers struck a deal to withdraw proposed amendments to the Republican conference rules in return to raising the MTV in the House Rules to 9. ([source](https://www.washingtonexaminer.com/news/house/3230530/house-republicans-overcome-internal-drama-advance-conference-rules-package/))
 
 #### Proposed Amendments to Republican Conference Rules ([source](https://x.com/emilybrooksnews/status/1856523331547074871))
