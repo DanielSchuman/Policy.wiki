@@ -48,6 +48,10 @@ the OpenGov Foundation. Daniel Schuman is the point of contact. ([2014-10-07](ht
 * **House Rules Changes: Sunlight’s Proposals for the 112th Congress**. Daniel Schuman is the point of contact. ([2010-09-16](https://s3.amazonaws.com/demandprogress/documents/2010-09-16_Sunlight_Proposal_for_House_Rules_Changes_for_112th_Congress.pdf))
 
 ## Congressional Proposals
+### 1119th Congress
+* House Republicans Proposed Rules Package and Separate Orders -- [resolution text](https://docs.house.gov/billsthisweek/20241230/119th%20Rules%20Package%20for%20Circulation.pdf) and [section by section](https://docs.house.gov/billsthisweek/20241230/119th%20Congress%20Rules%20Section%20by%20Section%20FINAL.pdf)
+* AGI's [analysis of the House Republicans proposed rules package](https://firstbranchforecast.substack.com/p/republicans-propose-rules-for-the)
+
 ### 118th Congress
 * Proposals for Modernizing House Rules — Summary of Committee Members’ Day Recs for 118th Congress ([2022-12-2](https://firstbranchforecast.com/2022/12/02/proposals-for-modernizing-house-rules-summary-of-committee-members-day-recs-for-118th-congress/))
 * Transcript of the Hearing (including written statements) ([2022-11-22](https://www.congress.gov/117/chrg/CHRG-117hhrg50346/CHRG-117hhrg50346.pdf))
