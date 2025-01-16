@@ -30,6 +30,9 @@
 * 2011 [First National Action Plan](https://obamawhitehouse.archives.gov/sites/default/files/us_national_action_plan_final_2.pdf) -- [Final Self-Assessment](https://open.usa.gov/assets/files/NAP1SA.pdf)
 
 # Directives
+* 2025 OMB Memo M-25-07 on [Broadening Public Participation and Community Engagement with the Federal Government](https://www.whitehouse.gov/wp-content/uploads/2025/01/M-25-07-Broadening-Participation-and-Engagement.pdf)
+* 2025 OMB [Guidance on the Open Government Data Act](https://www.whitehouse.gov/wp-content/uploads/2025/01/M-25-05-Phase-2-Implementation-of-the-Foundations-for-Evidence-Based-Policymaking-Act-of-2018-Open-Government-Data-Access-and-Management-Guidance.pdf)
+* 2025 OMB Memo M-25-06 [Reestablishing the Chief Data Officer Council](https://www.whitehouse.gov/wp-content/uploads/2025/01/M-25-06-Re-establishing-the-Chief-Data-Officer-Council.pdf) 
 * 2016 OMB Memo on [Agency Open Government Plans](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m-16-16.pdf) 
 * 2015 [Public Participation Playbook](https://obamawhitehouse.archives.gov/blog/2015/02/03/announcing-us-public-participation-playbook)
 * 2013 OMB Memorandum on [open data](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2013/m-13-13.pdf) work
