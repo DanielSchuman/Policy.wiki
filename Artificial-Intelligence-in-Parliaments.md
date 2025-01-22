@@ -26,6 +26,7 @@ The following is a compilation of resources on the use of AI in parliaments arou
 
 
 # Other Notable Documents
+* A curated list of resources, projects, and tools for [using AI in Libraries, Archives, and Museums](https://ai4lam.github.io/awesome-ai4lam/) maintained by [AI4LAM](https://sites.google.com/view/ai4lam/home)
 * Artificial Intelligence Guidance For Members, UK Parliament [January 2025](https://www.parliament.uk/globalassets/mps-lords--offices/offices/parliamentary-digital-service/ai-guidance-for-members.pdf)
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download) (July 25, 2024)
 * US Government [AI Use Case Inventory](https://ai.gov/ai-use-cases/)
