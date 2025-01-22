@@ -26,6 +26,7 @@ The following is a compilation of resources on the use of AI in parliaments arou
 
 
 # Other Notable Documents
+* Artificial Intelligence Guidance For Members, UK Parliament [January 2025](https://www.parliament.uk/globalassets/mps-lords--offices/offices/parliamentary-digital-service/ai-guidance-for-members.pdf)
 * IPU Draft Resolution "[The impact of artificial intelligence on democracy, human rights and the rule of law](https://www.ipu.org/file/19462/download) (July 25, 2024)
 * US Government [AI Use Case Inventory](https://ai.gov/ai-use-cases/)
 * Excellent discussion of [CAMINAR](https://library.bussola-tech.co/p/caminar-camara-diputadas-diputados-chile) in Chile
