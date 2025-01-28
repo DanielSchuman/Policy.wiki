@@ -3,6 +3,8 @@
 # Primary Source Materials
 * US Code on Impoundment Control [Title II Chapter 17](https://www.law.cornell.edu/uscode/text/2/chapter-17B)
 * OMB Circular A-11 
+* OLC Opinion on Impoundment [July 8, 1988](https://www.justice.gov/file/150991/dl?inline)
+* Clinton v. City of New York (Supreme Court Line Item Veto decision) [June 1998](https://supreme.justia.com/cases/federal/us/524/417/)
 
 # Budget Resources
 * OMB appointment disclosure [website](https://apportionment-public.max.gov/)
