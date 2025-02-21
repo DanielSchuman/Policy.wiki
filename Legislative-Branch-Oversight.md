@@ -1,7 +1,7 @@
 # Index
 119th Congress
-* House Administration Committee for [2025]()
-* Senate Rules Committee for [2025]()
+* House Administration Committee for [2025](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2025)
+* Senate Rules Committee for [2025](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2025-1)
 
 118th Congress
 * House Administration Committee for [2023](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#20230 and [2024](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2024)
@@ -9,9 +9,11 @@
 
 # 119th Congress: House Administration Committee
 ## 2025
-* 
+* House Administration Committee Organizational Meeting (1/23/2025) Docs.House.gov | [Video](https://www.youtube.com/watch?v=Yz2869YUjQ40 | [Transcript](https://www.congress.gov/event/119th-congress/house-event/LC73658/text) | [Committee website](https://cha.house.gov/hearings?ContentRecord_id=924592A1-1BE1-4FEA-8A68-7ADE610BA5E9)
+* House Administration Committee Hearing "Part 1: Committee Funding for the 119th Congress” (2/11/2025) Docs.House.gov | Video | Transcript | [Committee Website](https://cha.house.gov/hearings?ContentRecord_id=7C01FD29-E92A-4317-8125-2D2AA01D5B2C0
+* House Administration Committee Hearing "Part 2: Committee Funding for the 119th Congress” | [Committee Website](https://cha.house.gov/hearings?ContentRecord_id=6F87952F-9BD8-4B30-8792-495FEA7B1B4B)
 
-119th Congress: Senate Rules Committee
+# 119th Congress: Senate Rules Committee
 ## 2025
 * 
 
