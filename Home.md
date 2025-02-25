@@ -74,6 +74,7 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [Congressional Clearances](https://github.com/DanielSchuman/Policy/wiki/Congressional-Clearances)
 
 ## Other
+* [Legislative Branch Technology Ideas and Projects](https://github.com/DanielSchuman/Policy/wiki/Leg-Tech)
 * [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
 * [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
 * [Mastodon Resources](https://github.com/DanielSchuman/Policy/wiki/Mastodon)
