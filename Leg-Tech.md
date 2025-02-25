@@ -224,3 +224,7 @@ The House and Senate pass individual resolutions to provide funding for committe
 ## Appropriations line items
 
 Look at the House and Senate appropriations tables published at the end of the approps committee reports, which show line item spending. Transform those into data tables that track spending by line item going back years. 
+
+## Line up CBJs and Approps Committee report language
+
+Connect budget justifications with appropriations info committee report sections. 
