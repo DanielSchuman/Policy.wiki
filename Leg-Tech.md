@@ -52,6 +52,16 @@ You then want the dashboard that does a few thing
 
 * Also consider a feature where once a week the committee is emailed with a list of videos that don't have event IDs, with a link to the youtube page for the video and the event ID they should include.
 
+## Connect GAO Reports to Committee Hearings
+
+GAO reports are often topically relevant to committee hearings. For upcoming (and past hearings), identify which GAO reports are likely to be most relevant to that hearing and identify and link to those reports. Perhaps clean up GAO's summary and share that as well.
+
+## Floor schedule
+
+The House and (to a lesser extent the) Senate publish information about upcoming floor schedules. Take that data and infuse it into the already existing committee schedule trackers on congress.gov and possibly govtrack.us.
+
+Turn the week's committee schedule into an ical file.
+
 ## Committee proceeding Transcripts
 
 Committees have proceedings all the time. If you want a transcript you have to wait a year or more from Congress or pay for a private service. Use appropriate tools to create an immediate transcript of the committee proceedings and make them available at a static website.
@@ -154,3 +164,63 @@ We want to host the GAO reports and publish them.
 Wikipedia is the #1 source for policy information on the internet but it does not incorporate CRS reports as much as it is should.
 
 Use AI and other technologies to help infuse the contents of CRS reports onto the relevant wikipedia pages to improve the quality of articles.
+
+## Statements of Disbursements as Data
+
+Use the pre-existing Sunlight Foundation/ ProPublica scraper tools and turn scanned statements of disbursements into spreadsheet data for House quarterly spending going back to 1980 or so. The old reports are available from the Boston Public Library, I think.
+
+## Bills to Committee
+
+Using historical bill referral patterns, predict which bills will be referred to which committees. Make this available as a dataset or an add-on-app that runs on top of congress.gov or govtrack.us
+
+## Bill Delay Tracker
+
+Keep track of how long it takes congress.gov to create a summary for a bill for which it has published text.
+
+Make it as a dashboard. Look at it several ways:
+
+* count the total number of pages in the bills
+* count by the number of bills
+* look at the number of bills that have been reported by committee
+
+## Congressional job tracker
+
+Create a bsky feed / spreadsheet that lists all jobs on the hill
+
+Clean and parse the data (probably using AI) from the House's employment PDF that comes out weekly
+Organize the data published by the Senate for its political and non-political entities
+Scrape the House website for support office job postings
+Troll USA JOBS for support offices and agencies, such as GAO, LC, CRS, USCP, AOC.
+
+Keep track of when the items are first posted.
+
+## Write my govtrack newsletter for me
+
+Pull in all the floor information from the House and Senate notices and all the committee schedule information from the committees.
+
+Use AI to transform it into a newsletter (like [this one](https://www.govtrack.us/posts/466/2025-01-03_twelve-bills-will-be-fast-tracked-by-republicans-new-house-rules)) following the model:
+
+1. Here's what's on the House floor this week -- the bills up for a vote, the bills on suspension
+2. What's going on in the senate -- bills and noms -- maybe take this from the colloquoy?
+3. Here's what's happening in committees in each chamber. Look at total number of hearings/markups in each chamber by frequency of committee, highlighting appropriations and NDAA first, then major nominees
+
+## Create an alert for resolutions that passed the prior day
+
+The Senate and sometimes the House pass a bunch of sneaky resolutions. Transform the alerts, with the text that's published in the congressional record but not always on congress.gov, into an email alert.
+
+## RFPs for congress
+
+Create an alert for new requests for proposals -- i.e., contracts -- let by the House, Senate, and its support agencies. Tweet them out on bsky and maintain in a spreadsheet.
+
+## Transform House Committee spending reports into data
+
+House committees report monthly their spending to the House Admin Committee. See [here](https://cha.house.gov/committee-reports)
+
+Turn the PDF data into spreadsheets and visualize it.
+
+## Track committee funding levels
+The House and Senate pass individual resolutions to provide funding for committees. Find those resolutions for each congress, which follow a formula, and pull the data and stick it into a spreadsheet going back in time.
+
+## Appropriations line items
+
+Look at the House and Senate appropriations tables published at the end of the approps committee reports, which show line item spending. Transform those into data tables that track spending by line item going back years. 
