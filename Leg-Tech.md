@@ -50,4 +50,105 @@ You then want the dashboard that does a few thing
 
 * Also consider a feature where once a week the committee is emailed with a list of videos that don't have event IDs, with a link to the youtube page for the video and the event ID they should include.
 
+## Committee proceeding Transcripts
+
+Committees have proceedings all the time. If you want a transcript you have to wait a year or more from Congress or pay for a private service. Use appropriate tools to create an immediate transcript of the committee proceedings and make them available at a static website.
+
+Further consider creating an automatic summary of what as discussed.
+
+Consider also publishing as an EPUB. 
+
+Also consider connecting the automatic transcripts to *Unified Hearing & Markup Data*.
+
+## Witness database
+
+Create a database of all witnesses in the House and Senate. Give a unique ID to each witness and track identify all the proceedings on which they've testified. Include a transcript of their written remarks, their written testimony, and summaries of both. 
+
+Also, they likely were asked Questions for the Record that would show up in a committee transcript. Pull that information as well.
+
+don't just track by the witness, but also by the title. For example, "Jane Smith" or "FAA Administrator"
+
 ## Track appropriations notices
+
+It's important to track information about upcoming appropriations proceedings and congress.gov doesn't do this well. The information is generally posted once a week on the house and senate approps committee pages as well as on the 12 subcommittee pages. Information to gather:
+
+* What are the instructions for public witnesses?
+* What are the instructions for member offices submitting testimony?
+* What's the due date for the public to submit written testimony?
+* What's the due date fro the public to request to testify in person?
+* What's the date of the public witness testimony?
+* What's the date for member offices to request to testify?
+* What's the date when written testimony for members is due?
+* What's the date members testify in person?
+* To whom should this information be communicated?
+
+This information should be added to a spreadsheet. I have a model for what this looks like.
+
+## Submit appropriations documentation
+
+It's a pain to submit bill text or committee report items to individual member offices, especially when you've got a lot. Their submission templates are google forms that are similar but not the same.
+
+Make it possible to crosswalk a spreadsheet that you've already generated to an individual office's forms. Then have it autofill that form. This will allow the submission of multiple recs for an office without having to do it by hand. And to take the relevant recs and submit to other offices without updating the spreadsheet.
+
+Also make it possible to transform a google doc into the spreadsheet.
+
+## Appropriations bill versions
+
+Appropriators routinely publish bill text and committee reports on their committee websites and it can take a long time for that information to make its way onto congress.gov.
+
+Create a spreadsheet that contains
+* The bill text as introduced in subcommittee
+* the bill text as reported by subcommittee
+* The press release summarizing the committee action
+* A link to any amendments offered and adopted at subcommittee
+* The bill text as published prior to consideration by the full committee
+* The report language as published prior to consideration by full committee
+* the bill text as adopted by the full committee
+* Any amendments offered, whether adopted, by the committee
+* The report language as adopted by the full committee
+* In the House, the bill text prior to consideration by the house rules committee
+* In the House, the report text prior to consideration by the house rules committee
+* In the House, the bill text after consideration by the house rules committee
+*In the House, the bill text after consideration by the house rules committee
+* the bill text adopted by the house
+* the bill text adopted by the senate
+* The joint explanatory statement that accompanies the final bill as adopted in either/both chambers
+
+I have a spreadsheet that tracks this that we can use as an example
+
+Other features
+* It also is useful to know whether/ how bill text or report language has changed as the measure has moved in the chamber
+* It is useful to know whether/how the bill text or report language is the same or different between the chambers
+* It is helpful to know all the directions given to agencies/offices in the report language
+* It is helpful to know when reports are due back from entities in the report language -- this would compile the house and senate and joint explanatory document. It would also look for conflicting language and identify it.
+
+A hard but useful feature:
+* Look at report language accompanying approps bills over time to pull together the same or similar sections and display them together. You can see how ideas have evolved over multiple congresses.
+
+## CRS reports to HTML
+CRS.Congress.gov will soon publish some CRS reports as HTML, available by API. In addition, a technologist has built for me a tool to transform older CRS reports into HTML.
+
+1. Incorporate the newly available CRS reports as HTML onto everycrsreport.com
+2. Update the older CRS reports for which HTML is not available by running this tool. 
+
+The [committee.report tool](https://github.com/vdavez/committee.report) is also a clever way to solve some of this problem.
+
+Ideally we'd want the reports in markdown so they can be transformed into multiple versions.
+
+Transform them all into epub as well.
+
+In addition, we may want to consider making the old CRS reports available for free or at as low a cost as possible on amazon.com to get rid of the shysters charging 20 bucks a copy.
+
+Consider also using AI to identify the subject matter for the CRS reports and generate tags for the everycrsreport website.
+
+## Transform GAO reports into markdown
+GAO reports are published as PDFs. You should be able to read them as epub on your kindle or in whatever format you want.
+
+Does [this tool](https://github.com/vdavez/gao) get us part of the way?
+
+We want to host the GAO reports and publish them. 
+
+## CRS Reports to Wikipedia
+Wikipedia is the #1 source for policy information on the internet but it does not incorporate CRS reports as much as it is should.
+
+Use AI and other technologies to help infuse the contents of CRS reports onto the relevant wikipedia pages to improve the quality of articles.
