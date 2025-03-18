@@ -21,7 +21,7 @@ Witnesses:
 
 # 2019
 
-**House Oversight**, "FOIA: Examining Transparency Under the Trump Administration," ([March 13, 2019](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109092).
+**House Oversight**, "FOIA: Examining Transparency Under the Trump Administration," ([March 13, 2019](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109092). [Committee report](https://www.govinfo.gov/app/details/CHRG-116hhrg36620/CHRG-116hhrg36620)
 
 Witnesses: Timothy Epp, EPA; Melanie Ann Pustay, OIP; Rachel Spector, Interior
 
@@ -47,6 +47,10 @@ Witnesses: Clarence Finney, Department of State; Janice Jacobs, Department of St
 
 # 2015
 
+**House Oversight Committee," "Ensuring Agency Compliance with the Freedom of Information Act," ([June 3, 2015](https://www.govinfo.gov/app/details/CHRG-114hhrg22472/CHRG-114hhrg22472)).
+
+Witnesses: Joyce Barr, Department of State; Melanie Anne Pustay, OIP; Karen Neuman, Homeland Security; Brodi Fontenot, Treasury; Mary Howard, IRS
+
 **House Oversight Committee**, "Ensuring Transparency through the Freedom of Information Act (FOIA)," ([June 2, 2015](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=103592)).
 
 Witnesses: Terry Anderson, retired journalist; Sharyl Attkisson, Investigative Journalist; Leah Goodman, Newsweek; Jason Leopold, Vice News; David McCraw, the New York Times; Tim Fitton, Judicial Watch; Lisette Garcia, FOIA Resource Center; Nate Jones, National Security Archive; Cleta, Mitchell, Foley & Lardner LLP; Gabriel Rottman, ACLU; Anne Weismann, Campaign for Accountability
@@ -57,7 +61,7 @@ Witnesses: Rick Blum, Sunshine in Government Initiative; Miriam Nisbet, former O
 
 # 2014
 
-**Senate Judiciary Committee**, "Government and Freedom of Information: Reinvigorating the Freedom of Information Act for the Digital Age," ([March 11, 2014](https://www.judiciary.senate.gov/committee-activity/hearings/government-and-freedom-of-information-reinvigorating-the-freedom-of-information-act-for-the-digital-age)).
+**Senate Judiciary Committee**, "Government and Freedom of Information: Reinvigorating the Freedom of Information Act for the Digital Age," ([March 11, 2014](https://www.judiciary.senate.gov/committee-activity/hearings/government-and-freedom-of-information-reinvigorating-the-freedom-of-information-act-for-the-digital-age)). [Committee report](https://www.govinfo.gov/app/details/CHRG-113shrg28395/CHRG-113shrg28395)
 
 Witnesses:
 * Melanie Pustay, OIP; Miriam Nisbet, OGIS; Amy Bennett, OpentheGovernment.org; David Cullier, Sunshine in Government Initiative; Daniel Metcalf, Collaboration on Government Secrecy
@@ -81,3 +85,16 @@ Witnesses: Miriam Nisbet, OGIS; Melanie Pustay, OIP; John Podesta, Center for Am
 # 2009
 
 # 2008
+
+# 2007
+
+**House Oversight**, "The State of the Foia: Assessing Agency Efforts to Meet Foia Requirements," ([February 14, 2007](https://www.govinfo.gov/app/details/CHRG-110hhrg43029/CHRG-110hhrg43029)).
+
+Witnesses: Clark Hoyt, Sunshine in Government Initiative; Caroline Fredrickson, ACLU; Meredith Fuchs, National Security Archive; Linda Koontz, GAO; Melanie Ann Pustay, OIP
+
+# 2006
+
+**House Oversight Committee**, "Implementing FOIA," ([July 26, 2006](https://www.govinfo.gov/app/details/CHRG-109hhrg44767/CHRG-109hhrg44767))
+
+Witnesses: Sen. Patrick Leahy; Sen John Cornyn; Rep. Brad Sherman; Dan Metcalfe, OIP; Linda Koontz, GAO. 
+
