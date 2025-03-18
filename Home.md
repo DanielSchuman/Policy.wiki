@@ -79,3 +79,4 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
 * [Mastodon Resources](https://github.com/DanielSchuman/Policy/wiki/Mastodon)
 * [About Daniel Schuman](https://github.com/DanielSchuman/Policy/wiki/DanielSchuman)
+* [Congressional Sunshine Week Proceedings](https://github.com/DanielSchuman/Policy/wiki/SunshineWeek)
