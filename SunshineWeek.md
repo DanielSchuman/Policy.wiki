@@ -21,6 +21,10 @@ Witnesses:
 
 # 2019
 
+**House Oversight**, "FOIA: Examining Transparency Under the Trump Administration," ([March 13, 2019](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=109092).
+
+Witnesses: Timothy Epp, EPA; Melanie Ann Pustay, OIP; Rachel Spector, Interior
+
 # 2018
 
 **Senate Judiciary Committee**, "The Freedom of Information Act: Examining the Administration’s Progress on Reforms and Looking Ahead," ([March 13, 2018](https://www.judiciary.senate.gov/committee-activity/hearings/the-freedom-of-information-act-examining-the-administrations-progress-on-reforms-and-looking-ahead)),
@@ -37,7 +41,19 @@ Member statements: Sens. Grassley, Leahy, Cornyn
 
 Witnesses: Rick Blum, Sunshine in Government Initiative; Miriam Nisbet, OGIS; David Cullier, Society of Professional Journalists; Margaret Kwoka, University of Denver
 
+**House Oversight**, "Examining FOIA Compliance at the Department of State," ([September 8, 2016](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=105285)).
+
+Witnesses: Clarence Finney, Department of State; Janice Jacobs, Department of State, Patrick Kennedy, Department of State, Karin Lang, Department of State
+
 # 2015
+
+**House Oversight Committee**, "Ensuring Transparency through the Freedom of Information Act (FOIA)," ([June 2, 2015](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=103592)).
+
+Witnesses: Terry Anderson, retired journalist; Sharyl Attkisson, Investigative Journalist; Leah Goodman, Newsweek; Jason Leopold, Vice News; David McCraw, the New York Times; Tim Fitton, Judicial Watch; Lisette Garcia, FOIA Resource Center; Nate Jones, National Security Archive; Cleta, Mitchell, Foley & Lardner LLP; Gabriel Rottman, ACLU; Anne Weismann, Campaign for Accountability
+
+** House Oversight Committee," "Ensuring Government Transparency Through FOIA Reform," ([February 27, 2015](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=103041))
+
+Witnesses: Rick Blum, Sunshine in Government Initiative; Miriam Nisbet, former OGIS; Frederick Sadler, Former FOIA officer as FDA
 
 # 2014
 
