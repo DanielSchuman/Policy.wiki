@@ -31,6 +31,12 @@ Witnesses: Melanie Ann Pustay, OIP; Alina Semo, OGIS; David Powner, GAO
 
 # 2016
 
+**Senate Judiciary Committee**, "FOIA at Fifty: Has the Sunshine Law's Promise Been Fulfilled?," ([July 12, 2016](https://www.judiciary.senate.gov/committee-activity/hearings/foia-at-fifty-has-the-sunshine-laws-promise-been-fulfilled)).
+
+Member statements: Sens. Grassley, Leahy, Cornyn
+
+Witnesses: Rick Blum, Sunshine in Government Initiative; Miriam Nisbet, OGIS; David Cullier, Society of Professional Journalists; Margaret Kwoka, University of Denver
+
 # 2015
 
 # 2014
