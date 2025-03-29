@@ -87,17 +87,15 @@ Record of the FY 2024 Leg Branch Appropriations Request Hearings
 * The Honorable [Silvia Garcia](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-G000587-20240417.pdf)
 
 ### House Public Witness Testimony
-* [Daniel Schuman](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-SchumanD-20240417.pdf)
-* [John Rackey, BPC](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-RackeyJ-20240417.pdf)
-* [Zach Graves, FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-GravesZ-20240417.pdf)
-* [Anne Meeker, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-MeekerA-20240417.pdf)
-* [Dan Lips, the FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-LipsD-20240417.pdf)
-* [Aubrey Wilson, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-WilsonA-20240417.pdf)
-* [Taylor Swift, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-SwiftT-20240417.pdf)
-* [Debra Perlin, CREW](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-PerlinD-20240417.pdf)
-* [Gabriella Cantor, CREW](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-CantorG-20240417.pdf)
-* [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-McClanahanK-20240417.pdf)
-* [Joshua Manuel Bonet, Issue One](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-BonetJ-20240417.pdf)
+* [Daniel Schuman](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-SchumanD-20240417.pdf) -- to require the House to expand its list of all reports due to congress to include reports to committees and subcommittees
+* [John Rackey, BPC](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-RackeyJ-20240417.pdf) -- in support of the modernization initiatives account
+* [Zach Graves, FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-GravesZ-20240417.pdf) -- in general support of strengthening congress's ability to oversee regulations
+* [Anne Meeker, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-MeekerA-20240417.pdf) -- requesting a GAO study of agency responsiveness to casework, expanding the CRS directory of casework liaisons, and study on establishing House casework office
+* [Dan Lips, the FAI](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-LipsD-20240417.pdf) -- supporting GAO's budget request, requesting GAO include targeted completion dates for recommendations, direct additional funds to oversee improper payments, reduce remote work, regulatory review mission team
+* [Aubrey Wilson & Taylor Swift, POPVOX Fdn](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-WilsonA-20240417.pdf) -- establishing a House office of talent management, forming a congressional data management plan, and creating a MOU on co-development of leg branch technology
+* [Debra Perlin & Gabriella Cantor, CREW](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-PerlinD-20240417.pdf) -- making available USCP IG reports
+* [Kel McClanahan, National Security Counselors](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-McClanahanK-20240417.pdf) -- GAO oversight of the IC
+* [Joshua Manuel Bonet, Issue One](https://docs.house.gov/meetings/AP/AP24/20240417/117122/HHRG-118-AP24-Wstate-BonetJ-20240417.pdf) -- support modernization initiatives account
 
 
 ## Senate Public Witness Testimony
