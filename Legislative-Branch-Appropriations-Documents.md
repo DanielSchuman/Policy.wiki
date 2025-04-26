@@ -1,7 +1,7 @@
 This page consolidates Legislative Branch appropriations documents for Fiscal Years 2013-2020, including budget requests, hearing records, introduced legislation, enacted legislation, bill reports, and more -- all in one place.
 
 # Fiscal Years
-# [FY 2026 -- 119th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2026---118th-congress-first-session)
+* [FY 2026 -- 119th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2026---118th-congress-first-session)
 * [FY 2025 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2025---118th-congress-second-session)
 * [FY 2024 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2024--118th-congress-first-session)
 * [FY 2023  -- 117th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2023--117th-congress-second-session)
@@ -74,7 +74,7 @@ https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118124
 
 ## Agency and Office Written Testimony and Budget Justifications
 
-* Architect of the Capitol: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-DiPietroJ-20240416.pdf) | Senate
+* Architect of the Capitol: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-DiPietroJ-20240416.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony67.pdf)
 * Chief Administrative Officer of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-SzpindorC-20240417.pdf)
 * Clerk of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-McCumberK-20240417.pdf)
 * Congressional Budget Office: [CBJ](https://www.cbo.gov/publication/59698) | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD002.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony44.pdf)
@@ -83,15 +83,15 @@ https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118124
 * Government Accountability Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD004.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony46.pdf)
 * Government Publishing Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240410/117080/HHRG-118-AP24-20240410-SD006.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony47.pdf)
 * House Office of Inspector General: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-PicollaJ-20240417.pdf)
-* Library of Congress: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-HaydenC-20240416.pdf) | Senate
+* Library of Congress: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-HaydenC-20240416.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony65.pdf)
 * Office of Congressional Workplace Rights: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-CraneM-20240416.pdf) | Senate
 * Office of General Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-BerryM-20240417.pdf)
 * Office of Law Revision Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-SeepR-20240417.pdf)
 * Office of Legislative Counsel of the House of Representatives: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-BallouE-20240417.pdf)
 * Sergeant at Arms of the House: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240417/117121/HHRG-118-AP24-Wstate-McFarlandW-20240417.pdf)
-* Sergeant at Arms of the Senate: CBJ | Senate
+* Sergeant at Arms of the Senate: CBJ | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony78.pdf)
 * Stennis Center: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117119/HHRG-118-AP24-Wstate-PughB-20240416.pdf) | Senate
-* US Capitol Police: CBJ | [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117081) | Senate
+* US Capitol Police: CBJ | [House](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=117081) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/download_testimony79.pdf)
 * US Copyright Office: CBJ | [House](https://docs.house.gov/meetings/AP/AP24/20240416/117120/HHRG-118-AP24-Wstate-PerlmutterS-20240416.pdf) | Senate
 
 ## Aggregated Appropriations Requests for FY 2025
