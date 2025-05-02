@@ -1,7 +1,7 @@
 This page consolidates Legislative Branch appropriations documents for Fiscal Years 2013-2020, including budget requests, hearing records, introduced legislation, enacted legislation, bill reports, and more -- all in one place.
 
 # Fiscal Years
-* [FY 2026 -- 119th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2026---118th-congress-first-session)
+* [FY 2026 -- 119th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2026---119th-congress-first-session)
 * [FY 2025 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2025---118th-congress-second-session)
 * [FY 2024 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2024--118th-congress-first-session)
 * [FY 2023  -- 117th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2023--117th-congress-second-session)
@@ -46,6 +46,9 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118124
 
+## Appropriations Request for FY 2026
+
+* [66 Recommendations from the American Governance Institute](https://americalabs.org/2025/05/02/66-innovative-proposals-for-the-fy-2026-appropriators-bill/)
 
 # Fiscal Year 2025 - 118th Congress, Second Session
 
