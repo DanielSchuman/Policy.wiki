@@ -19,6 +19,10 @@
 
 <!-- END INDEX -->
 
+## Resources
+* Senate: [Committee Histories](https://www.senate.gov/reference/resources/pdf/committeehistories.pdf)
+* House: [Bibliography of Standing and Joint Committees of the House](https://history.house.gov/Records-and-Research/Committees-Bibliography/Bibliographic-References/)
+
 ## House of Representatives (chamber)
 
 ## Senate (chamber)
