@@ -18,12 +18,26 @@
 
 ## House of Representatives Committees
 
+### Appropriations Committee
+* [Concise History of the House of Representatives Committee on Appropriations](https://www.govinfo.gov/app/details/GOVPUB-Y4_AP6_1-PURL-gpo13071) (2010)
+
+### Committee on House Administration
+* [A History of the Committee on House Administration: 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
+
 ## Senate Committees
 
 ## House of Representatives Support Offices
 
 ## Senate Support Offices
 
-## House of Representatives Support Agencies
+## Support Agencies
 
-## Senate Support Agencies
+### Library of Congress / Congressional Research Service
+
+### Government Accountability Office
+
+### Government Publishing Office
+
+### Office of Congressional Workplace Rights
+
+### Office of Technology Assessment
