@@ -30,6 +30,9 @@
 ### Committee on House Administration
 * [A History of the Committee on House Administration: 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
 
+### Committee on Rules
+* [A History of the Committee on Rules: 1789-1981](https://babel.hathitrust.org/cgi/pt?id=uc1.31822021726013&seq=6) (1983)
+
 ## Senate Committees
 
 ## House of Representatives Support Offices
