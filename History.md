@@ -36,32 +36,52 @@
 - A History of the Committee on Appropriations, House of Representatives (1941)
 - [A Concise History of the House of Representatives Committee on Appropriations](https://www.govinfo.gov/app/details/GOVPUB-Y4_AP6_1-PURL-gpo13071) (2010)
 
-### Committee on House Administration
-* [A History of the Committee on House Administration: 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
+### Committee on Armed Services
+
+### Committee on the Budget
 
 ### Energy And Commerce Committee
 - Historical Data Regarding the Creation and Jurisdiction of the Committee on Interstate and Foreign Commerce, House of Representatives (1971)
 - 180 Years of Service: A Brief History of the Committee on Interstate and Foreign Commerce, U.S. House of Representatives (1975)
 
+### Committee on Financial Services
+
+### Committee on Foreign Affairs
+
 ### Judiciary Committee
-- History of the Committee on the Judiciary of the House of Representatives (1947)
+- History of the Committee on the Judiciary of the House of Representatives (1947) H. Doc 80-366
 - History of the Committee on the Judiciary of the House of Representatives (1965)
 - History of the Committee on the Judiciary of the House of Representatives (1972)
 - History of the Committee on the Judiciary of the House of Representatives (1982)
 - [A History of the Committee on the Judiciary, 1813–2006](http://www.gpo.gov/fdsys/pkg/GPO-CDOC-109hdoc153/content-detail.html) (2007)
 
+### Committee on House Administration
+* [A History of the Committee on House Administration: 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
+
 ### Natural Resources Committee
 - Historical Information of the Committee on Resources and Its Predecessor Committees, 1807–2002: Preparation for a Bicentennial (2002)
 
+## Committee on Oversight and Government Reform
+
+- U. S. House Committee on Government Operations. Activities of the House Committee on Government Operations, 97th Congress, First and Second Sessions, 1981–1982. 97th Cong., 2nd sess., 1982, H. Rept. 97-994. (See pages 9-12 for historical background of the committee.)
+
+### Committee on Resources
+
+- U. S. House Committee on Resources. Historical Information of the Committee on Resources and Its Predecessor Committees, 1807–2002: Preparation for a Bicentennial. 107th Cong., 2nd sess., 2002. Committee Print 107-G.
+
 ### Rules Committee
-- A History of the Committee on Rules: 1st to 97th Congress, 1789–1981 (1982)
+* [A History of the Committee on Rules: 1789-1981](https://babel.hathitrust.org/cgi/pt?id=uc1.31822021726013&seq=6) (1983)
 
 ### Science, Space, And Technology Committee
-- Toward the Endless Frontier: History of the Committee on Science and Technology, 1959–1979 (1980)
+- [Toward the Endless Frontier: History of the Committee on Science and Technology, 1959–1979](https://archive.org/details/towardendlessfro00hech) (1980)
 - A History of the Committee on Science and Technology, 85th–110th Congresses, 1958–2008 (2008)
 
 ### Small Business Committee
 - A History and Accomplishments of the Permanent Select Committee on Small Business, House of Representatives of the United States, 77th to 92nd Congresses, 1941–1972 (1974)
+
+### Ethics Committee (formerly Committee on Standards of Official Conduct)
+
+[The House Committee on Standards of Official Conduct: A Brief History of Its Evolution and Jurisdiction. CRS Report for Congress 98-15. Report Prepared by Mildred Amer.](https://digital.library.unt.edu/ark:/67531/metadc29529/m1/1/high_res_d/98-15_2010Aug02.pdf) (Washington, D.C.: Congressional Research Service, Library of Congress, 2008).
 
 ### Transportation And Infrastructure Committee
 - 1883 to Present: Structure and Function of the Committee on Public Works, U.S. House of Representatives (1974)
@@ -72,13 +92,9 @@
 - History of House Committees Considering Veterans' Legislation (1990)
 
 ### Ways And Means
-- [The Committee on Ways and Means, A Bicentennial History 1789–1989](http://www.gpo.gov/fdsys/pkg/GPO-CDOC-100hdoc244/pdf/GPO-CDOC-100hdoc244.pdf) (1988)
+* [The Committee on Ways and Means: A History 1789-2019](https://www.govinfo.gov/content/pkg/GPO-CDOC-100hdoc244/pdf/GPO-CDOC-100hdoc244.pdf) (2019)- [The Committee on Ways and Means, A Bicentennial History 1789–1989](http://www.gpo.gov/fdsys/pkg/GPO-CDOC-100hdoc244/pdf/GPO-CDOC-100hdoc244.pdf) (1988)
 
-### Committee on Rules
-* [A History of the Committee on Rules: 1789-1981](https://babel.hathitrust.org/cgi/pt?id=uc1.31822021726013&seq=6) (1983)
-
-### Ways and Means
-* [The Committee on Ways and Means: A History 1789-2019](https://www.govinfo.gov/content/pkg/GPO-CDOC-100hdoc244/pdf/GPO-CDOC-100hdoc244.pdf) (2019)
+### Permanent Select Committee on Intelligence
 
 ## Senate Committees
 
