@@ -99,7 +99,7 @@
 ### Natural Resources Committee
 - Historical Information of the Committee on Resources and Its Predecessor Committees, 1807–2002: Preparation for a Bicentennial (2002)
 
-## Committee on Oversight and Government Reform
+### Committee on Oversight and Government Reform
 
 - U. S. House Committee on Government Operations. Activities of the House Committee on Government Operations, 97th Congress, First and Second Sessions, 1981–1982. 97th Cong., 2nd sess., 1982, H. Rept. 97-994. (See pages 9-12 for historical background of the committee.)
 
