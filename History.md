@@ -15,7 +15,7 @@
     - [Judiciary Committee](#judiciary-committee)
     - [Committee on House Administration](#committee-on-house-administration)
     - [Natural Resources Committee](#natural-resources-committee)
-  - [Committee on Oversight and Government Reform](#committee-on-oversight-and-government-reform)
+    - [Committee on Oversight and Government Reform](#committee-on-oversight-and-government-reform)
     - [Committee on Resources](#committee-on-resources)
     - [Rules Committee](#rules-committee)
     - [Science, Space, And Technology Committee](#science-space-and-technology-committee)
