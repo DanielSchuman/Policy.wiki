@@ -4,11 +4,17 @@
   - [House of Representatives (chamber)](#house-of-representatives-chamber)
   - [Senate (chamber)](#senate-chamber)
   - [House of Representatives Committees](#house-of-representatives-committees)
+    - [Appropriations Committee](#appropriations-committee)
+    - [Committee on House Administration](#committee-on-house-administration)
   - [Senate Committees](#senate-committees)
   - [House of Representatives Support Offices](#house-of-representatives-support-offices)
   - [Senate Support Offices](#senate-support-offices)
-  - [House of Representatives Support Agencies](#house-of-representatives-support-agencies)
-  - [Senate Support Agencies](#senate-support-agencies)
+  - [Support Agencies](#support-agencies)
+    - [Library of Congress / Congressional Research Service](#library-of-congress-congressional-research-service)
+    - [Government Accountability Office](#government-accountability-office)
+    - [Government Publishing Office](#government-publishing-office)
+    - [Office of Congressional Workplace Rights](#office-of-congressional-workplace-rights)
+    - [Office of Technology Assessment](#office-of-technology-assessment)
 
 <!-- END INDEX -->
 
