@@ -6,6 +6,7 @@
   - [House of Representatives Committees](#house-of-representatives-committees)
     - [Appropriations Committee](#appropriations-committee)
     - [Committee on House Administration](#committee-on-house-administration)
+    - [Committee on Rules](#committee-on-rules)
   - [Senate Committees](#senate-committees)
   - [House of Representatives Support Offices](#house-of-representatives-support-offices)
   - [Senate Support Offices](#senate-support-offices)
