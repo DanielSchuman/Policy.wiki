@@ -71,7 +71,7 @@
 - United States House of Representatives Committee on Agriculture 150th Anniversary (1970)
 
 ### Appropriations Committee
-- A History of the Committee on Appropriations, House of Representatives (1941)
+- [A History of the Committee on Appropriations, House of Representatives](https://books.google.com/books/about/A_History_of_the_Committee_on_Appropriat.html?id=cNThzgEACAAJ) (1941)
 - [A Concise History of the House of Representatives Committee on Appropriations](https://www.govinfo.gov/app/details/GOVPUB-Y4_AP6_1-PURL-gpo13071) (2010)
 
 ### Committee on Armed Services
@@ -79,8 +79,8 @@
 ### Committee on the Budget
 
 ### Energy And Commerce Committee
-- Historical Data Regarding the Creation and Jurisdiction of the Committee on Interstate and Foreign Commerce, House of Representatives (1971)
-- 180 Years of Service: A Brief History of the Committee on Interstate and Foreign Commerce, U.S. House of Representatives (1975)
+- [Historical Data Regarding the Creation and Jurisdiction of the Committee on Interstate and Foreign Commerce, House of Representatives](https://babel.hathitrust.org/cgi/pt?id=uc1.a0000136168&seq=1) (1971)
+- [180 Years of Service: A Brief History of the Committee on Interstate and Foreign Commerce, U.S. House of Representatives](https://babel.hathitrust.org/cgi/pt?id=uc1.a0000135186&seq=3) (1975)
 
 ### Committee on Financial Services
 
@@ -97,7 +97,7 @@
 * [A History of the Committee on House Administration: 1947-2012](https://www.govinfo.gov/content/pkg/CPRT-112HPRT72170/pdf/CPRT-112HPRT72170.pdf)
 
 ### Natural Resources Committee
-- Historical Information of the Committee on Resources and Its Predecessor Committees, 1807–2002: Preparation for a Bicentennial (2002)
+- [Historical Information of the Committee on Resources and Its Predecessor Committees, 1807–2002: Preparation for a Bicentennial](https://www.govinfo.gov/content/pkg/CPRT-107HPRT83340/pdf/CPRT-107HPRT83340.pdf) (2002)
 
 ### Committee on Oversight and Government Reform
 
@@ -119,14 +119,14 @@
 
 ### Ethics Committee (formerly Committee on Standards of Official Conduct)
 
-[The House Committee on Standards of Official Conduct: A Brief History of Its Evolution and Jurisdiction. CRS Report for Congress 98-15. Report Prepared by Mildred Amer.](https://digital.library.unt.edu/ark:/67531/metadc29529/m1/1/high_res_d/98-15_2010Aug02.pdf) (Washington, D.C.: Congressional Research Service, Library of Congress, 2008).
+[The House Committee on Standards of Official Conduct: A Brief History of Its Evolution and Jurisdiction. CRS Report for Congress 98-15. Report Prepared by Mildred Amer.](https://www.congress.gov/crs-product/98-15) (Washington, D.C.: Congressional Research Service, Library of Congress, 2008).
 
 ### Transportation And Infrastructure Committee
-- 1883 to Present: Structure and Function of the Committee on Public Works, U.S. House of Representatives (1974)
+- [1883 to Present: Structure and Function of the Committee on Public Works, U.S. House of Representatives](https://babel.hathitrust.org/cgi/pt?id=uc1.a0000094441&seq=3) (1974)
 
 ### Veterans’ Affairs
 - History of House Committees Considering Veterans' Legislation (1982)
-- History of House Committees Considering Veterans' Legislation (1983)
+- [History of House Committees Considering Veterans' Legislation](https://babel.hathitrust.org/cgi/pt?id=pur1.32754078701103&seq=1) (1983)
 - History of House Committees Considering Veterans' Legislation (1990)
 
 ### Ways And Means
