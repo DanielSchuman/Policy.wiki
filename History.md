@@ -225,6 +225,17 @@
 ### Library of Congress / Congressional Research Service
 
 ### Government Accountability Office
+* [GAO Past and Present, 1921 through the 1990s](https://www.gao.gov/assets/2019-09/GAO%20Past%20and%20Present%2C%201921%20through%20the%201990s.pdf)
+* [GAO: Reporting the Facts, 1981-1996, the Charles A. Bowsher Years](https://www.gao.gov/assets/2019-09/690041.pdf)
+* [GAO: working for Good Government since 1921](https://www.gao.gov/assets/2019-09/GAO%20Working%20for%20Good%20Government%20Since%201921.pdf)
+* [How GAO Built Its Dream House](https://www.gao.gov/assets/2019-09/How%20GAO%20Built%20Its%20Dream%20House.pdf)
+* [Defender of the Public Interest: The General Accounting Office, 1921-1966](https://archive.org/details/defenderofpublic00roge)
+* [GAO History: 1921-1991](https://www.gao.gov/products/op-3-hp)
+* [The GAO: The Quest for Accountability in American Government](https://archive.org/details/gaoquestforaccou0000mosh)
+
+
+
+
 
 ### Government Publishing Office
 
