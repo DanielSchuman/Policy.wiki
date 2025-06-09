@@ -67,6 +67,7 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [White House Salaries](https://github.com/DanielSchuman/Policy/wiki/White-House-Salaries)
 * [Foreign Agent Registration Act](https://github.com/DanielSchuman/Policy/wiki/Foreign-Agents-Registration-Act-(FARA))
 * [Presidential Signing Statements](https://github.com/DanielSchuman/Policy/wiki/Presidential-Signing-Statements)
+* [Office of Legal Counsel Opinions](https://github.com/DanielSchuman/Policy/wiki/OLC-opinions)
 
 ## National Security
 * [Clearances data](https://github.com/DanielSchuman/Policy/wiki/Clearances-Data)
