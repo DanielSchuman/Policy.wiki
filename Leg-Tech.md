@@ -1,3 +1,37 @@
+<!-- INDEX -->
+## Table of Contents
+
+- [Project ideas](#project-ideas)
+  - [Inflation Calculator](#inflation-calculator)
+  - [Github Wiki bookmarklet](#github-wiki-bookmarklet)
+  - [New Google document](#new-google-document)
+  - [Unified Hearing & Markup Data](#unified-hearing-markup-data)
+  - [Dashboard for YouTube Videos](#dashboard-for-youtube-videos)
+  - [Connect GAO Reports to Committee Hearings](#connect-gao-reports-to-committee-hearings)
+  - [Floor schedule](#floor-schedule)
+  - [Committee proceeding Transcripts](#committee-proceeding-transcripts)
+  - [Witness database](#witness-database)
+  - [Track appropriations notices](#track-appropriations-notices)
+  - [Submit appropriations documentation](#submit-appropriations-documentation)
+  - [Appropriations bill versions](#appropriations-bill-versions)
+  - [CRS reports to HTML](#crs-reports-to-html)
+  - [Transform GAO reports into markdown](#transform-gao-reports-into-markdown)
+  - [CRS Reports to Wikipedia](#crs-reports-to-wikipedia)
+  - [Statements of Disbursements as Data](#statements-of-disbursements-as-data)
+  - [Bills to Committee](#bills-to-committee)
+  - [Bill Delay Tracker](#bill-delay-tracker)
+  - [Congressional job tracker](#congressional-job-tracker)
+  - [Write my govtrack newsletter for me](#write-my-govtrack-newsletter-for-me)
+  - [Create an alert for resolutions that passed the prior day](#create-an-alert-for-resolutions-that-passed-the-prior-day)
+  - [RFPs for congress](#rfps-for-congress)
+  - [Transform House Committee spending reports into data](#transform-house-committee-spending-reports-into-data)
+  - [Track committee funding levels](#track-committee-funding-levels)
+  - [Appropriations line items](#appropriations-line-items)
+  - [Line up CBJs and Approps Committee report language](#line-up-cbjs-and-approps-committee-report-language)
+
+<!-- END INDEX -->
+
+
 # Project ideas
 
 ## Inflation Calculator
