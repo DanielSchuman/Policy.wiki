@@ -1,9 +1,8 @@
 <!-- INDEX -->
 ## Table of Contents
 
-- [Project ideas](#project-ideas)
+- [Project Ideas To Do](#project-ideas-to-do)
   - [Inflation Calculator](#inflation-calculator)
-  - [Github Wiki bookmarklet](#github-wiki-bookmarklet)
   - [New Google document](#new-google-document)
   - [Unified Hearing & Markup Data](#unified-hearing-markup-data)
   - [Dashboard for YouTube Videos](#dashboard-for-youtube-videos)
@@ -28,20 +27,17 @@
   - [Track committee funding levels](#track-committee-funding-levels)
   - [Appropriations line items](#appropriations-line-items)
   - [Line up CBJs and Approps Committee report language](#line-up-cbjs-and-approps-committee-report-language)
+- [Completed Project Ideas](#completed-project-ideas)
+  - [Github Wiki bookmarklet](#github-wiki-bookmarklet)
 
 <!-- END INDEX -->
 
-
-# Project ideas
+# Project Ideas To Do
 
 ## Inflation Calculator
 Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
 
 The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
-
-## Github Wiki bookmarklet
-
-Create a bookmarklet on firefox that automatically generates an index for a Github wiki page.
 
 ## New Google document 
 When a button on Firefox is pressed, it should create a new google document in a pre-set folder. A window should pop up prompting for the name of the person being met with. The new file should be named in the format of date and the person's name -- e.g.: 2025-01-15 Jane Smith. The new Google doc should be opened with the person's name centered in the first row, the date centered in the second row, and the cursor left aligned on the fourth row.
@@ -262,3 +258,9 @@ Look at the House and Senate appropriations tables published at the end of the a
 ## Line up CBJs and Approps Committee report language
 
 Connect budget justifications with appropriations info committee report sections. 
+
+# Completed Project Ideas
+
+## Github Wiki bookmarklet
+
+Create a bookmarklet on firefox that automatically generates an index for a Github wiki page.
