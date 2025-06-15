@@ -34,16 +34,6 @@
 
 # Project Ideas To Do
 
-## Inflation Calculator
-Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
-
-The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
-
-## New Google document 
-When a button on Firefox is pressed, it should create a new google document in a pre-set folder. A window should pop up prompting for the name of the person being met with. The new file should be named in the format of date and the person's name -- e.g.: 2025-01-15 Jane Smith. The new Google doc should be opened with the person's name centered in the first row, the date centered in the second row, and the cursor left aligned on the fourth row.
-
-I've already built the script but I can't get it to deploy permanently on firefox.
-
 ## Unified Hearing & Markup Data
 Congress does a poor job of publishing relevant information about hearings in one place.
 
@@ -68,6 +58,11 @@ Step 3 may be to provide notice to the user when new information regarding a rel
 
 I care particularly for House Admin and Senate Rules.
 
+## New Google document 
+When a button on Firefox is pressed, it should create a new google document in a pre-set folder. A window should pop up prompting for the name of the person being met with. The new file should be named in the format of date and the person's name -- e.g.: 2025-01-15 Jane Smith. The new Google doc should be opened with the person's name centered in the first row, the date centered in the second row, and the cursor left aligned on the fourth row.
+
+I've already built the script but I can't get it to deploy permanently on firefox.
+
 ## Dashboard for YouTube Videos
 As mentioned in *Unified Hearing & Markup Data*, committees do not always do a good job of putting the event ID on Youtube videos.
 
@@ -81,6 +76,8 @@ You then want the dashboard that does a few thing
 * Ranks committee consistency of putting event ids on videos. Committees with the highest consistency get a good grade, those with low consistency get a bad grade.
 
 * Also consider a feature where once a week the committee is emailed with a list of videos that don't have event IDs, with a link to the youtube page for the video and the event ID they should include.
+
+At the June 2025 Congressional Data Task Force Meeting, the Library of Congress was able to use a tool created by the House Digital Service to identify unlabeled youtube videos with the proper event ID. However, HDS only could provide the data for 2025. This process needs to be run for prior years and provided to the Library for incorporation. We likely will not need this to work for the House in the future.
 
 ## Connect GAO Reports to Committee Hearings
 
@@ -168,12 +165,12 @@ A hard but useful feature:
 * Look at report language accompanying approps bills over time to pull together the same or similar sections and display them together. You can see how ideas have evolved over multiple congresses.
 
 ## CRS reports to HTML
-CRS.Congress.gov will soon publish some CRS reports as HTML, available by API. In addition, a technologist has built for me a tool to transform older CRS reports into HTML.
+CRS.Congress.gov ~~will soon publish~~ __is now publishing as of 2025__ recent CRS reports as HTML, [available by API](https://gpo.congress.gov/). There are many thousands of older CRS reports that are not publicly available as API, but I have them on my [everycrsreport](everycrsreport.com) website. 
 
-1. Incorporate the newly available CRS reports as HTML onto everycrsreport.com
-2. Update the older CRS reports for which HTML is not available by running this tool. 
+1. Incorporate the newly available CRS reports as HTML onto everycrsreport.com (@joshdata can help with this)
+2. Update the older CRS reports for which HTML is not available by running this tool. <-- this is the task
 
-The [committee.report tool](https://github.com/vdavez/committee.report) is also a clever way to solve some of this problem.
+@vdavez built this [committee.report tool](https://github.com/vdavez/committee.report) to transform congressional reports into markdown and then other formats (like HTML). This or a version of it could be modified and used for CRS reports.
 
 Ideally we'd want the reports in markdown so they can be transformed into multiple versions.
 
@@ -197,7 +194,9 @@ Use AI and other technologies to help infuse the contents of CRS reports onto th
 
 ## Statements of Disbursements as Data
 
-Use the pre-existing Sunlight Foundation/ ProPublica scraper tools and turn scanned statements of disbursements into spreadsheet data for House quarterly spending going back to 1980 or so. The old reports are available from the Boston Public Library, I think.
+The [House's statements of disbursements](https://www.house.gov/the-house-explained/open-government/statement-of-disbursements), and the [senate secretary of the senate reports](https://www.senate.gov/legislative/common/generic/report_secsen.htm), show quarterly and semi-annually spending for the House and Senate. These reports can run thousands of pages long. All the data, that can go back decades, should be converted to structured data spreadsheets. Eventually, they should be cleaned up to provide unique identifiers for individuals and the ability to track data on an annual basis (things like staff turnover, staffer pay, etc.)
+
+Use the pre-existing Sunlight Foundation/ ProPublica scraper tools and turn scanned statements of disbursements into spreadsheet data for House quarterly spending going back to 1980 or so. The old reports [from 1970-2018](https://guides.bpl.org/Congress/Disbursements) are available from the Boston Public Library. The House is publishing more recent info as data, so digitizing these once would be incredibly valuable.
 
 ## Bills to Committee
 
@@ -217,10 +216,10 @@ Make it as a dashboard. Look at it several ways:
 
 Create a bsky feed / spreadsheet that lists all jobs on the hill
 
-Clean and parse the data (probably using AI) from the House's employment PDF that comes out weekly
-Organize the data published by the Senate for its political and non-political entities
-Scrape the House website for support office job postings
-Troll USA JOBS for support offices and agencies, such as GAO, LC, CRS, USCP, AOC.
+Clean and parse the data (probably using AI) from the [House's employment PDF](https://www.house.gov/employment/positions-with-members-and-committees) that comes out weekly
+Organize the data [published by the Senate](https://employment.senate.gov/job-vacancies/) for its political and non-political entities
+Scrape the House website for [support office job postings](https://www.house.gov/employment/positions-with-other-house-organizations)
+Troll USA JOBS for support offices and agencies, such as GAO, LC, CRS, USCP, AOC. You can probably get this from the [USA Jobs API](https://developer.usajobs.gov/)
 
 Keep track of when the items are first posted.
 
@@ -255,9 +254,33 @@ The House and Senate pass individual resolutions to provide funding for committe
 
 Look at the House and Senate appropriations tables published at the end of the approps committee reports, which show line item spending. Transform those into data tables that track spending by line item going back years. 
 
+At the end of each committee report for [the 12 appropriations subcommittees](https://www.congress.gov/crs-appropriations-status-table) is a table of spending represented in the bill.
+
+For example, from [this Legislative Branch Appropriations Bill for 2025](https://www.congress.gov/118/crpt/hrpt555/CRPT-118hrpt555.pdf), scroll down to [page 46](https://www.congress.gov/118/crpt/hrpt555/CRPT-118hrpt555.pdf#page=46). Once you rotate the page, it looks like this:
+
+![image1](https://github.com/user-attachments/assets/512bff5c-fac8-4bf7-aff8-dda39ff42af4)
+
+And it's followed by a number of similar pages
+
+![image2](https://github.com/user-attachments/assets/3dd09056-59e6-405d-bbb9-fbf1caa942f7)
+
+What I've been doing is manually extracting the data from the House Committee report, the Senate committee report (which has shared items and different items), and then the joint explanatory report (which accompanies the enacted bill) -- and lining it up in a spreadsheet.
+
+Then I've gone back in time and done the same for prior years. When I put all this together, I end up with a spreadsheet that looks a lot like this:
+
+![image3](https://github.com/user-attachments/assets/ab1ccff5-97b1-4113-a78a-c2549c86ee08)
+
+As you can imagine, this is a ton of work to do. There's mistakes that happen when I type things in by hand. And I've only had time to do this for legislative branch appropriations and not the 11 other appropriations committees.
+
+But it appears that giving proper instructions to LLMs, as [Derek Willis](https://github.com/dwillis) [is doing here](https://thescoop.org/archives/2025/06/09/how-openelections-uses-llms/index.html), makes it possible to comparatively easily extract the information from the spreadsheets. Once that's done, it's a matter of comparing line item descriptions (which can be added or dropped over time) to create a complete spreadsheet of spending over time. That can be done with scripts and fuzzy matching.
+
+Fortunately, appropriators make it fairly straightforward to find links to the right committee reports. (https://www.congress.gov/crs-appropriations-status-table)
+
+It'd be a fair amount of work, but once it's done, it'd be incredibly helpful to track spending over time and we wouldn't ever have to go backwards in time again.
+
 ## Line up CBJs and Approps Committee report language
 
-Connect budget justifications with appropriations info committee report sections. 
+Connect each agency's [budget justifications](https://www.usaspending.gov/agency) with appropriations info committee report sections. 
 
 # Completed Project Ideas
 
@@ -268,3 +291,11 @@ Create a bookmarklet on firefox that automatically generates an index for a Gith
 Create a new firefox bookmark. In the URL, insert this code
 
 `javascript:(() => {   const textarea = document.getElementById('gollum-editor-body');   if (!textarea) {     alert('%E2%9D%8C Wiki editor not found. Make sure you are editing a wiki page.');     return;   }    let content = textarea.value;   content = content.replace(/<!-- INDEX -->[\s\S]*?<!-- END INDEX -->\n?/m, '');    const lines = content.split('\n');   const toc = [];    for (const line of lines) {     const match = line.match(/^(#{1,6})\s+(.*)/);%20%20%20%20%20if%20(match)%20{%20%20%20%20%20%20%20const%20level%20=%20match[1].length;%20%20%20%20%20%20%20const%20title%20=%20match[2].trim();%20%20%20%20%20%20%20const%20slug%20=%20title%20%20%20%20%20%20%20%20%20.toLowerCase()%20%20%20%20%20%20%20%20%20.replace(/[^\w\s-]/g,%20'')%20%20%20%20%20%20%20%20%20.replace(/\s+/g,%20'-');%20%20%20%20%20%20%20toc.push(`${'%20%20'.repeat(level%20-%201)}-%20[${title}](#${slug})`);%20%20%20%20%20}%20%20%20}%20%20%20%20if%20(!toc.length)%20{%20%20%20%20%20alert('No%20headings%20found%20to%20create%20index.');%20%20%20%20%20return;%20%20%20}%20%20%20%20const%20indexBlock%20=%20`<!--%20INDEX%20-->\n##%20Table%20of%20Contents\n\n${toc.join('\n')}\n\n<!--%20END%20INDEX%20-->\n`;%20%20%20textarea.value%20=%20indexBlock%20+%20content;%20%20%20alert('%E2%9C%85%20Table%20of%20Contents%20inserted%20at%20the%20top.');%20})();`
+
+## Inflation Calculator
+* Status: Tool created (but I haven't tested it yet)
+* Github page: https://github.com/civictechdc/congressional-tech/tree/main/projects/5.1-inflation-gsheets
+
+Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
+
+The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
