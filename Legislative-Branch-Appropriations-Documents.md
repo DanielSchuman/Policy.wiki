@@ -20,6 +20,31 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 # Fiscal Year 2026 - 119th Congress, First Session
 
+## Legislative Branch Appropriations Bills
+* House Legislative Branch Appropriations Subcommittee
+* * [Bill as introduced](https://docs.house.gov/meetings/AP/AP24/20250623/118434/BILLS-119-SC-AP-FY2026-LegBranch-SubcommitteeMark.pdf (prior to markup)
+* * [Subcommittee roll call votes](https://docs.house.gov/meetings/AP/AP24/20250623/118434/HMKP-119-AP24-20250623-SD001.pdf)
+* * Note: there were no amendments considered in committee
+* * [Republican bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-leg-branch-bill-subcommittee-summary.pdf)
+* * [Democratic bill summary](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy26-legislative-branch-summary.pdf)
+* * [Democratic fact sheet](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/legislative-branch-fy26-fact-sheet.pdf)
+* * Official [docs.house.gov repository page](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118434)
+* * [Official Republican Appropriations Subcommittee page](https://republicans-appropriations.house.gov/schedule/markups/subcommittee-markup-fiscal-year-2026-legislative-branch-bill)
+* * [Video of proceedings](https://www.youtube.com/watch?v=5SaFdINLw80)
+
+* House Legislative Branch Appropriations Full Committee
+* * [Bill prior to committee markup](https://docs.house.gov/meetings/AP/AP00/20250626/118431/BILLS-119-FC-AP-FY2026-AP00-FY26LegBranchFullCommitteeMark.pdf)
+* * [Committee report prior to markup](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD002.pdf)
+* * Don't yet have access to the managers' amendment adopted by committee prior during the markup
+* * Don't yet have access to the bill reported by committee
+* * Don't yet have access to the amendments adopted, failed, and withdrawn
+* * Official [docs.house.gov repository page](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118431)
+* * Official [Republican Appropriations Committee webpage](https://republicans-appropriations.house.gov/schedule/markups/full-committee-markup-fiscal-year-2026-legislative-branch-bill-updated-interim)
+* * [Video of proceedings](https://www.youtube.com/watch?embeds_referring_euri=https%3A%2F%2Fappropriations.house.gov%2F&source_ve_path=MTY0OTksMjg2NjQsMTY0NTAz&v=r9sEraqvu8w&feature=youtu.be)
+
+
+
+
 ## Agency and Office Written Testimony and Budget Justifications
 
 * Architect of the Capitol: [CBJ]() | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-AustinT-20250408.pdf) | [Senate]()
