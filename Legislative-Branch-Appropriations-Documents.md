@@ -48,7 +48,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Agency and Office Written Testimony and Budget Justifications
 
-* Architect of the Capitol: [CBJ]() | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-AustinT-20250408.pdf) | [Senate]()
+* Architect of the Capitol: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-AustinT-20250408.pdf) | [Senate]()
 * Chief Administrative Officer of the House: [CBJ]() | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-SzpindorC-20250402.pdf)
 * Clerk of the House: [CBJ]() | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-McCumberK-20250402.pdf)
 * Congressional Budget Office: [CBJ](https://www.cbo.gov/system/files/2025-02/61161-BudgetRequest.pdf) | [House](https://docs.house.gov/meetings/AP/AP24/20250409/118123/HHRG-119-AP24-Wstate-SwagelP-20250409.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/phillip_swagel_testimony_42925.pdf)
