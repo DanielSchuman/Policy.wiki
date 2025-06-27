@@ -26,6 +26,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * * [Subcommittee roll call votes](https://docs.house.gov/meetings/AP/AP24/20250623/118434/HMKP-119-AP24-20250623-SD001.pdf)
 * * Note: there were no amendments considered in committee
 * * [Republican bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-leg-branch-bill-subcommittee-summary.pdf)
+* * [Republican fact sheet](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-leg-branch-bill-subcommittee-summary.pdf)
 * * [Democratic bill summary](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/fy26-legislative-branch-summary.pdf)
 * * [Democratic fact sheet](https://democrats-appropriations.house.gov/sites/evo-subsites/democrats-appropriations.house.gov/files/evo-media-document/legislative-branch-fy26-fact-sheet.pdf)
 * * Official [docs.house.gov repository page](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118434)
