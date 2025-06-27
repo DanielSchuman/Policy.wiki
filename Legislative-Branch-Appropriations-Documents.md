@@ -22,7 +22,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Legislative Branch Appropriations Bills
 * House Legislative Branch Appropriations Subcommittee
-* * [Bill as introduced](https://docs.house.gov/meetings/AP/AP24/20250623/118434/BILLS-119-SC-AP-FY2026-LegBranch-SubcommitteeMark.pdf (prior to markup)
+* * [Bill as introduced](https://docs.house.gov/meetings/AP/AP24/20250623/118434/BILLS-119-SC-AP-FY2026-LegBranch-SubcommitteeMark.pdf) (prior to markup)
 * * [Subcommittee roll call votes](https://docs.house.gov/meetings/AP/AP24/20250623/118434/HMKP-119-AP24-20250623-SD001.pdf)
 * * Note: there were no amendments considered in committee
 * * [Republican bill summary](https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-leg-branch-bill-subcommittee-summary.pdf)
