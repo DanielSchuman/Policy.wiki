@@ -2,6 +2,10 @@
 
 * [GAO letter to House Appropriators on Consequences of Cutting GAO](https://punchbowl.news/wp-content/uploads/BudgetMark2026GAO6-25-25Letter-1.pdf) (June 25, 2025)
 
+## Civil Society & Professional Letters
+* "[Thirty Organizations Urge Senate to Protect GAO & Legislative Branch Funding](https://americalabs.org/2025/07/07/thirty-organizations-urge-senate-to-protect-gao-legislative-branch-funding/)" (July 7, 2025)
+* "[Protect GAO: Coalition Opposes Funding Cuts and Authority Restrictions](https://americalabs.org/2025/06/26/protect-gao-coalition-opposes-funding-cuts-and-authority-restrictions/)" (June 25, 2025) 
+
 ## Articles, Blogposts, and Analysis
 * "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union (July 9, 2025)
 * "[House Appropriations Is Trying to Gut the Government Accountability Office: GAO has saved taxpayers $725 billion since 2011. Why reduce its funding?](https://www.exiledpolicy.com/p/house-appropriations-is-trying-to)," Jason Pye, Exiled Policy (July 9, 2025)
