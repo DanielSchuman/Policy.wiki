@@ -21,4 +21,4 @@
 * "[Congress Fights Back...Against Congress: Congressional Republicans threaten their own institutions to protect Trump](https://donmoynihan.substack.com/p/congress-fights-backagainst-congress)," Don Moynihan (June 25, 2025)
 * "[House Republicans Advance Plan to Halve GAO's Funding: Provisions Would Curbs GAO’s Authorities on Impoundment and Oversight and Prevent GAO from Serving Non-Appropriators & Non-Defense Committees](https://firstbranchforecast.substack.com/p/house-republicans-advance-plan-to)," First Branch Forecast (June 24, 2025)
 * "[House Bill Would Lay Waste to Congress's Watchdogs and Information Experts: Appropriators propose a 50% cut to GAO, 12% cut to the Library of Congress](https://firstbranchforecast.substack.com/p/house-bill-would-lay-waste-to-congresss)," First Branch Forecast (June 22, 2025)
-* "[Increasing the GAO’s Return on Investment](https://www.thefai.org/posts/increasing-the-gao-s-return-on-investment): Testimony, Dan Lips, the FAI (May 9, 2025)
+* "[Increasing the GAO’s Return on Investment](https://www.thefai.org/posts/increasing-the-gao-s-return-on-investment)": Testimony, Dan Lips, the FAI (May 9, 2025)
