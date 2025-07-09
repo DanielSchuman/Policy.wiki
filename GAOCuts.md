@@ -6,7 +6,8 @@
 * [FY 2026 Legislative Branch Appropriations Bills, Committee Reports, and other Materials](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#legislative-branch-appropriations-bills)
 
 ## Civil Society & Professional Letters
-* "[Thirty Organizations Urge Senate to Protect GAO & Legislative Branch Funding](https://americalabs.org/2025/07/07/thirty-organizations-urge-senate-to-protect-gao-legislative-branch-funding/)" (July 7, 2025)
+* "[Organizations Affirm Essential Role of Government Accountability Office (GAO)](https://www.rstreet.org/outreach/organizations-affirm-essential-role-of-government-accountability-office-gao/)" (July 9, 2025) -- conservatives letter
+* "[Thirty Organizations Urge Senate to Protect GAO & Legislative Branch Funding](https://americalabs.org/2025/07/07/thirty-organizations-urge-senate-to-protect-gao-legislative-branch-funding/)" (July 7, 2025) -- bipartisan letter
 * "[Protect GAO: Coalition Opposes Funding Cuts and Authority Restrictions](https://americalabs.org/2025/06/26/protect-gao-coalition-opposes-funding-cuts-and-authority-restrictions/)" (June 25, 2025) 
 
 ## Articles, Blogposts, and Analysis
