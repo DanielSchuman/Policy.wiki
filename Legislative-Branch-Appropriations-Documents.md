@@ -36,11 +36,25 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * House Legislative Branch Appropriations Full Committee
 * * [Bill prior to committee markup](https://docs.house.gov/meetings/AP/AP00/20250626/118431/BILLS-119-FC-AP-FY2026-AP00-FY26LegBranchFullCommitteeMark.pdf)
 * * [Committee report prior to markup](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD002.pdf)
-* * Don't yet have access to the managers' amendment adopted by committee prior during the markup
+* * [Amendments Adopted, Withdrawn, and Rejected by the Committee](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD004.pdf)
+* * * Clyde Amendment #1 -- concerns provision preventing member COLA -- voice vote, not adopted
+* * * Hoyer Amendment #1 -- concerns provision preventing member COLA -- withdrawn
+* * * Cuellar Amendment -- contract management requirements -- withdrawn
+* * * Hoyer Amendment #2 -- restore GAO funding levels -- not adopted 27-33
+* * * Quigley Amendment #1 -- remove language directing GAO to provide prior notice to appropriators before starting non statutory tasks -- voice vote, not adopted 
+* * * Aguilar Amendment #1 -- allowing DACA to work for Congress -- adopted 32-29
+* * * Espaillat Amendment #1 -- removes long term lease language, removes language saying member can provide dental services and is not a fiduciary, removes anti DEI office language, removes language that allows religiously-based discrimination against LGBT, adds plastic waste reduction language -- not adopted, voice vote
+* * * Espaillat Amendment #2 -- requiring installation of USCP plaque within 12 hours -- not adopted, 28-34
+* * * Torres Amendment #1 -- add $400m to GAO funding, rescinds funds for Trump jet from Qatar -- not adopted, 26-34
+* * * Espaillat Amendment #3 -- preventing Library of Congress from providing information to DOGE -- not adopted 28-33
+* * * Espaillat Amendment #4 -- increasing salaries and expenses for House from $1.9B to $2.02B, Establishing law enforcement coordinator in each member office at $44k each, allowing the SAA to designate one person per office as law enforcement coordinators -- withdrawn (likely subject to an ongoing negotiation between Democratic and Republican leadership)
+* * * Underwood Amendment #1 -- extend PUMP Act protections to congressional employees -- not adopted 28-33
+* * * Gluesencamp Perez Amendment #1 -- direct the Office of Congressional Conduct to establish a standard to identify a cognitively impaired member -- not adopted, voice vote
+* * [Managers' amendment](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD004.pdf) adopted by voice vote 
 * * Don't yet have access to the bill reported by committee
-* * Don't yet have access to the amendments adopted, failed, and withdrawn
 * * Official [docs.house.gov repository page](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118431)
 * * Official [Republican Appropriations Committee webpage](https://republicans-appropriations.house.gov/schedule/markups/full-committee-markup-fiscal-year-2026-legislative-branch-bill-updated-interim)
+* * [Roll Call Votes](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD005.pdf)
 * * [Video of proceedings](https://www.youtube.com/watch?embeds_referring_euri=https%3A%2F%2Fappropriations.house.gov%2F&source_ve_path=MTY0OTksMjg2NjQsMTY0NTAz&v=r9sEraqvu8w&feature=youtu.be)
 
 
