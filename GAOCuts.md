@@ -10,7 +10,7 @@
 * "[Protect GAO: Coalition Opposes Funding Cuts and Authority Restrictions](https://americalabs.org/2025/06/26/protect-gao-coalition-opposes-funding-cuts-and-authority-restrictions/)" (June 25, 2025) 
 
 ## Articles, Blogposts, and Analysis
-* "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union (July 9, 2025)
+* "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union Foundation (July 9, 2025)
 * "[Congress Must Protect the GAO from Executive Overreach](https://www.pogo.org/analysis/congress-must-protect-the-gao-from-executive-overreach)" Project on Government Oversight (July 9, 2025)
 * "[House Appropriations Is Trying to Gut the Government Accountability Office: GAO has saved taxpayers $725 billion since 2011. Why reduce its funding?](https://www.exiledpolicy.com/p/house-appropriations-is-trying-to)," Jason Pye, Exiled Policy (July 9, 2025)
 * "[Vandalizing the Legislative Branch: Will the Senate take a more measured approach to Legislative Branch Funding?](https://firstbranchforecast.substack.com/p/vandalizing-the-first-branch)," First Branch Forecast (July 9, 2025)
