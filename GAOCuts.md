@@ -4,4 +4,8 @@
 
 ## Articles, Blogposts, and Analysis
 * "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union (July 9, 2025)
+* "[House Appropriations Is Trying to Gut the Government Accountability Office: GAO has saved taxpayers $725 billion since 2011. Why reduce its funding?](https://www.exiledpolicy.com/p/house-appropriations-is-trying-to)," Jason Pye, Exiled Policy (July 9, 2025)
+* "[Vandalizing the Legislative Branch: Will the Senate take a more measured approach to Legislative Branch Funding?](https://firstbranchforecast.substack.com/p/vandalizing-the-first-branch)," First Branch Forecast (July 9, 2025)
 * "[Congress should reform the Government Accountability Office, not gut it](https://thehill.com/opinion/congress-blog/5377629-gao-reform-may-serve-taxpayers/)," Dan Lips, the Foundation for American Innovation (July 1, 2025)
+* "[House Republicans Advance Plan to Halve GAO's Funding: Provisions Would Curbs GAO’s Authorities on Impoundment and Oversight and Prevent GAO from Serving Non-Appropriators & Non-Defense Committees](https://firstbranchforecast.substack.com/p/house-republicans-advance-plan-to)," First Branch Forecast (June 24, 2025)
+* "[House Bill Would Lay Waste to Congress's Watchdogs and Information Experts: Appropriators propose a 50% cut to GAO, 12% cut to the Library of Congress](https://firstbranchforecast.substack.com/p/house-bill-would-lay-waste-to-congresss)," First Branch Forecast (June 22, 2025)
