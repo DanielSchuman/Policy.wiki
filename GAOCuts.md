@@ -10,7 +10,7 @@
 * "[Organizations Affirm Essential Role of Government Accountability Office (GAO)](https://www.rstreet.org/outreach/organizations-affirm-essential-role-of-government-accountability-office-gao/)" (July 9, 2025) -- conservatives letter
 * "[Thirty Organizations Urge Senate to Protect GAO & Legislative Branch Funding](https://americalabs.org/2025/07/07/thirty-organizations-urge-senate-to-protect-gao-legislative-branch-funding/)" (July 7, 2025) -- bipartisan letter
 * "[Protect GAO: Coalition Opposes Funding Cuts and Authority Restrictions](https://americalabs.org/2025/06/26/protect-gao-coalition-opposes-funding-cuts-and-authority-restrictions/)" (June 25, 2025) 
-* "[Increasing the GAO’s Return on Investment](https://www.thefai.org/posts/increasing-the-gao-s-return-on-investment): Testimony, Dan Lips, the FAI (May 9, 2025)
+
 
 ## Articles, Blogposts, and Analysis
 * "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union Foundation (July 9, 2025)
@@ -21,3 +21,4 @@
 * "[Congress Fights Back...Against Congress: Congressional Republicans threaten their own institutions to protect Trump](https://donmoynihan.substack.com/p/congress-fights-backagainst-congress)," Don Moynihan (June 25, 2025)
 * "[House Republicans Advance Plan to Halve GAO's Funding: Provisions Would Curbs GAO’s Authorities on Impoundment and Oversight and Prevent GAO from Serving Non-Appropriators & Non-Defense Committees](https://firstbranchforecast.substack.com/p/house-republicans-advance-plan-to)," First Branch Forecast (June 24, 2025)
 * "[House Bill Would Lay Waste to Congress's Watchdogs and Information Experts: Appropriators propose a 50% cut to GAO, 12% cut to the Library of Congress](https://firstbranchforecast.substack.com/p/house-bill-would-lay-waste-to-congresss)," First Branch Forecast (June 22, 2025)
+* "[Increasing the GAO’s Return on Investment](https://www.thefai.org/posts/increasing-the-gao-s-return-on-investment): Testimony, Dan Lips, the FAI (May 9, 2025)
