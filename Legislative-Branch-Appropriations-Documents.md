@@ -62,7 +62,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Agency and Office Written Testimony and Budget Justifications
 
-* Architect of the Capitol: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-AustinT-20250408.pdf) | [Senate]
+* Architect of the Capitol: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-AustinT-20250408.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/thomas_austin_testimony_5625.pdf)
 * Chief Administrative Officer of the House: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-SzpindorC-20250402.pdf)
 * Clerk of the House: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-McCumberK-20250402.pdf)
 * Congressional Budget Office: [CBJ](https://www.cbo.gov/system/files/2025-02/61161-BudgetRequest.pdf) | [House](https://docs.house.gov/meetings/AP/AP24/20250409/118123/HHRG-119-AP24-Wstate-SwagelP-20250409.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/phillip_swagel_testimony_42925.pdf)
@@ -71,15 +71,15 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * Government Accountability Office: [CBJ](https://www.gao.gov/products/gao-25-108401) | [House](https://docs.house.gov/meetings/AP/AP24/20250409/118123/HHRG-119-AP24-Wstate-DodaroG-20250409.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/gene_dodaro_testimony_42925.pdf)
 * Government Publishing Office: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250409/118123/HHRG-119-AP24-Wstate-HalpernH-20250409.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/hugh_halpern_testimony_43025.pdf)
 * House Office of Inspector General: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-StevensonC-20250402.pdf)
-* Library of Congress: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-HaydenC-20250408.pdf) | [Senate]
+* Library of Congress: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-HaydenC-20250408.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/carla_hayden_testimony_5625.pdf)
 * Office of Congressional Workplace Rights: [CBJ] | [House] | [Senate]
 * Office of General Counsel of the House of Representatives: [CBJ] | [House]
 * Office of Law Revision Counsel of the House of Representatives: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-LindseyB-20250402.pdf)
 * Office of Legislative Counsel of the House of Representatives: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-BurkeW-20250402.pdf)
 * Sergeant at Arms of the House: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250402/118080/HHRG-119-AP24-Wstate-McFarlandW-20250402.pdf)
-* Sergeant at Arms of the Senate: [CBJ] | [Senate]
+* Sergeant at Arms of the Senate: [CBJ] | [Senate](https://www.appropriations.senate.gov/imo/media/doc/jennifer_hemingway_testimony.pdf)
 * Stennis Center: [CBJ] | [House] | [Senate]
-* US Capitol Police: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118104/HHRG-119-AP24-Wstate-MangerJ-20250408.pdf) | [Senate]
+* US Capitol Police: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118104/HHRG-119-AP24-Wstate-MangerJ-20250408.pdf) | [Senate](https://www.appropriations.senate.gov/imo/media/doc/chief_jthomasmangertestimony.pdf)
 * US Copyright Office: [CBJ] | [House](https://docs.house.gov/meetings/AP/AP24/20250408/118103/HHRG-119-AP24-Wstate-PerlmutterS-20250408.pdf) | [Senate]
 
 ## Public Witnesses
