@@ -9,6 +9,7 @@
 ## Civil Society & Professional Letters
 * "[Organizations Affirm Essential Role of Government Accountability Office (GAO)](https://www.rstreet.org/outreach/organizations-affirm-essential-role-of-government-accountability-office-gao/)" (July 9, 2025) -- conservatives letter
 * "[Thirty Organizations Urge Senate to Protect GAO & Legislative Branch Funding](https://americalabs.org/2025/07/07/thirty-organizations-urge-senate-to-protect-gao-legislative-branch-funding/)" (July 7, 2025) -- bipartisan letter
+* "[Bipartisan Policy Center Action Letter in support of GAO, Leg Branch Funding Levels](https://bpcaction.org/wp-content/uploads/BPC-Action-Letter-to-Sen-Leg-Approps-Subcommittee-July-2025.pdf) (July 9, 2025)
 * "[Protect GAO: Coalition Opposes Funding Cuts and Authority Restrictions](https://americalabs.org/2025/06/26/protect-gao-coalition-opposes-funding-cuts-and-authority-restrictions/)" (June 25, 2025) 
 
 
