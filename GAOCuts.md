@@ -2,6 +2,7 @@
 
 * [GAO letter to House Appropriators on Consequences of Cutting GAO](https://punchbowl.news/wp-content/uploads/BudgetMark2026GAO6-25-25Letter-1.pdf) (June 25, 2025)
 * [FY 2026 GAO Budget Request](https://files.gao.gov/reports/GAO-25-108440/index.html)
+* [Letter from 103 Members of House of Representatives Opposing GAO Cuts](https://landsman.house.gov/posts/landsman-leads-100-members-of-congress-to-fight-federal-cuts-to-government-watchdog), Rep. Landsman (July 10, 2025)
 
 ## Appropriations
 * [FY 2026 Legislative Branch Appropriations Bills, Committee Reports, and other Materials](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#legislative-branch-appropriations-bills)
