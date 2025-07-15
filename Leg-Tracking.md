@@ -1,4 +1,10 @@
-## House
+# House of Representatives
+
+## House Floor
+
+### House Institutional Resources
+* [House Clerk's Weekly Floor Schedule](https://docs.house.gov/floor/) -- contains bill text and committee reports that are scheduled for floor action this week and the time & date they were published online; also has an archive of that information for prior weeks; is published as structured data
+* [Rules Committee Website](https://rules.house.gov/) -- contains the text of legislation sent to the Rules Committee, all amendments submitted for consideration by the committee, the disposition of the amendments, and the reported rule
 
 ### House Floor Democrats
 * [House Democrats Whips Weekly Preview](https://democraticwhip.house.gov/floor-resources/whips-weekly-preview) -- generic information about what's scheduled for the floor
@@ -10,7 +16,14 @@
 ### House Floor Republicans
 * [House Republicans Weekly Floor Schedule](https://www.majorityleader.gov/schedule/weekly-schedule.htm) -- general information about what's scheduled for the floor
 * [House Republicans Daily Floor Schedule](https://www.majorityleader.gov/schedule/default.aspx) -- general information about what's scheduled for the floor that day (does _not_ include vote recommendations)
-* **The Leader's Floor Lookout** -- a weekly blogpost published by the House Majority Leader as a [press release](https://www.majorityleader.gov/news/) providing a Republican perspective on the bills scheduled for floor consideration and why they deserve support (this information is not t
+* **The Leader's Floor Lookout** -- a weekly blogpost published by the House Majority Leader as a [press release](https://www.majorityleader.gov/news/) providing a Republican perspective on the bills scheduled for floor consideration and why they deserve support -- look for article that start with "The Leader’s Floor Lookout" (there is no RSS feed of just this)
 
-### House Institutional Resources
-* [House Clerk's Weekly Floor Schedule](https://docs.house.gov/floor/) -- contains bill text and committee reports that are scheduled for floor action this week and the time & date they were published online; also has an archive of that information for prior weeks; is published as structured data
+## House Committees
+
+### House Committee Institutional Resources
+* [House Clerk's Committee Repository](https://docs.house.gov/Committee/Calendar/ByWeek.aspx?WeekOf=07132025_07192025) -- contains the official notices of committee proceedings and committee documents
+* [Library of Congress Committee Schedules](https://www.congress.gov/committee-schedule/weekly/2025/07/14) -- aggregates information from the House Clerk's Committee repository and also includes links to committee video in many instances
+
+### House Committee Republican Resources
+* **House Republican Committee Cliff Notes** -- available from the House Majority Leader's [press releases](https://www.majorityleader.gov/news/) webpage -- provides a preview of committee proceedings that week, sometimes with messaging
+* **The Republican Recap** -- available from the House Majority Leader's [press releases](https://www.majorityleader.gov/news/) webpage -- provides a recap of floor and committee proceedings with Republican messaging 
