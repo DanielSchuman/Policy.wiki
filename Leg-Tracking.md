@@ -28,8 +28,15 @@
 * **House Republican Committee Cliff Notes** -- available from the House Majority Leader's [press releases](https://www.majorityleader.gov/news/) webpage -- provides a preview of committee proceedings that week, sometimes with messaging
 * **The Republican Recap** -- available from the House Majority Leader's [press releases](https://www.majorityleader.gov/news/) webpage -- provides a recap of floor and committee proceedings with Republican messaging 
 
-# Resources
+# House Resources
 * **Cloakroom**: [House Democratic Cloakroom](https://democraticcloakroom.house.gov/) | [House Republican Cloakroom](https://repcloakroom.house.gov/)
-* **Party**: [Democratic Caucus](https://www.dems.gov/) | [Republican Conference](https://www.gop.gov/)
+* [Speaker of the House](https://www.speaker.gov/)
 * Leader: [Democratic Leader](https://democraticleader.house.gov/) | [Republican Leader](republicanleader.gov)
 * Whip: [Democratic Whip](https://democraticwhip.house.gov/) | [Republican Whip](republicanwhip.gov)
+* **Party**: [Democratic Caucus](https://www.dems.gov/) | [Republican Conference](https://www.gop.gov/)
+
+# Senate Resources
+* Party: [Senate Democratic Caucus](https://www.democrats.senate.gov/) | [Senate Republican Conference](https://www.republican.senate.gov/)
+* Leader: [Senate Democratic Leader is same as party](democraticleader.senate.gov) | [Senate Republican Leader](https://www.republicanleader.senate.gov/
+* Leaders: [Schumer](https://www.schumer.senate.gov/) | [Thune](https://www.thune.senate.gov/public/)
+* Policy: [Senate Democratic Policy Committee is same as party](https://www.democrats.senate.gov/about-senate-dems/dspc) | [Senate Republican Policy Committee](https://www.rpc.senate.gov/)
