@@ -29,7 +29,7 @@
 * **The Republican Recap** -- available from the House Majority Leader's [press releases](https://www.majorityleader.gov/news/) webpage -- provides a recap of floor and committee proceedings with Republican messaging 
 
 # Resources
-* **Cloakroom**: [House Democratic Cloakroom](https://democraticcloakroom.house.gov/) [House Republican Cloakroom](https://repcloakroom.house.gov/)
-* **Party**: [Democratic Caucus](https://www.dems.gov/) [Republican Conference](https://www.gop.gov/)
-* Leader: [Democratic Leader](https://democraticleader.house.gov/) [Republican Leader](republicanleader.gov)
-* Whip: [Democratic Whip](https://democraticwhip.house.gov/) [Republican Whip](republicanwhip.gov)
+* **Cloakroom**: [House Democratic Cloakroom](https://democraticcloakroom.house.gov/) | [House Republican Cloakroom](https://repcloakroom.house.gov/)
+* **Party**: [Democratic Caucus](https://www.dems.gov/) | [Republican Conference](https://www.gop.gov/)
+* Leader: [Democratic Leader](https://democraticleader.house.gov/) | [Republican Leader](republicanleader.gov)
+* Whip: [Democratic Whip](https://democraticwhip.house.gov/) | [Republican Whip](republicanwhip.gov)
