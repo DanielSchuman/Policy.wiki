@@ -57,6 +57,15 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * * [Roll Call Votes](https://docs.house.gov/meetings/AP/AP00/20250626/118431/HMKP-119-AP00-20250626-SD005.pdf)
 * * [Video of proceedings](https://www.youtube.com/watch?embeds_referring_euri=https%3A%2F%2Fappropriations.house.gov%2F&source_ve_path=MTY0OTksMjg2NjQsMTY0NTAz&v=r9sEraqvu8w&feature=youtu.be)
 
+* Senate Legislative Branch Appropriations Subcommittee
+* * No subcommittee proceeding
+
+* Senate Legislative Branch Appropriations Full Committee
+* * [Bill Text](https://www.appropriations.senate.gov/imo/media/doc/fy26_leg_branch_bill_text.pdf)
+* * [Committee Report](https://www.appropriations.senate.gov/imo/media/doc/fy26_leg_branch_senate_report.pdf)
+* * [Manager's Package](https://www.appropriations.senate.gov/imo/media/doc/fy26_legislative_branch_adopted_amendment.pdf)
+* * [One page summary](https://www.appropriations.senate.gov/imo/media/doc/fy26_leg_branch_senate_bill_summary.pdf)
+* * [Video and committee webpage](https://www.appropriations.senate.gov/hearings/full-committee-markup-of-commerce-justice-science-agriculture-rural-development-fda-and-legislative-branch-appropriations-acts)
 
 ## Agency and Office Written Testimony and Budget Justifications
 
