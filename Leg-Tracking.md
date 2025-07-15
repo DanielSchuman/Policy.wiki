@@ -40,3 +40,4 @@
 * Leader: [Senate Democratic Leader is same as party](democraticleader.senate.gov) | [Senate Republican Leader](https://www.republicanleader.senate.gov/
 * Leaders: [Schumer](https://www.schumer.senate.gov/) | [Thune](https://www.thune.senate.gov/public/)
 * Policy: [Senate Democratic Policy Committee is same as party](https://www.democrats.senate.gov/about-senate-dems/dspc) | [Senate Republican Policy Committee](https://www.rpc.senate.gov/)
+* Whip: [No Democratic webpage, go to Sen. Durbin](https://www.durbin.senate.gov/) | [Senate Republican Whip refers to Sen. Barrasso](https://www.barrasso.senate.gov/)
