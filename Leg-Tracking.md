@@ -37,6 +37,7 @@
 * Senate Republicans no longer publish a daily senate floor schedule [formerly here](https://www.rpc.senate.gov/schedule) -- last updated in 2023
 * [Senate Democratic Anticipated Floor Schedule](https://www.democrats.senate.gov/floor/senate-schedule)
 * [Senate Democratic Wrap Up of Floor Activity](https://www.democrats.senate.gov/floor/wrap-up)
+* [The Senate Press Gallery](https://www.dailypress.senate.gov/) has an excellent real-time summary of floor activities
 
 ## Senate Committees
 * [Senate Hearings and Meetings Notices](https://www.senate.gov/committees/hearings_meetings.htm)
