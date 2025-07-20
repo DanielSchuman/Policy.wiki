@@ -32,8 +32,8 @@
 ### House Committee Democratic Resources
 * N/A
 
-## Senate Floor
 # United States Senate
+## Senate Floor
 * Senate Republicans no longer publish a daily senate floor schedule [formerly here](https://www.rpc.senate.gov/schedule) -- last updated in 2023
 * [Senate Democratic Anticipated Floor Schedule](https://www.democrats.senate.gov/floor/senate-schedule)
 * [Senate Democratic Wrap Up of Floor Activity](https://www.democrats.senate.gov/floor/wrap-up)
