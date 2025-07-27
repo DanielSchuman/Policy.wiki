@@ -15,6 +15,8 @@
 
 
 ## Articles, Blogposts, and Analysis
+* "[Leg Branch Bill Advances in Senate](https://firstbranchforecast.substack.com/p/leg-branch-bill-advances-in-senate)," First Branch Forecast (July 22, 2025)
+* "[A Curious Tale of Two Congressional Agencies](https://mtaps.substack.com/p/a-curious-tale-of-two-congressional),"  Mark Tapscott, Tapscott's copy desk (July 20, 2025)
 * "[Congress tries to ban insider trading by its members: And groups rally to opposed cuts to the Government Watchdog](https://kevinrkosar.substack.com/p/congress-tries-to-ban-insider-trading)," Kosar on Congress and Governance (July 11, 2025)
 * "[Cutting Congress’s Watchdog Would Be a Costly Mistake](https://www.ntu.org/foundation/detail/cutting-congresss-watchdog-would-be-a-costly-mistake)," National Taxpayers Union Foundation (July 9, 2025)
 * "[Congress Must Protect the GAO from Executive Overreach](https://www.pogo.org/analysis/congress-must-protect-the-gao-from-executive-overreach)" Project on Government Oversight (July 9, 2025)
