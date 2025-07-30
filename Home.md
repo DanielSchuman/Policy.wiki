@@ -76,6 +76,7 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 
 ## Other
 * [Legislative Branch Technology Ideas and Projects](https://github.com/DanielSchuman/Policy/wiki/Leg-Tech)
+* [Member Public Data Censorship](https://github.com/DanielSchuman/Policy/wiki/Censorship)
 * [Tracking the legislative process](https://github.com/DanielSchuman/Policy/wiki/Leg-Tracking)
 * [Parliament Reference Services](https://github.com/DanielSchuman/Policy/wiki/Parliamentary-Reference-Services)
 * [Political Tropes](https://github.com/DanielSchuman/Policy/wiki/Political-Tropes)
