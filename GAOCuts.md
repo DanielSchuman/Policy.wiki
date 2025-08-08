@@ -15,6 +15,7 @@
 
 
 ## Articles, Blogposts, and Analysis
+* "GAO Budget Stand-Off: Why Is the House GOP Cutting Off Its Nose to Spite Its Face?](https://washingtonstand.com/article/gao-budget-standoff-why-is-the-house-gop-cutting-off-its-nose-to-spite-its-face)," Mark Tapscott, The Washington Stand (August 1, 2025)
 * "[Leg Branch Bill Advances in Senate](https://firstbranchforecast.substack.com/p/leg-branch-bill-advances-in-senate)," First Branch Forecast (July 22, 2025)
 * "[A Curious Tale of Two Congressional Agencies](https://mtaps.substack.com/p/a-curious-tale-of-two-congressional),"  Mark Tapscott, Tapscott's copy desk (July 20, 2025)
 * "[Congress tries to ban insider trading by its members: And groups rally to opposed cuts to the Government Watchdog](https://kevinrkosar.substack.com/p/congress-tries-to-ban-insider-trading)," Kosar on Congress and Governance (July 11, 2025)
