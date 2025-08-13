@@ -132,6 +132,10 @@ If you wish to share a shortlink to this page, use http://bit.ly/CRSWiki.
 
 # Public Sources for CRS Reports
 
+## CRS Reports in the Public Domain
+
+* "[CRS Studies in the Public Domain](https://babel.hathitrust.org/cgi/pt?id=nyp.33433059605430&seq=166)," an accounting of CRS studies in the public domain from 1980-1986 published by CRS, available from the Hathi Trust
+
 ## Statistics on Public Usage of CRS Reports
 
 Between 2005-2015:
