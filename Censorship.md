@@ -2,6 +2,12 @@
 
 **Legislation**
 * [Senate Amendment 3270](https://www.congress.gov/amendment/119th-congress/senate-amendment/3270) to the National Defense Authorization Act, FY 2026 (S. 2206)[https://www.congress.gov/bill/119th-congress/senate-bill/2296]
+* "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff," [S. 2144](https://www.congress.gov/bill/119th-congress/senate-bill/2144/text)
+
+**Reporting**
+* "[Senators Could Vote Imminently to Remove Their Homes, Travel Info From Internet](https://www.rollingstone.com/politics/politics-features/senators-homes-travel-info-remove-internet-1235397818/)," Rolling Stone (July 31, 2025)
+
+
 
 ## 118th Congress
 
@@ -16,8 +22,3 @@
 **Reporting**
 * Politico: "[A bid to protect lawmakers’ personal info online faces pushback from pro-transparency groups](https://www.politico.com/minutes/congress/07-14-2023/online-safety-klobuchar-cruz-transparency/)"
 * Roll Call: "[Worried about political violence, some want to scrub home addresses](https://rollcall.com/2025/06/23/worried-about-political-violence-some-want-to-scrub-home-addresses/"
-
-## 119th Congress
-
-**Legislation**
-* "A bill to improve the safety and security of Members of Congress, immediate family members of Members of Congress, and congressional staff," [S. 2144](https://www.congress.gov/bill/119th-congress/senate-bill/2144/text)
