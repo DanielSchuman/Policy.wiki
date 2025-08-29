@@ -1,3 +1,8 @@
+## 119th Congress
+
+**Legislation**
+* [Senate Amendment 3270](https://www.congress.gov/amendment/119th-congress/senate-amendment/3270) to the National Defense Authorization Act, FY 2026 (S. 2206)[https://www.congress.gov/bill/119th-congress/senate-bill/2296]
+
 ## 118th Congress
 
 **Legislation**
