@@ -35,36 +35,31 @@
 # Project Ideas To Do
 
 ## Unified Hearing & Markup Data
-Congress does a poor job of publishing relevant information about hearings in one place.
+Congress does not contain all relevant information about hearings in one place, although it has been improving over time..
 
-Step 1 is to create a spreadsheet that pulls in the following data:
+**Step 1** is to create a spreadsheet that pulls in the following data:
 * Hearing date
 * Whether it's a hearing or markup
 * The title of the proceeding (probably separate column for event ID)
-* The name of the committee of jurisdiction (probably separate column for unique ID of the committee) 
+* The name of the committee of jurisdiction (probably separate column for unique ID of the committee(s)) 
 * Whether it is a full committee or subcommittee proceeding
 * The webpage for the proceeding from the committee
-* The webpage for the proceeding from docs.house.gov (if it's the House) // Senate info comes from the senate committee info page
+* The webpage for the proceeding from docs.house.gov (if it's the House) // Senate info comes from the senate committee info page (try using the FAI's [Committee Hearings Archive](https://senatecommitteehearings.com/), this has all the Senate committee data in one place)
 * Where the video is available (youtube or akami)
 * Where you can find the transcript
 
 This is regularly updated as new information is added on: Congress.gov, docs.house.gov, the relevant committee youtube page, the relevant committee webpage
 
-Also note that committees often forget to put the event ID in the YouTube page, so you'll have to do fuzzy logic to match some of the committee proceeding video names with the official committee proceeding name available on the House or Senate committee pages (or via the Congress.gov API)
+Also note that House committees often forget to put the event ID in the YouTube page, so you'll have to do fuzzy logic to match some of the committee proceeding video names with the official committee proceeding name available on the House or Senate committee pages (or via the Congress.gov API)
 
-Step 2 is to update a Wiki page (like [this one](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight)) to publish the information as prose and update the hyperlinks as appropriate.
+**Step 2** is to update a Wiki page (like [this one](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight)) to publish the information as prose and update the hyperlinks as appropriate.
 
-Step 3 may be to provide notice to the user when new information regarding a relevant committee of jurisdiction is published.
+**Step 3** may be to provide notice to the user when new information regarding a relevant committee of jurisdiction is published.
 
-I care particularly for House Admin and Senate Rules.
-
-## New Google document 
-When a button on Firefox is pressed, it should create a new google document in a pre-set folder. A window should pop up prompting for the name of the person being met with. The new file should be named in the format of date and the person's name -- e.g.: 2025-01-15 Jane Smith. The new Google doc should be opened with the person's name centered in the first row, the date centered in the second row, and the cursor left aligned on the fourth row.
-
-I've already built the script but I can't get it to deploy permanently on firefox.
+I care particularly about proceedings for House Admin, Senate Rules, and House and Senate Leg Branch Approps. Model output for the wiki could [look like this](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight).
 
 ## Dashboard for YouTube Videos
-As mentioned in *Unified Hearing & Markup Data*, committees do not always do a good job of putting the event ID on Youtube videos.
+As mentioned in *Unified Hearing & Markup Data*, House committees do not always put the event ID on Youtube videos. (The Senate doesn't publish their proceedings on YouTube.)
 
 The purpose is to either encourage committees to put event IDs in their video descriptions on youtube or alert committees when they've failed to do so.
 
@@ -83,15 +78,19 @@ At the June 2025 Congressional Data Task Force Meeting, the Library of Congress 
 
 GAO reports are often topically relevant to committee hearings. For upcoming (and past hearings), identify which GAO reports are likely to be most relevant to that hearing and identify and link to those reports. Perhaps clean up GAO's summary and share that as well.
 
+The result could be data for an enhanced page for the [congress.gov committee schedule page](https://www.congress.gov/committee-schedule/weekly/2025/09/01), used by GovTrack, or as an API call for those who want context about a particular proceeding.
+
 ## Floor schedule
 
 The House and (to a lesser extent the) Senate publish information about upcoming floor schedules. Take that data and infuse it into the already existing committee schedule trackers on congress.gov and possibly govtrack.us.
 
 Turn the week's committee schedule into an ical file.
 
+I've listed the [data sources for floor and committee proceedings on this wiki page](https://github.com/DanielSchuman/Policy/wiki/Leg-Tracking).
+
 ## Committee proceeding Transcripts
 
-Committees have proceedings all the time. If you want a transcript you have to wait a year or more from Congress or pay for a private service. Use appropriate tools to create an immediate transcript of the committee proceedings and make them available at a static website.
+Committees have proceedings all the time. If you want a transcript you have to wait a year or more from Congress or pay for a private service. Use appropriate tools to create an immediate transcript of the committee proceedings and make them available at a static website. Probably worth typing them in to the House event ID or the akami info for the senate proceedings (look to [https://senatecommitteehearings.com/](https://senatecommitteehearings.com/about/) >> go to the download link.
 
 Further consider creating an automatic summary of what as discussed.
 
@@ -105,7 +104,9 @@ Create a database of all witnesses in the House and Senate. Give a unique ID to 
 
 Also, they likely were asked Questions for the Record that would show up in a committee transcript. Pull that information as well.
 
-don't just track by the witness, but also by the title. For example, "Jane Smith" or "FAA Administrator"
+Don't just track by the witness, but also by the title. For example, "Jane Smith" or "FAA Administrator"
+
+The House is building a witness database, but there's nothing publicly visible at this point.
 
 ## Track appropriations notices
 
@@ -121,7 +122,7 @@ It's important to track information about upcoming appropriations proceedings an
 * What's the date members testify in person?
 * To whom should this information be communicated?
 
-This information should be added to a spreadsheet. I have a model for what this looks like.
+This information should be added to a spreadsheet. I have a model for [what this looks like right here](https://firstbranchforecast.com/2023/03/15/tracker-fy-2024-approps-testimony-and-hearing-deadlines/).
 
 ## Submit appropriations documentation
 
@@ -148,12 +149,12 @@ Create a spreadsheet that contains
 * In the House, the bill text prior to consideration by the house rules committee
 * In the House, the report text prior to consideration by the house rules committee
 * In the House, the bill text after consideration by the house rules committee
-*In the House, the bill text after consideration by the house rules committee
+* In the House, the bill text after consideration by the house rules committee
 * the bill text adopted by the house
 * the bill text adopted by the senate
 * The joint explanatory statement that accompanies the final bill as adopted in either/both chambers
 
-I have a spreadsheet that tracks this that we can use as an example
+I have a [wiki page](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2025---118th-congress-second-session) that tracks this that we can use as an example.
 
 Other features
 * It also is useful to know whether/ how bill text or report language has changed as the measure has moved in the chamber
@@ -165,12 +166,14 @@ A hard but useful feature:
 * Look at report language accompanying approps bills over time to pull together the same or similar sections and display them together. You can see how ideas have evolved over multiple congresses.
 
 ## CRS reports to HTML
-CRS.Congress.gov ~~will soon publish~~ __is now publishing as of 2025__ recent CRS reports as HTML, [available by API](https://gpo.congress.gov/). There are many thousands of older CRS reports that are not publicly available as API, but I have them on my [everycrsreport](everycrsreport.com) website. 
+CRS.Congress.gov is now publishing as of 2025 recent CRS reports as HTML, [available by API](https://gpo.congress.gov/). There are many thousands of older CRS reports that are not publicly available as API, but I have them on my [everycrsreport](everycrsreport.com) website. 
 
 1. Incorporate the newly available CRS reports as HTML onto everycrsreport.com (@joshdata can help with this)
 2. Update the older CRS reports for which HTML is not available by running this tool. <-- this is the task
 
 @vdavez built this [committee.report tool](https://github.com/vdavez/committee.report) to transform congressional reports into markdown and then other formats (like HTML). This or a version of it could be modified and used for CRS reports.
+
+Jeff Emmanuel also outlined [a smart approach here](https://x.com/doodlestein/status/1961817172516168098). Not only could you transform to html, you could transform to markdown. You could also categorize the topics for the reports.
 
 Ideally we'd want the reports in markdown so they can be transformed into multiple versions.
 
@@ -197,6 +200,8 @@ Use AI and other technologies to help infuse the contents of CRS reports onto th
 The [House's statements of disbursements](https://www.house.gov/the-house-explained/open-government/statement-of-disbursements), and the [senate secretary of the senate reports](https://www.senate.gov/legislative/common/generic/report_secsen.htm), show quarterly and semi-annually spending for the House and Senate. These reports can run thousands of pages long. All the data, that can go back decades, should be converted to structured data spreadsheets. Eventually, they should be cleaned up to provide unique identifiers for individuals and the ability to track data on an annual basis (things like staff turnover, staffer pay, etc.)
 
 Use the pre-existing Sunlight Foundation/ ProPublica scraper tools and turn scanned statements of disbursements into spreadsheet data for House quarterly spending going back to 1980 or so. The old reports [from 1970-2018](https://guides.bpl.org/Congress/Disbursements) are available from the Boston Public Library. The House is publishing more recent info as data, so digitizing these once would be incredibly valuable.
+
+Publish on a bespoke website or share with academic community.
 
 ## Bills to Committee
 
@@ -241,9 +246,13 @@ The Senate and sometimes the House pass a bunch of sneaky resolutions. Transform
 
 Create an alert for new requests for proposals -- i.e., contracts -- let by the House, Senate, and its support agencies. Tweet them out on bsky and maintain in a spreadsheet.
 
+The data lives on [sam.gov](https://sam.gov/opportunities), but that website is not great. Limit just to leg branch agencies.
+
 ## Transform House Committee spending reports into data
 
 House committees report monthly their spending to the House Admin Committee. See [here](https://cha.house.gov/committee-reports)
+
+This is published as PDFs. Have it published as data. Also consider showing each month in a year in a central spreadsheet. Also throw an alert when a committee hasn't submitted their stuff.
 
 Turn the PDF data into spreadsheets and visualize it.
 
