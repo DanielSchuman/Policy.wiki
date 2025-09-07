@@ -3,7 +3,6 @@
 
 - [Project Ideas To Do](#project-ideas-to-do)
   - [Inflation Calculator](#inflation-calculator)
-  - [New Google document](#new-google-document)
   - [Unified Hearing & Markup Data](#unified-hearing-markup-data)
   - [Dashboard for YouTube Videos](#dashboard-for-youtube-videos)
   - [Connect GAO Reports to Committee Hearings](#connect-gao-reports-to-committee-hearings)
@@ -237,6 +236,10 @@ Use AI to transform it into a newsletter (like [this one](https://www.govtrack.u
 1. Here's what's on the House floor this week -- the bills up for a vote, the bills on suspension
 2. What's going on in the senate -- bills and noms -- maybe take this from the colloquoy?
 3. Here's what's happening in committees in each chamber. Look at total number of hearings/markups in each chamber by frequency of committee, highlighting appropriations and NDAA first, then major nominees
+
+The British weekly [Parliament Matters Bulletin](https://www.hansardsociety.org.uk/news/parliament-matters-bulletin-8-september-2025) would be an ideal outcome for an automatically generated newsletter.
+
+Govtrack's weekly [preview blog](https://www.govtrack.us/posts/515/2025-06-22_this-week-a-152-billion-bill-for-veterans-affairs-military-construction-and-related-agencies) would be a good, MVP model for this.
 
 ## Create an alert for resolutions that passed the prior day
 
