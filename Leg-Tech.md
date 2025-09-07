@@ -50,7 +50,7 @@ Congress does not contain all relevant information about hearings in one place, 
 
 This is regularly updated as new information is added on: Congress.gov, docs.house.gov, the relevant committee youtube page, the relevant committee webpage
 
-Also note that House committees often forget to put the event ID in the YouTube page, so you'll have to do fuzzy logic to match some of the committee proceeding video names with the official committee proceeding name available on the House or Senate committee pages (or via the Congress.gov API)
+Also note that House committees often forget to put the event ID in the YouTube page, so you'll have to do fuzzy logic to match some of the committee proceeding video names with the official committee proceeding name available on the House or Senate committee pages (or via the Congress.gov API). It looks like [Abigail Haddad has created an excellent proof of concept that could solve this issue](https://abigailhaddad.github.io/hearings/).
 
 **Step 2** is to update a Wiki page (like [this one](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight)) to publish the information as prose and update the hyperlinks as appropriate.
 
