@@ -62,3 +62,7 @@ A resource page on efforts to provide some or all Congressional staff with TS/SC
 
 # Podcast
 * "[Can Congress Access Classified Information?](https://www.aei.org/podcast/can-congress-access-classified-information-with-daniel-schuman/) (September 5, 2023) AEI Podcast hosted by Kevin Kosar
+
+# Additional Information
+* "[It’s Time to Fix Congress’ Classification Infrastructure](https://www.justsecurity.org/86750/its-time-to-fix-congress-classification-infrastructure/)" (March 2023) justsecurity.org
+* "[Donald Trump moves to limit classified info sharing with Congress after Iran strikes leak](https://thehill.com/homenews/administration/5369613-white-house-congress-classified-information-iran-leak/)" (May 2025) The Hill
