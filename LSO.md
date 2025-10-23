@@ -1,5 +1,24 @@
 
-
+## Official Resources
+* "[Congressional Member Handbook: Congressional Member Organizations](https://cha.house.gov/members-congressional-handbook#E93AD3ED-B79D-4E6A-A016-262C5C606593)
+* "[List of Congressional Member Organizations: 107-119th Congress](https://cha.house.gov/congressional-member-and-staff-organizations)
+* [119th Congress eCMO Reports](https://cha.house.gov/119th-ecmo-reports)
+* [118th Congress eCMO Reports](https://cha.house.gov/118th-ecmo-reports)
+* [Report of the Ad Hoc Subcommittee on Legislative Service Organizations of the Committee on House Administration, House of Representatives, Ninety-seventh Congress, Second Session, Relating to the Legislative Service Organizations and Applicable Regulations](https://books.google.com/books/about/Legislative_Service_Organizations.html?id=6cnYa3JSq2oC) (1982)
+* [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
+* [The Democratic Study Group: An Appraisal](https://www.jstor.org/stable/1959512) Anne Henderson in Appendix X
 
 ## Research Materials
 * "[Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation - R40683.29.pdf](https://www.congress.gov/crs_external_products/R/PDF/R40683/R40683.29.pdf)" (2023) 
+* "Paperwork to be filed & data collected on LSOs by Sula Richardson for CRS from 1986-1999"
+
+## Academic Writings
+* "[Congressional capacity and the abolition of legislative service organizations](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/congressional-capacity-and-the-abolition-of-legislative-service-organizations/31A71B0188253DBBF4C9B15657F2311C)" Andrew Clarke (2018)
+* "[Building the Bloc](https://www.cambridge.org/core/books/building-the-bloc/677AF9F7330B7E0D3EE5314FDA0149B7)" (2017) cambridge.org
+
+
+## Random
+* [Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20190123_R40683_09ef06a931f8d9318b0b1652dab36a2dd7ab5324.html) (2019)
+* [Congressional Member Organizations: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20090701_R40683_2a31983f1f5c2be6926a2eac86e9916eaa877838.pdf) Robert Jay Dilger (2009)
+* [Informal Congressional Groups and Member Organizations: 109th Congress, 2nd Session](https://www.everycrsreport.com/reports/RL32263.html) Jerry Mansfield (2006)
+* [Informal Congressional Groups and Member Organizations, 106th Congress: An Informational Directory](https://www.everycrsreport.com/reports/RL30288.html) (1999)
