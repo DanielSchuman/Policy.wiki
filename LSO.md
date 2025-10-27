@@ -10,14 +10,6 @@
 
 ## Research Materials
 * "[Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation - R40683.29.pdf](https://www.congress.gov/crs_external_products/R/PDF/R40683/R40683.29.pdf)" (2023) 
-* "Paperwork to be filed & data collected on LSOs by Sula Richardson for CRS from 1986-1999"
-
-## Academic Writings
-* "[Congressional capacity and the abolition of legislative service organizations](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/congressional-capacity-and-the-abolition-of-legislative-service-organizations/31A71B0188253DBBF4C9B15657F2311C)" Andrew Clarke (2018)
-* "[Building the Bloc](https://www.cambridge.org/core/books/building-the-bloc/677AF9F7330B7E0D3EE5314FDA0149B7)" (2017) cambridge.org
-
-
-## Random
 * [Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20190123_R40683_09ef06a931f8d9318b0b1652dab36a2dd7ab5324.html) CRS (2019)
 * [Congressional Member Organizations: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20090701_R40683_2a31983f1f5c2be6926a2eac86e9916eaa877838.pdf) Robert Jay Dilger, CRS, R40683 (2009)
 * Memorandum: "Congressional Member Organizations: 110th Congress," Jerry Mansfield, CRS
@@ -26,3 +18,7 @@
 * [Informal Congressional Groups and Member Organizations, 106th Congress: An Informational Directory](https://www.everycrsreport.com/reports/RL30288.html) CRS, RL 30288 (1999)
 * "Informal Congressional Groups and Member Organizations: Selected Questions and Responses," Sula Richardson, CRS, 96-15
 * Various reports by Sula Richardson concerning Legislative Service Organizations from 1986-1999
+
+## Academic Writings
+* "[Congressional capacity and the abolition of legislative service organizations](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/congressional-capacity-and-the-abolition-of-legislative-service-organizations/31A71B0188253DBBF4C9B15657F2311C)" Andrew Clarke (2018)
+* "[Building the Bloc](https://www.cambridge.org/core/books/building-the-bloc/677AF9F7330B7E0D3EE5314FDA0149B7)" (2017) cambridge.org
