@@ -18,7 +18,11 @@
 
 
 ## Random
-* [Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20190123_R40683_09ef06a931f8d9318b0b1652dab36a2dd7ab5324.html) (2019)
-* [Congressional Member Organizations: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20090701_R40683_2a31983f1f5c2be6926a2eac86e9916eaa877838.pdf) Robert Jay Dilger (2009)
-* [Informal Congressional Groups and Member Organizations: 109th Congress, 2nd Session](https://www.everycrsreport.com/reports/RL32263.html) Jerry Mansfield (2006)
-* [Informal Congressional Groups and Member Organizations, 106th Congress: An Informational Directory](https://www.everycrsreport.com/reports/RL30288.html) (1999)
+* [Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20190123_R40683_09ef06a931f8d9318b0b1652dab36a2dd7ab5324.html) CRS (2019)
+* [Congressional Member Organizations: Their Purpose and Activities, History, and Formation](https://www.everycrsreport.com/files/20090701_R40683_2a31983f1f5c2be6926a2eac86e9916eaa877838.pdf) Robert Jay Dilger, CRS, R40683 (2009)
+* Memorandum: "Congressional Member Organizations: 110th Congress," Jerry Mansfield, CRS
+* [Informal Congressional Groups and Member Organizations: 109th Congress, 2nd Session](https://www.everycrsreport.com/reports/RL32263.html) Jerry Mansfield, CRS, RL 32263 (2006)
+* "Informal Congressional Groups and Member Organizations: 108th Congress, 1st Session," Sula Richardon and Colton Campbell, CRS, RL 32263
+* [Informal Congressional Groups and Member Organizations, 106th Congress: An Informational Directory](https://www.everycrsreport.com/reports/RL30288.html) CRS, RL 30288 (1999)
+* "Informal Congressional Groups and Member Organizations: Selected Questions and Responses," Sula Richardson, CRS, 96-15
+* Various reports by Sula Richardson concerning Legislative Service Organizations from 1986-1999
