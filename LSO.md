@@ -1,12 +1,14 @@
-
 ## Official Resources
 * "[Congressional Member Handbook: Congressional Member Organizations](https://cha.house.gov/members-congressional-handbook#E93AD3ED-B79D-4E6A-A016-262C5C606593)
 * "[List of Congressional Member Organizations: 107-119th Congress](https://cha.house.gov/congressional-member-and-staff-organizations)
 * [119th Congress eCMO Reports](https://cha.house.gov/119th-ecmo-reports)
 * [118th Congress eCMO Reports](https://cha.house.gov/118th-ecmo-reports)
-* [Report of the Ad Hoc Subcommittee on Legislative Service Organizations of the Committee on House Administration, House of Representatives, Ninety-seventh Congress, Second Session, Relating to the Legislative Service Organizations and Applicable Regulations](https://books.google.com/books/about/Legislative_Service_Organizations.html?id=6cnYa3JSq2oC) (1982)
-* [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
-* [The Democratic Study Group: An Appraisal](https://www.jstor.org/stable/1959512) Anne Henderson in Appendix X
+* [119th House Rules: Separate Order subsection (d) on eCMOs](https://www.congress.gov/bill/119th-congress/house-resolution/5/text#H4FE3D076EEDA4C9FA7DF937B2C4A88FD)
+* [Committee on House Administration: A Resolution to Amend the Eligible Congressional Member Organization Handbook, 118th Congress](https://cha.house.gov/_cache/files/2/4/24b5559e-7bf0-4a85-90c7-6dc1f4c41793/8A91144EA8391E92D051386AFD13829C0FC41728558AF0ED8188D2BFEF488774.cmte-res-118-24-ecmo-51-.pdf) -- note this contains the eCMO Handbook. This was slightly amended in the 119th Congress. See  [Committee on House Administration: A Resolution to Amend the Eligible Congressional Member Organization Handbook, 119th Congress](https://cha.house.gov/_cache/files/5/8/580f0f35-e4e6-4db8-a4b8-d80e7160166e/689D88B6E83E468637550A6E1DF375F6EABD1E9F11EA7A5BD7F0537AA3995E11.resolution-119-08.pdf)
+* [House Ethics Committee Manual (2002): Congressional Member Organizations](https://ethics.house.gov/manual/official-support-organizations/) -- most recent version as of 10/29/2025
+* [Limitation in House Rule XXIV on unofficial office account](https://rules.house.gov/sites/evo-subsites/rules.house.gov/files/documents/houserules119thupdated.pdf#page=44)
+
+
 
 ## Research Materials
 * "[Congressional Member Organizations (CMOs) and Informal Member Groups: Their Purpose and Activities, History, and Formation - R40683.29.pdf](https://www.congress.gov/crs_external_products/R/PDF/R40683/R40683.29.pdf)" (2023) 
@@ -18,6 +20,10 @@
 * [Informal Congressional Groups and Member Organizations, 106th Congress: An Informational Directory](https://www.everycrsreport.com/reports/RL30288.html) CRS, RL 30288 (1999)
 * "Informal Congressional Groups and Member Organizations: Selected Questions and Responses," Sula Richardson, CRS, 96-15
 * Various reports by Sula Richardson concerning Legislative Service Organizations from 1986-1999
+* [The Democratic Study Group: An Appraisal](https://www.jstor.org/stable/1959512) Anne Henderson in Appendix X
+* [Report of the Ad Hoc Subcommittee on Legislative Service Organizations of the Committee on House Administration, House of Representatives, Ninety-seventh Congress, Second Session, Relating to the Legislative Service Organizations and Applicable Regulations](https://books.google.com/books/about/Legislative_Service_Organizations.html?id=6cnYa3JSq2oC) (1982)
+* [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
+
 
 ## Academic Writings
 * "[Congressional capacity and the abolition of legislative service organizations](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/congressional-capacity-and-the-abolition-of-legislative-service-organizations/31A71B0188253DBBF4C9B15657F2311C)" Andrew Clarke (2018)
