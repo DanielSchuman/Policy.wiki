@@ -22,9 +22,15 @@
 * Various reports by Sula Richardson concerning Legislative Service Organizations from 1986-1999
 * [The Democratic Study Group: An Appraisal](https://www.jstor.org/stable/1959512) Anne Henderson in Appendix X
 * [Report of the Ad Hoc Subcommittee on Legislative Service Organizations of the Committee on House Administration, House of Representatives, Ninety-seventh Congress, Second Session, Relating to the Legislative Service Organizations and Applicable Regulations](https://books.google.com/books/about/Legislative_Service_Organizations.html?id=6cnYa3JSq2oC) (1982)
-* [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
+* "[Administrative Reorganization and Legislative Management: Recommendations and Rationales of the Commission on Administrative Review, U.S. House of Representatives, Concerning Administrative Units and Work Management](https://books.google.com/books?id=Oz1vb0oRp44C&printsec=frontcover#v=onepage&q&f=false)," pp. 39-42, 46,Commission on Administrative Review, House of Representatives, 94-994 (1977) -- has recommendations for strengthening the LSOs and member support
+* [Legislative service organizations: report of the Ad Hoc Subcommittee on Legislative Service Organizations of the Committee on House Administration, House of Representatives, Ninety-seventh Congress, second session, relating to the legislative service organizations and applicable regulations, June 24, 1982](https://books.google.com/books?id=FivAIi3ppQIC&printsec=frontcover#v=onepage&q&f=false) -- initial regulations covering LSOs, issued on July 18, 1979
+* "Informal Legislative Groups in the House of Representatives: Financing and Organization: A Report of the Better Government Association," Better Government Association 1981 -- calls for regulation of LSOs in the 1970s
 
 
 ## Academic Writings
 * "[Congressional capacity and the abolition of legislative service organizations](https://www.cambridge.org/core/journals/journal-of-public-policy/article/abs/congressional-capacity-and-the-abolition-of-legislative-service-organizations/31A71B0188253DBBF4C9B15657F2311C)" Andrew Clarke (2018)
 * "[Building the Bloc](https://www.cambridge.org/core/books/building-the-bloc/677AF9F7330B7E0D3EE5314FDA0149B7)" (2017) cambridge.org
+
+## Reports on Various Caucuses
+* [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
+* "[When Liberals Were Organized - The American Prospect](https://prospect.org/2015/01/22/liberals-organized/)" (2015) The American Prospect
