@@ -34,3 +34,9 @@
 ## Reports on Various Caucuses
 * [Democratic Study Group Records at the Library of Congress](https://www.loc.gov/item/mm81057125/)
 * "[When Liberals Were Organized - The American Prospect](https://prospect.org/2015/01/22/liberals-organized/)" (2015) The American Prospect
+
+## Other Materials to Review
+* "[Leadership Organizations in the House of Representatives: Party Participation and Partisan Politics](https://www.amazon.com/Leadership-Organizations-House-Representatives-Participation/dp/0472119796," Scott Meinke.
+* Scott R. Meinke. 2014. "[The Changing Roles of House Party Leadership Organizations:  The House Republican Policy Committee](https://www.tandfonline.com/doi/full/10.1080/07343469.2014.902876)."  Congress and the Presidency 41:190-222.
+* "[On Capitol Hill: The Struggle to Reform Congress and its Consequences, 1948–2000](https://www.amazon.com/dp/0521801613?psc=1&smid=A2QVWT0ESGUXPH)," Julian Zelizer.
+* "[Legislative Hardball: The House Freedom Caucus and the Power of Threat-Making in Congress (Elements in American Politics)](https://www.amazon.com/Legislative-Hardball-Threat-Making-Congress-Elements/dp/1108735819)," Matt Green.
