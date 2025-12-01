@@ -91,6 +91,9 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 ## Public Witnesses
 
+* [Omar Awan of HillClimbers.org](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-AwanO-20250409.pdf) testified on XXXXXXX
+
+
 https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118124
 
 ## Appropriations Request for FY 2026
