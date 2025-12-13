@@ -9,5 +9,6 @@
 
 
 ## US Code
+* [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim) On appointment of the Comptroller General and Deputy Comptroller General
 
 ## Other resources
