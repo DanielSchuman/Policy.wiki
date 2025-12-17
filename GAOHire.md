@@ -3,9 +3,10 @@
 * [H.R.6028](https://www.congress.gov/bill/119th-congress/house-bill/6028) - Legislative Branch Agencies Clarification Act (Morgan Griffith) (119th Congress). Note this bill does not address the GAO CG appointment issue
 
 
-## Explainers/ Background
+## Explainers/ Background/ Commentary
 * [Who Runs Congress’s Agencies? Will a New Bill Finally Protect Their Independence?](https://firstbranchforecast.substack.com/p/who-runs-congresss-agencies) -- an explainer from the American Governance Institute on how various legislative branch agency heads are chosen and an evaluation of H.R. 6028.
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025)
+* [Congress Should Reform the Government Accountability Office for the Twenty-First Century](https://www.thefai.org/posts/congress-should-reform-the-government-accountability-office-for-the-twenty-first-century) --recommendations for reforming GAO from Dan Lips and Soren Dayton, Foundation for American Innovation (Dec. 17, 2025)
 
 
 ## US Code
