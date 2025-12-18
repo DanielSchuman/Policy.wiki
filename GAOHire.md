@@ -7,6 +7,7 @@
 * [Who Runs Congress’s Agencies? Will a New Bill Finally Protect Their Independence?](https://firstbranchforecast.substack.com/p/who-runs-congresss-agencies) -- an explainer from the American Governance Institute on how various legislative branch agency heads are chosen and an evaluation of H.R. 6028.
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025)
 * [Congress Should Reform the Government Accountability Office for the Twenty-First Century](https://www.thefai.org/posts/congress-should-reform-the-government-accountability-office-for-the-twenty-first-century) --recommendations for reforming GAO from Dan Lips and Soren Dayton, Foundation for American Innovation (Dec. 17, 2025)
+* [One of the last remaining checks on presidential power is leaving office by the end of the month](https://www.citizensforethics.org/news/analysis/one-of-the-last-remaining-checks-on-presidential-power-is-leaving-office-by-the-end-of-the-month/), CREW (Dec. 17, 2025)
 
 
 ## US Code
