@@ -10,6 +10,7 @@
 * [One of the last remaining checks on presidential power is leaving office by the end of the month](https://www.citizensforethics.org/news/analysis/one-of-the-last-remaining-checks-on-presidential-power-is-leaving-office-by-the-end-of-the-month/), CREW (Dec. 17, 2025)
 * [Comptroller General Dodaro’s Final Testimony Underscores Why Congress Needs a Strong Watchdog](https://www.ntu.org/foundation/detail/comptroller-general-dodaros-final-testimony-underscores-why-congress-needs-a-strong-watchdog) National Tax Payers Union (Dec. 18, 2025)
 * [Reforming GAO for the Twenty-First Century: Achieving Fiscal Savings and Increasing Government Efficiency](https://www.thefai.org/posts/reforming-gao-for-the-twenty-first-century-achieving-fiscal-savings-and-increasing-government) Foundation for American Innovation (Jan. 13, 2026)
+* [Is the GAO the Next Battlefield in the Fight for Separation of Powers?](https://www.lawfaremedia.org/article/is-the-gao-the-next-battlefield-in-the-fight-for-separation-of-powers) Matt Lawrence, Lawfare (Jan 22, 2026)
 
 
 ## US Code
