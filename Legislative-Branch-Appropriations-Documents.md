@@ -93,32 +93,29 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 * [Omar Awan of HillClimbers.org](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-AwanO-20250409.pdf) testified in favor of a $1.548 million Member’s Representational Allowance for all member offices in FY2026.
 
-*[Jesse Shirek of the National Federation of the Blind] (https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-ShirekJ-20250409.pdf) called for support of the National Library Service for the Blind and Print Disabled talking book service.
+* [Jesse Shirek of the National Federation of the Blind] (https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-ShirekJ-20250409.pdf) called for support of the National Library Service for the Blind and Print Disabled talking book service.
 
-*[John D. Rackey of Bipartisan Policy Center](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-RackeyJ-20250409.pdf) testified for the restoration of a $10 million budget for the House Modernization Initiatives Account.
+* [John D. Rackey of Bipartisan Policy Center](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-RackeyJ-20250409.pdf) testified for the restoration of a $10 million budget for the House Modernization Initiatives Account.
 
-*[Daniel Schuman of the American Governance Institute](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-SchumanD-20250409.pdf) urged the subcommittee to appropriate funds and direct the Clerk of the House and Government Publishing Office to support public publication of congressionally-mandated reports.
+* [Daniel Schuman of the American Governance Institute](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-SchumanD-20250409.pdf) urged the subcommittee to appropriate funds and direct the Clerk of the House and Government Publishing Office to support public publication of congressionally-mandated reports.
 
-*[Dan Lips of the Foundation for American Innovation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-LipsD-20250409.pdf) provided several proposals for reforming the Government Accountability Office.
+* [Dan Lips of the Foundation for American Innovation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-LipsD-20250409.pdf) provided several proposals for reforming the Government Accountability Office.
 
-*[James Townsend of the Carl Levin Center for Oversight and Democracy](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-TownsendJ-20250409.pdf) asked the subcommittee to include report language requesting House committees publish bipartisan websites and bipartisan reports and hire oversight staff in a bipartisan basis.
+* [James Townsend of the Carl Levin Center for Oversight and Democracy](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-TownsendJ-20250409.pdf) asked the subcommittee to include report language requesting House committees publish bipartisan websites and bipartisan reports and hire oversight staff in a bipartisan basis.
 
-*[Danielle Stewart of POPVOX Foundation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-StewartD-20250409.pdf) testified in favor of a feasibility study for a House casework support office, investigation of remote voting systems, and development of in-house AI training for members and staff.
+* [Danielle Stewart of POPVOX Foundation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-StewartD-20250409.pdf) testified in favor of a feasibility study for a House casework support office, investigation of remote voting systems, and development of in-house AI training for members and staff.
 
-*[Nick Hart of the Data Foundation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-HartN-20250409.pdf) promoted the creation of a congressional Chief Data Officer position.
+* [Nick Hart of the Data Foundation](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-HartN-20250409.pdf) promoted the creation of a congressional Chief Data Officer position.
 
-*[Antoine McGrath of CRSreports.com](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-McGrathA-20250409.pdf) testified that the subcommittee should require the Library of Congress to make its private historical CRS archive available to the public digitally.
+* [Antoine McGrath of CRSreports.com](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-McGrathA-20250409.pdf) testified that the subcommittee should require the Library of Congress to make its private historical CRS archive available to the public digitally.
 
-*[James Jacobs of Stanford University](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-JacobsJ-20250409.pdf) suggested a statutory change allowing the Government Publishing Office to receive gifts and distribute grants to members of the Federal Depository Library Program.
+* [James Jacobs of Stanford University](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-JacobsJ-20250409.pdf) suggested a statutory change allowing the Government Publishing Office to receive gifts and distribute grants to members of the Federal Depository Library Program.
 
-*[David Andrew Weinberg of Protect Democracy](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-WeinbergD-20250409.pdf) urged greater for greater resources and transparency for threats made to congressional members and staff.
+* [David Andrew Weinberg of Protect Democracy](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-WeinbergD-20250409.pdf) urged greater for greater resources and transparency for threats made to congressional members and staff.
 
-*[Former Senators Heidi Heitkamp and Mel Martinez](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-HeitkampH-20250409.pdf) testified in support of strengthening legislative branch lawmaking capacity in the aftermath of Loper Bright Enterprises v. Raimondo.
+* [Former Senators Heidi Heitkamp and Mel Martinez](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-HeitkampH-20250409.pdf) testified in support of strengthening legislative branch lawmaking capacity in the aftermath of Loper Bright Enterprises v. Raimondo.
 
-*[Representative Sylvia Garcia](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-G000587-20250409.pdf) called for the House to allow the hiring of recipients of the Deferred Action for Childhood Arrivals (DACA) program.
-
-
-https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118124
+* [Representative Sylvia Garcia](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-G000587-20250409.pdf) called for the House to allow the hiring of recipients of the Deferred Action for Childhood Arrivals (DACA) program.
 
 ## Appropriations Request for FY 2026
 
