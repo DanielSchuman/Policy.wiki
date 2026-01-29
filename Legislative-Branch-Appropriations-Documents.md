@@ -93,7 +93,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 * [Omar Awan of HillClimbers.org](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-AwanO-20250409.pdf) testified in favor of a $1.548 million Member’s Representational Allowance for all member offices in FY2026.
 
-* [Jesse Shirek of the National Federation of the Blind] (https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-ShirekJ-20250409.pdf) called for support of the National Library Service for the Blind and Print Disabled talking book service.
+* [Jesse Shirek of the National Federation of the Blind](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-ShirekJ-20250409.pdf) called for support of the National Library Service for the Blind and Print Disabled talking book service.
 
 * [John D. Rackey of Bipartisan Policy Center](https://docs.house.gov/meetings/AP/AP24/20250409/118124/HHRG-119-AP24-Wstate-RackeyJ-20250409.pdf) testified for the restoration of a $10 million budget for the House Modernization Initiatives Account.
 
