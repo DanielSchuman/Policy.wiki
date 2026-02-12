@@ -18,6 +18,14 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 * [Historical Senate Budget Justifications](https://www.govinfo.gov/content/pkg/CRPT-116srpt124/pdf/CRPT-116srpt124.pdf)
 
+# General Resources
+* Spreadsheet of [Committee report language directing further office & agency actions](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing) from FY2020-FY2026 with topic, report language, page, agency directed, the date of next action, and a link to the report ordering the action
+* Spreadsheet of [Legislative Branch Appropriations Line Item Data from FY1995 to present](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing)
+* [AGI Appropriations Proposals for FY 2026](https://americalabs.org/2025/05/02/66-innovative-proposals-for-the-fy-2026-appropriators-bill/)
+
+
+# Fiscal Year 2027 - 120th Congress, First Session
+
 # Fiscal Year 2026 - 119th Congress, First Session
 
 ## Legislative Branch Appropriations Bills
