@@ -2,7 +2,7 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 
 # Fiscal Years
 * [General Resources](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#general-resources) -- Datasets covering multiple years
-* [FY 2027 -- 120th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2027---120th-congress-second-session
+* [FY 2027 -- 120th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2027---120th-congress-second-session)
 * [FY 2026 -- 119th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2026---119th-congress-first-session)
 * [FY 2025 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2025---118th-congress-second-session)
 * [FY 2024 -- 118th Congress](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Appropriations-Documents#fiscal-year-2024--118th-congress-first-session)
@@ -21,9 +21,11 @@ This page consolidates Legislative Branch appropriations documents for Fiscal Ye
 * [Historical Senate Budget Justifications](https://www.govinfo.gov/content/pkg/CRPT-116srpt124/pdf/CRPT-116srpt124.pdf)
 
 # General Resources
-* Spreadsheet of [Committee report language directing further office & agency actions](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing) from FY2020-FY2026 with topic, report language, page, agency directed, the date of next action, and a link to the report ordering the action
-* Spreadsheet of [Legislative Branch Appropriations Line Item Data from FY1995 to present](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing)
-* [AGI Appropriations Proposals for FY 2026](https://americalabs.org/2025/05/02/66-innovative-proposals-for-the-fy-2026-appropriators-bill/)
+* [Committee report language spreadsheet](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing) directing further office & agency actions from FY2020-FY2026 with topic, report language, page, agency directed, the date of next action, and a link to the report ordering the action
+* [Line item spending data](https://docs.google.com/spreadsheets/d/1tb0byT0IC7wDmBY-z-hnL83su1Y1xIXf7YIzuL8P3qE/edit?usp=sharing) from FY1995 to present 
+* [FY26 AGI Appropriations Proposals](https://americalabs.org/2025/05/02/66-innovative-proposals-for-the-fy-2026-appropriators-bill/)
+* [FY27 Approps Testimony and Hearing Deadlines](https://docs.google.com/spreadsheets/d/1PhUOP5rl2SUgWmg-LJapUgLiZUgGLr1mm7eWJ16M3fY/edit?usp=sharing)
+* [119th Congress Appropriations Committee Members by Subcommittee](https://docs.google.com/spreadsheets/d/1DAojzDVqmRUjT8F54_3ksbBDTZK9ZV5KGy3DLyEy9Zw/edit?usp=sharing)
 
 
 # Fiscal Year 2027 - 120th Congress, Second Session
