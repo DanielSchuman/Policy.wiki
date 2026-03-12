@@ -12,6 +12,13 @@ An examination of congressional staff salaries and turnover over time.
 
 
 ## House Surveys
+
+**2023 House Workforce Study**: [Landing Page](https://web.archive.org/web/20240330145057/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2023-2/), [Executive Summary](https://web.archive.org/web/20240330145057/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2023-2/), [House Workforce Study](https://web.archive.org/web/20240330145112/https://diversity.house.gov/wp-content/uploads/2024/01/2023-House-Workforce-Study-Report-Final-Version.pdf), [House Compensation Dashboard](https://web.archive.org/web/20240331164804/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2023-2/2023-house-compensation/), [Office-Specific Benefits Dashboard](https://web.archive.org/web/20240331164721/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2023-2/2023-office-specific-benefits/), [House Demographics Dashboard](https://web.archive.org/web/20240331164540/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2023-2/2023-house-work-force-demos/)
+
+**2022 House Workforce Study**: [Landing Page](https://web.archive.org/web/20240330145033/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2022-2/), [House Workforce Barrier Analysis](https://web.archive.org/web/20240330145041/https://diversity.house.gov/wp-content/uploads/2024/01/2022-ODI-Barrier-Analysis.pdf)
+
+**2021 House Workforce Study**: [Landing Page](https://web.archive.org/web/20240330145012/https://diversity.house.gov/research-and-data/house-studies/house-workforce-study/2021-2/) -- note the Tableau data has failed
+
 **2019 House Compensation and Diversity Study**: [Summary](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_executive_summary.pdf), [House Overall Results](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_finalreport_house_overall.pdf), [House Officers](https://s3.amazonaws.com/demandprogress/documents/2019_house_comp_diversity_study_final_report_officers.pdf), [Data in downloadable excel spreadsheet](https://s3.amazonaws.com/demandprogress/documents/2019_House_Pay_Study_Data.xlsx) 
 
 **[Joint Center for Political and Economic Studies](https://jointcenter.org/)**
