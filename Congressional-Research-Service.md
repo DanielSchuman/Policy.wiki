@@ -359,6 +359,7 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 
 *Note: CRS historically has released to the public a truncated version of its annual report after it has been voted upon by Congress. CRS removes prior year reports upon publication of the new version. The full reports, which include a list of CRS reports issued during the prior year, were obtained through other sources and as a result of a FOIA-like request to CRS.* CRS's new policy is to release the full reports, but as of this update they are about two years behind releasing their reports.
 
+* CRS Annual Report Fiscal Year 2025 Still not publicly available as of 3/14/2026
 * CRS Annual Report Fiscal Year 2024 ([partial](https://www.loc.gov/crsinfo/about/CRS-Annual-Report-FY2024.pdf)(published 11/10/2025)
 * CRS Annual Report Fiscal Year 2023 ([full](https://www.loc.gov/crsinfo/about/CRS_AnnualReportFY2023_Final.pdf)(published 9/20/2024)
 * CRS Annual Report Fiscal Year 2022 ([full](https://static1.squarespace.com/static/60450e1de0fb2a6f5771b1be/t/65b1117765eea235b743274a/1706103162130/CRS_AnnualReportFY2022_Final.pdf))(published 1/23/2024)
@@ -411,10 +412,10 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 * CRS Annual Report Fiscal Year 1977 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1977.pdf))
 * CRS Annual Report Fiscal Year 1976 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1976.pdf))
 * CRS Annual Report Fiscal Year 1975 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_1975.pdf))
-* CRS Annual Report Fiscal Year 1974 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=umn.31951d00832451a&view=1up&seq=3))
-* CRS Annual Report Fiscal Year 1973 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=msu.31293017606157&view=1up&seq=3))
-* CRS Annual Report Fiscal Year 1972 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=msu.31293017606140&view=1up&seq=3))
-* CRS Annual Report Fiscal Year 1971 -- available via Hathi Trust ([full](https://babel.hathitrust.org/cgi/pt?id=uc1.b4163399&view=1up&seq=7))
+* CRS Annual Report Fiscal Year 1974 -- available via Hathi Trust ([full](https://americalabs.org/wp-content/uploads/2026/03/CRS-Annual-Report-1974.pdf))
+* CRS Annual Report Fiscal Year 1973 -- available via Hathi Trust ([full](https://americalabs.org/wp-content/uploads/2026/03/CRS-Annual-Report-FY-1973.pdf))
+* CRS Annual Report Fiscal Year 1972 ([full](https://americalabs.org/wp-content/uploads/2026/03/CRS-Annual-Report-FY-1972.pdf))
+* CRS Annual Report Fiscal Year 1971 ([full](https://americalabs.org/wp-content/uploads/2026/03/CRS-Annual-Report-FY-1971.pdf))
 
 ### Library of Congress Annual Reports
 
