@@ -382,7 +382,7 @@ This chart lists Senators who are serving in the 114th Congress and have sponsor
 * CRS Annual Report Fiscal Year 2004 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2004.pdf)) ([truncated](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS04_AnnRpt.pdf))
 * CRS Annual Report Fiscal Year 2003 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2003.pdf)) ([truncated](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/CRS%20AR%202003%20text%20only%20office.pdf))
 * CRS Annual Report Fiscal Year 2002 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2002.pdf)) ([truncated](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/2002%20CRS%20AR%20text%20only%20for%20web.pdf))
-* CRS Annual Report Fiscal Year 2001 ([full](https://www.scribd.com/doc/298019537/Annual-Report-of-the-Congressional-Research-Service-2001#scribd)) ([truncated](http://assets.sunlightfoundation.com.s3.amazonaws.com/policy/papers/CRS/CRS%20AR%202001%20text%20only%20Jan%2030.pdf))
+* CRS Annual Report Fiscal Year 2001 ([full](https://www.scribd.com/doc/298019537/Annual-Report-of-the-Congressional-Research-Service-2001#scribd)) ([truncated](https://budgetcounsel.com/wp-content/uploads/2017/11/fy-2001-annual-report-modified-march-2002.pdf))
 * CRS Annual Report Fiscal Year 2000 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_2000.pdf))
 * CRS Annual Report Fiscal Year 1999 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1999.pdf))
 * CRS Annual Report Fiscal Year 1998 ([full](https://s3.amazonaws.com/demandprogress/documents/CRS_Annual_Report_FY_1998.pdf))
