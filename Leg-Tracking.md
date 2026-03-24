@@ -1,3 +1,7 @@
+# Intro
+
+This webpage provides resources to track information in congressional committees and on the floor. A brief [slideshow is available here](https://congressionaldata.org/presentation-on-finding-open-source-data/).
+
 # House of Representatives
 
 ## House Floor
