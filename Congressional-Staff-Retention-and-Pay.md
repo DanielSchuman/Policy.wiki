@@ -6,11 +6,13 @@
   - [House Surveys](#house-surveys)
   - [Senate Surveys](#senate-surveys)
   - [Academic Research and Other Studies](#academic-research-and-other-studies)
-  - [Other Resources](#other-resources)
+  - [Other Domestic Resources](#other-domestic-resources)
+    - [Various news stories and datasets](#various-news-stories-and-datasets)
     - [[Joint Committee on the Organization of Congress Final Report (1993)](http://www.rules.house.gov/Archives/jcoc2.htm)](#joint-committee-on-the-organization-of-congress-final-report-1993httpwwwruleshousegovarchivesjcoc2htm)
     - [The Obey Commission Report (1978)](#the-obey-commission-report-1978)
     - [Major News Stories and Analysis](#major-news-stories-and-analysis)
     - [Sunlight Blog Posts](#sunlight-blog-posts)
+  - [Overseas examples](#overseas-examples)
 
 <!-- END INDEX -->
 
@@ -136,7 +138,9 @@ An examination of congressional staff salaries and turnover over time.
 
 * "A Matter of Trust: How the Revolving Door Undermines Public Confidence in Government" Revolving Door Working Group ([October 2005](http://www.lobbyinginfo.org/documents/RevovDoor.pdf))
 
-## Other Resources
+## Other Domestic Resources
+
+### Various news stories and datasets
 * Searchable database of [federal employees](http://php.app.com/fed_employees/search.php) (including salaries, titles, etc.)
 
 * ["Reports Obscure House Expenses"](http://www.rollcall.com/issues/54_77/-31708-1.html) Roll Call (1/26/2009)
@@ -185,6 +189,6 @@ An examination of congressional staff salaries and turnover over time.
 * "Are staff salaries correlated with a Representative’s tenure?" [12/7/2009](http://www.theopenhouseproject.com/2009/12/07/are-staff-salaries-correlated-with-a-representatives-tenure/)
 * "The Going Rate for Senior Senate Staff" [12/18/2009](http://www.theopenhouseproject.com/2009/12/18/the-going-rate-for-senior-senate-staff/)
 
-##
+## Overseas examples
 * A phenomenal [example from the UK](https://committees.parliament.uk/publications/49510/documents/263792/default/) for staff pay numbers and staff FTE numbers from 2015-2025
 
