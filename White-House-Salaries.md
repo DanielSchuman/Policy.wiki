@@ -3,10 +3,15 @@
 Since 1995, the White House is required to report to Congress the names, pay, and titles of White House staff. Only some of those records currently are available online. This information could be used to analyze pay, retention, and other questions for persons employed in the White House. It is important to note that many White House staff are actually employed by other agencies and on short or long term leave (i.e. detailees); that information is captured in another report. 
 
 ## Annual Salary Reports for White House Officials
+### Trump Administration
+* [2006](https://web.archive.org/web/20260703010819/https://www.whitehouse.gov/wp-content/uploads/2026/07/2026-Annual-Report-to-Congress-on-White-House-Staff.pdf) This is a PDF from the White House
+* [2005](https://web.archive.org/web/20260420092830/https://www.whitehouse.gov/wp-content/uploads/2025/07/2025-Annual-Report-to-Congress-on-White-House-Staff.pdf) This is a PDF from the White House
+
 ### Biden Administration
-* [2023](https://www.whitehouse.gov/wp-content/uploads/2023/06/July-1-2023-Report-Final-Version.pdf) This is a PDF from the White House
-* [2022](https://www.whitehouse.gov/wp-content/uploads/2022/07/July-1-2022-Report-Final.pdf) This is a PDF from the White House
-* [2021](https://www.whitehouse.gov/wp-content/uploads/2021/07/July-1-2021-Report-Final.pdf) This is a PDF from the White House
+* [2024](https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/07/2024-July-1-Report-to-Congress.pdf) This is a PDF from the White House
+* [2023](https://web.archive.org/web/20230801200206/https://www.whitehouse.gov/wp-content/uploads/2023/06/July-1-2023-Report-Final-Version.pdf) This is a PDF from the White House
+* [2022](https://web.archive.org/web/20220701184022/https://www.whitehouse.gov/wp-content/uploads/2022/07/July-1-2022-Report-Final.pdf) This is a PDF from the White House
+* [2021](https://web.archive.org/web/20220329181133/https://www.whitehouse.gov/wp-content/uploads/2021/07/July-1-2021-Report-Final.pdf) This is a PDF from the White House
 
 ### Trump Administration
 * [2020](https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/06/July-1-2020-Report-FINAL.pdf) This is a PDF from the White House
