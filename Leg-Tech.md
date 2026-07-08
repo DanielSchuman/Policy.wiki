@@ -2,7 +2,6 @@
 ## Table of Contents
 
 - [Project Ideas To Do](#project-ideas-to-do)
-  - [Inflation Calculator](#inflation-calculator)
   - [Unified Hearing & Markup Data](#unified-hearing-markup-data)
   - [Dashboard for YouTube Videos](#dashboard-for-youtube-videos)
   - [Connect GAO Reports to Committee Hearings](#connect-gao-reports-to-committee-hearings)
@@ -26,10 +25,13 @@
   - [Track committee funding levels](#track-committee-funding-levels)
   - [Appropriations line items](#appropriations-line-items)
   - [Line up CBJs and Approps Committee report language](#line-up-cbjs-and-approps-committee-report-language)
+    - [Procurements tracker](#procurements-tracker)
 - [Completed Project Ideas](#completed-project-ideas)
   - [Github Wiki bookmarklet](#github-wiki-bookmarklet)
+  - [Inflation Calculator](#inflation-calculator)
 
 <!-- END INDEX -->
+
 
 # Project Ideas To Do
 
@@ -294,24 +296,6 @@ It'd be a fair amount of work, but once it's done, it'd be incredibly helpful to
 
 Connect each agency's [budget justifications](https://www.usaspending.gov/agency) with appropriations info committee report sections. 
 
-# Completed Project Ideas
-
-## Github Wiki bookmarklet
-
-Create a bookmarklet on firefox that automatically generates an index for a Github wiki page.
-
-Create a new firefox bookmark. In the URL, insert this code
-
-`javascript:(() => {   const textarea = document.getElementById('gollum-editor-body');   if (!textarea) {     alert('%E2%9D%8C Wiki editor not found. Make sure you are editing a wiki page.');     return;   }    let content = textarea.value;   content = content.replace(/<!-- INDEX -->[\s\S]*?<!-- END INDEX -->\n?/m, '');    const lines = content.split('\n');   const toc = [];    for (const line of lines) {     const match = line.match(/^(#{1,6})\s+(.*)/);%20%20%20%20%20if%20(match)%20{%20%20%20%20%20%20%20const%20level%20=%20match[1].length;%20%20%20%20%20%20%20const%20title%20=%20match[2].trim();%20%20%20%20%20%20%20const%20slug%20=%20title%20%20%20%20%20%20%20%20%20.toLowerCase()%20%20%20%20%20%20%20%20%20.replace(/[^\w\s-]/g,%20'')%20%20%20%20%20%20%20%20%20.replace(/\s+/g,%20'-');%20%20%20%20%20%20%20toc.push(`${'%20%20'.repeat(level%20-%201)}-%20[${title}](#${slug})`);%20%20%20%20%20}%20%20%20}%20%20%20%20if%20(!toc.length)%20{%20%20%20%20%20alert('No%20headings%20found%20to%20create%20index.');%20%20%20%20%20return;%20%20%20}%20%20%20%20const%20indexBlock%20=%20`<!--%20INDEX%20-->\n##%20Table%20of%20Contents\n\n${toc.join('\n')}\n\n<!--%20END%20INDEX%20-->\n`;%20%20%20textarea.value%20=%20indexBlock%20+%20content;%20%20%20alert('%E2%9C%85%20Table%20of%20Contents%20inserted%20at%20the%20top.');%20})();`
-
-## Inflation Calculator
-* Status: Tool created (but I haven't tested it yet)
-* Github page: https://github.com/civictechdc/congressional-tech/tree/main/projects/5.1-inflation-gsheets
-
-Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
-
-The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
-
 ### Procurements tracker
 I'm signed up for alerts from [sam.gov](http://sam.gov/) for procurements related to the legislative branch, but instead of sending me the listings, they just sent an email saying, "Click through to see the listing." It's really annoying.
 
@@ -325,3 +309,21 @@ Same as version one, but use an AI to summarize the relevant details from the vo
 
 Version three:
 Same as version two, but summarize the procurements with relevant information in a weekly email to me. As a bonus, maybe organize them based on procurements experience shows are more likely to be of interest. Perhaps I could star the ones I care about, for example, so it could learn from those selections. Or I could indicate my preferences in advance.
+
+# Completed Project Ideas
+
+## Github Wiki bookmarklet
+
+Create a bookmarklet on firefox that automatically generates an index for a Github wiki page.
+
+Create a new firefox bookmark. In the URL, insert this code
+
+`javascript:(() => {   const textarea = document.getElementById('gollum-editor-body');   if (!textarea) {     alert('%E2%9D%8C Wiki editor not found. Make sure you are editing a wiki page.');     return;   }    let content = textarea.value;   content = content.replace(/\n?/m, '');    const lines = content.split('\n');   const toc = [];    for (const line of lines) {     const match = line.match(/^(#{1,6})\s+(.*)/);%20%20%20%20%20if%20(match)%20{%20%20%20%20%20%20%20const%20level%20=%20match[1].length;%20%20%20%20%20%20%20const%20title%20=%20match[2].trim();%20%20%20%20%20%20%20const%20slug%20=%20title%20%20%20%20%20%20%20%20%20.toLowerCase()%20%20%20%20%20%20%20%20%20.replace(/[^\w\s-]/g,%20'')%20%20%20%20%20%20%20%20%20.replace(/\s+/g,%20'-');%20%20%20%20%20%20%20toc.push(`${'%20%20'.repeat(level%20-%201)}-%20[${title}](#${slug})`);%20%20%20%20%20}%20%20%20}%20%20%20%20if%20(!toc.length)%20{%20%20%20%20%20alert('No%20headings%20found%20to%20create%20index.');%20%20%20%20%20return;%20%20%20}%20%20%20%20const%20indexBlock%20=%20`<!--%20INDEX%20-->\n##%20Table%20of%20Contents\n\n${toc.join('\n')}\n\n<!--%20END%20INDEX%20-->\n`;%20%20%20textarea.value%20=%20indexBlock%20+%20content;%20%20%20alert('%E2%9C%85%20Table%20of%20Contents%20inserted%20at%20the%20top.');%20})();`
+
+## Inflation Calculator
+* Status: Tool created (but I haven't tested it yet)
+* Github page: https://github.com/civictechdc/congressional-tech/tree/main/projects/5.1-inflation-gsheets
+
+Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
+
+The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
