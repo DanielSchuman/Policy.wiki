@@ -311,3 +311,17 @@ Create a new firefox bookmark. In the URL, insert this code
 Create an inflation calculator for Google sheets drawing on Bureau of Labor Statistics (or another source) to calculate inflation. As inputs you should be able to assign a particular row or column as indicating the starting comparison date (as a year) and a finishing comparison date (as a year). To make this work you should be able to drag down the row to automatically inflate all the elements in that row.
 
 The formula should be something like =(source monetary amount cell, original year to be inflated cell, final year to be inflated cell)
+
+### Procurements tracker
+I'm signed up for alerts from [sam.gov](http://sam.gov/) for procurements related to the legislative branch, but instead of sending me the listings, they just sent an email saying, "Click through to see the listing." It's really annoying.
+
+But, as you know, Sam.gov has APIs. I think their get opportunities [API](https://open.gsa.gov/api/get-opportunities-public-api/) may have the information I'm looking for. 
+
+Version one:
+In theory what I'd like to do is gather the procurement announcements related to a wide swath of legislative branch agencies, drop them into a spreadsheet, and include the hyperlink to where they can be found.
+
+Version two:
+Same as version one, but use an AI to summarize the relevant details from the voluminous PDFs they provide (why so many attachments?), so I can see what they're actually procuring without having to click through.!!) so I can see what they're actually procuring without clicking through
+
+Version three:
+Same as version two, but summarize the procurements with relevant information in a weekly email to me. As a bonus, maybe organize them based on procurements experience shows are more likely to be of interest. Perhaps I could star the ones I care about, for example, so it could learn from those selections. Or I could indicate my preferences in advance.
