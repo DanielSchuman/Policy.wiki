@@ -6,6 +6,8 @@
 * [Other Resources and Historic Reports](https://github.com/DanielSchuman/Policy/wiki/House-Rules-Reform#other-resources--historic-reports)
 
 ## Civil Society Proposals
+### 120th Congress
+* **Fixing Congress: from UPenn** ([July 2026](https://global.upenn.edu/penn-washington/fixing-congress/))
 ### 119th Congress
 * **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
 * **Governing the House with Multiple Parties** New America Foundation ([August 2024](https://www.newamerica.org/political-reform/reports/governing-the-house-with-multiple-parties/))
