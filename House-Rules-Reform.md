@@ -9,6 +9,7 @@
 ### 120th Congress
 * **Fixing Congress: from UPenn** ([July 2026](https://global.upenn.edu/penn-washington/fixing-congress/))
 ### 119th Congress
+* **How to Fix Congress: from We the Doers [July 29, 2026](https://wethedoers.org/how-to-fix-congress/)
 * **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
 * **Governing the House with Multiple Parties** New America Foundation ([August 2024](https://www.newamerica.org/political-reform/reports/governing-the-house-with-multiple-parties/))
 * **Revitalizing the House: Bipartisan Recommendations on Rules and Process** Jointly issued by Revitalizing American Institutions, the Hoover Institution, and the Sunwater Institute ([September 2024](https://sunwater.org/revitalizing-the-house-bipartisan-recommendations-on-rules-and-process/))
