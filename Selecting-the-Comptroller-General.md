@@ -1,3 +1,19 @@
+<!-- INDEX -->
+## Table of Contents
+
+  - [Legislation on Comptroller General Appointment](#legislation-on-comptroller-general-appointment)
+  - [Nomination hearings](#nomination-hearings)
+  - [Official Vacancy Announcements](#official-vacancy-announcements)
+  - [Statements Concerning Nominations](#statements-concerning-nominations)
+      - [**For 2010 nomination**](#for-2010-nomination)
+      - [**For 1998 nomination**](#for-1998-nomination)
+      - [**For 1981 nomination**](#for-1981-nomination)
+  - [Explainers/ Background/ Commentary](#explainers-background-commentary)
+  - [US Code](#us-code)
+
+<!-- END INDEX -->
+
+
 ## Legislation on Comptroller General Appointment
 * [H.R.6517, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6517) - To modify the appointment process for the Librarian of Congress, the Comptroller General, and the Director of the Government Publishing Office, and for other purposes. Introduced by Rep. Ed Case.
 * [H.R.6028, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6028) - Legislative Branch Agencies Clarification Act (Morgan Griffith). Note this bill does not address the GAO CG appointment issue; see also [H.R. 10204, 119th Congress](https://www.govtrack.us/congress/bills/119/hr10204) - Legislative Branch AGencies Clarification Act (Morgan Griffith). This is virtually identical to H.R. 6028, but fixes two typographical errors.
