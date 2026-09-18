@@ -87,4 +87,4 @@ Welcome to LegWiki! This is where I keep resources on policy issues on which I'm
 * [GAO Cuts](https://github.com/DanielSchuman/Policy/wiki/GAOCuts)
 * [Unusual Congressional Data Resources](https://github.com/DanielSchuman/Policy/wiki/OddData)
 * [Legislative Service Organizations and Congressional Member Organizations](https://github.com/DanielSchuman/Policy/wiki/LSO)
-* [Comptroller General / GAO Appointment](GAOHire)
+* [Comptroller General / GAO Appointment](https://github.com/DanielSchuman/Policy/wiki/Selecting-the-Comptroller-General)
