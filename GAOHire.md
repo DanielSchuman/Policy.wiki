@@ -1,6 +1,17 @@
 ## Relevant Legislation
-* [H.R.6517](https://www.congress.gov/bill/119th-congress/house-bill/6517) - To modify the appointment process for the Librarian of Congress, the Comptroller General, and the Director of the Government Publishing Office, and for other purposes. (Ed Case) (119th Congress)
-* [H.R.6028](https://www.congress.gov/bill/119th-congress/house-bill/6028) - Legislative Branch Agencies Clarification Act (Morgan Griffith) (119th Congress). Note this bill does not address the GAO CG appointment issue
+* [H.R.6517, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6517) - To modify the appointment process for the Librarian of Congress, the Comptroller General, and the Director of the Government Publishing Office, and for other purposes. Introduced by Rep. Ed Case.
+* [H.R.6028, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6028) - Legislative Branch Agencies Clarification Act (Morgan Griffith)  Note this bill does not address the GAO CG appointment issue; see also 
+* [H.R. 4446, 109th Congress[https://www.govtrack.us/congress/bills/109/hr4446]-- Legislative Branch Officer Appointment Act of 2005. Introduced December 6, 2005, by Representative Ray LaHood with Representatives Bob Ney and Jerry Lewis, proposed congressional appointment of the Comptroller General and other legislative branch officers. 
+* [H.R. 4296, 105th Congress)[https://www.congress.gov/bill/105th-congress/house-bill/4296/text] -- To amend title 31, United States Code, to provide for the appointment of the Comptroller General and the Deputy Comptroller General by a commission of Members of Congress.  Introduced July 22, 1998, by Chairman Dan Burton with Representatives Stephen Horn and Pete Sessions, would have changed the existing congressional commission from a recommending body into the appointing authority for the Comptroller General and Deputy Comptroller General.
+* H.R. 8616 and S. 2206, introduced in 1975.
+
+## Vacancy Announcements
+* 2025-2026 search announcement: none made as of yet (9/18/2026)
+* 2008 search announcement: See [House Oversight Committee public application page](https://web.archive.org/web/20090326221756/http://oversight.house.gov//comptroller.asp)_
+* 1997-1998 search announcement: [Statement of Sen. Trent Lott](https://www.congress.gov/105/crec/1997/07/31/CREC-1997-07-31-bk2.pdf#page=19), July 31, 1997 (143 Cong. Rec. S8483; [Statement of Newt Gingrich](https://www.govinfo.gov/content/pkg/CREC-1997-08-01/pdf/CREC-1997-08-01.pdf#page=20), July 31, 1997 143 Cong. Rec. E1588.
+
+
+## Statements Concerning Nominations
 
 
 ## Explainers/ Background/ Commentary
@@ -16,6 +27,6 @@
 
 
 ## US Code
-* [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim) On appointment of the Comptroller General and Deputy Comptroller General
+* [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
 
 ## Other resources
