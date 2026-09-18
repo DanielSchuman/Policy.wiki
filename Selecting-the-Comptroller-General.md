@@ -17,13 +17,15 @@
 
 
 ## Statements Concerning Nominations
-For 2010 nomination
+**For 2010 nomination**
 * Republican list of nominees -- [REPUBLICANS SEND ADMINISTRATION RECOMMENDATIONS FOR POST OF COMPTROLLER GENERAL](https://www.hsgac.senate.gov/media/reps/republicans-send-administration-recommendations-for-post-of-comptroller-general/) HSGAC - Republican statement (March 25, 2010)
 * Democratic list of nominees -- [List of GAO Finalists Goes to White House](https://rollcall.com/2010/03/23/list-of-gao-finalists-goes-to-white-house/) Roll Call (March 23, 2010)
-For 1998 nomination
+
+**For 1998 nomination**
 * Republican list of nominees -- "[GOP Leaders Offer Three to Head GAO](https://www.washingtonpost.com/archive/politics/1998/01/27/gop-leaders-offer-three-to-head-gao/54ecb1e9-e6aa-4c10-9aa2-71894720ef64/)" Washington Post (Jan. 26, 1998) 
 * Democratic list of nominees -- "[Democrats... Sent Clinton 7 Names to Consider for GAO](https://www.washingtonpost.com/archive/politics/1998/02/04/democrats-objecting-to-republican-move-send-clinton-7-names-to-consider-for-gao/aa5fd7f1-b467-4a3b-b935-a69028f06aa9/)" Washington Post (Feb. 4, 1998) 
-For 1981 nomination
+
+**For 1981 nomination**
 * Bipartisan List of Nominees -- [GAO: Reporting the Facts, 1981-1996, p. 20](https://www.gao.gov/assets/2019-09/690041.pdf#page=26)
 
 
