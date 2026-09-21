@@ -1,6 +1,11 @@
 <!-- INDEX -->
 ## Table of Contents
 
+- [Completed Projects](#completed-projects)
+  - [Budget Differ](#budget-differ)
+  - [House Hearing Videos](#house-hearing-videos)
+  - [Congressionally Mandated Reports Act Compliance](#congressionally-mandated-reports-act-compliance)
+  - [Tracking Appropriations by Line Item](#tracking-appropriations-by-line-item)
 - [Project Ideas To Do](#project-ideas-to-do)
   - [Unified Hearing & Markup Data](#unified-hearing-markup-data)
   - [Dashboard for YouTube Videos](#dashboard-for-youtube-videos)
@@ -31,6 +36,7 @@
   - [Inflation Calculator](#inflation-calculator)
 
 <!-- END INDEX -->
+
 
 # Completed Projects
 
