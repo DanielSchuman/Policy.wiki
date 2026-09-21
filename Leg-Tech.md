@@ -32,6 +32,28 @@
 
 <!-- END INDEX -->
 
+# Completed Projects
+
+## Budget Differ
+Compares appropriations committee reports over multiple Congresses
+* App Demo: https://tandemgov.github.io/budget-differ/
+* Github Repository: https://github.com/tandemgov/budget-differ
+* Presented to the Congressional Data Task Force in [September 2026](https://firstbranchforecast.substack.com/p/back-from-the-back-bay-un-tap-ed)
+
+## House Hearing Videos
+Identifies videos from congressional hearings published on committee YouTube pages that are not available on Congress.gov.
+* Github Repository: https://github.com/tandemgov/house-hearing-videos
+
+## Congressionally Mandated Reports Act Compliance
+Identifies which reports have been submitted by federal agencies to GPO's committee report repository in compliance with the Access to Congressionally Mandated Reports Act
+* Github Repository: https://github.com/tandemgov/cmr
+* Blogpost describing the project and demonstrating its capabilities: https://congressionaldata.org/interview-with-dave-zvenyach-using-technology-to-verify-congressionally-mandated-reports/
+* Presented to the Congressional Data Task Force on [July 11, 2026](https://congressionaldata.org/congressional-data-task-force-recap-june-11-2026/)
+
+## Tracking Appropriations by Line Item
+Extracts line items of spending from appropriations committee reports and puts them into a structured dataset for trakcing over time
+* Github Repository: https://github.com/tandemgov/appropriations-committee-reports
+* Presented to the Congressional Data Task Force in [September 2026](https://firstbranchforecast.substack.com/p/back-from-the-back-bay-un-tap-ed)
 
 # Project Ideas To Do
 
