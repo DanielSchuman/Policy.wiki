@@ -8,6 +8,7 @@
 ## Civil Society Proposals
 ### 120th Congress
 * **Fixing Congress: from UPenn** ([July 2026](https://global.upenn.edu/penn-washington/fixing-congress/))
+* **Renewing the House of Representatives: from Protect Democracy** ([September 2026](https://static1.squarespace.com/static/6a95c82866a8fb7ad89cb225/t/6ab12ad172d85c1f447097e8/1789995729452/Renewing+the+House+of+Representatives.pdf))
 ### 119th Congress
 * **How to Fix Congress: from We the Doers [July 29, 2026](https://wethedoers.org/how-to-fix-congress/)
 * **Renovating the People’s House: Rules Reform for the 119th Congress** Jointly issued by the American Governance Institute and the Foundation for American Innovation ([August 2024](https://americalabs.org/wp-content/uploads/2024/08/Renovating-the-Peoples-House.pdf))
