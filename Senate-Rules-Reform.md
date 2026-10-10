@@ -1,3 +1,7 @@
+## Official recommendations
+
+* "To Save the Senate](https://www.merkley.senate.gov/wp-content/uploads/FINAL-Daines-Merkley-Save-the-Senate-Proposal.pdf)," Reform Proposals from Sens. Daines and Merkley (October 2026); [Joint Announcement and Summary](https://www.merkley.senate.gov/daines-merkley-announce-sweeping-bipartisan-proposal-to-save-the-senate/)
+
 ## Reports
 
 * "[Recommendations for Strengthening the Senate, 117th Congress](https://s3.amazonaws.com/demandprogress/reports/Recommendations_for_Strengthening_the_Senate_-_117th_Congress.pdf)," Daniel Schuman and Taylor J. Swift, Demand Progress (2020-10-16)
