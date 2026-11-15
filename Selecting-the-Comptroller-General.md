@@ -2,6 +2,7 @@
 ## Table of Contents
 
   - [2026 Process Aggregate Resources](#2026-process-aggregate-resources)
+  - [Law Governing Comptroller General Selection, Nomination, and Confirmation](#law-governing-comptroller-general-selection-nomination-and-confirmation)
   - [Legislation on Comptroller General Appointment](#legislation-on-comptroller-general-appointment)
   - [Nomination hearings](#nomination-hearings)
   - [Official Vacancy Announcements](#official-vacancy-announcements)
@@ -10,7 +11,6 @@
       - [**For 1998 nomination**](#for-1998-nomination)
       - [**For 1981 nomination**](#for-1981-nomination)
   - [Explainers/ Background/ Commentary](#explainers-background-commentary)
-  - [US Code](#us-code)
 
 <!-- END INDEX -->
 
@@ -25,6 +25,8 @@
 * "[Partnership for Public Service statement on the GAO comptroller general selection process](https://ourpublicservice.org/know-the-facts/resource-library/press-room/partnership-for-public-service-statement-on-the-gao-comptroller-general-selection-process)," Partnership for Public Service (Nov. 13, 2026)
 * "[Rush to Confirm a Top Watchdog Could Be an Attempt to Curtail Oversight into the Trump Administration](https://www.pogo.org/press-center/release/rush-to-confirm-a-top-watchdog-could-be-an-attempt-to-curtail-oversight-into-the-trump-administration)," Project on Government Oversight (Nov. 13, 2026)
 
+## Law Governing Comptroller General Selection, Nomination, and Confirmation
+* [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
 
 ## Legislation on Comptroller General Appointment
 * [H.R.6517, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6517) - To modify the appointment process for the Librarian of Congress, the Comptroller General, and the Director of the Government Publishing Office, and for other purposes. Introduced by Rep. Ed Case.
@@ -40,7 +42,7 @@
 * [Nomination of Charles A. Bowsher](https://www.congress.gov/97/crecb/1981/09/22/GPO-CRECB-1981-pt16-6.pdf#page=39) 127 Cong. Rec. 21539 et seq. (Sept. 22, 1981).
 
 ## Official Vacancy Announcements
-* 2025-2026 search announcement: none made as of yet (9/18/2026)
+* 2025-2026 search announcement: none made as of yet (11/14/2026)
 * 2008 search announcement: [House Oversight Committee public application page](https://web.archive.org/web/20090326221756/http://oversight.house.gov//comptroller.asp); [Candidate Questionnairre](https://web.archive.org/web/20090326221756/http://oversight.house.gov//documents/Candidate%20Questionnaire.pdf)
 * 1997-1998 search announcement: [Statement of Sen. Trent Lott](https://www.congress.gov/105/crec/1997/07/31/CREC-1997-07-31-bk2.pdf#page=19), July 31, 1997 (143 Cong. Rec. S8483; [Statement of Newt Gingrich](https://www.govinfo.gov/content/pkg/CREC-1997-08-01/pdf/CREC-1997-08-01.pdf#page=20), July 31, 1997 143 Cong. Rec. E1588.
 * 1980/1: Unclear whether there was an announcement. The newly enacted GAO Act of 1980 requires the establishment of a commission, Staats's term ended on March 3, 1981. Per the Reagan Library re: [the President's meeting with Charles Bowsher](https://www.reaganlibrary.gov/public/digitallibrary/smof/president/presidentialbriefingpapers/box-005/40-439-5730647-005-007-2016.pdf#page=18) (p. 18), the congressional commission met three times and narrowed 35 potential candidates to the eight it sent to Pres. Reagan.
@@ -71,7 +73,4 @@
 * [Reforming GAO for the Twenty-First Century: Achieving Fiscal Savings and Increasing Government Efficiency](https://www.thefai.org/posts/reforming-gao-for-the-twenty-first-century-achieving-fiscal-savings-and-increasing-government) Foundation for American Innovation (Jan. 13, 2026)
 * [Is the GAO the Next Battlefield in the Fight for Separation of Powers?](https://www.lawfaremedia.org/article/is-the-gao-the-next-battlefield-in-the-fight-for-separation-of-powers) Matt Lawrence, Lawfare (Jan 22, 2026)
 
-
-## US Code
-* [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
 
