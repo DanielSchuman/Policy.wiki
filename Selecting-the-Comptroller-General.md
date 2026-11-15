@@ -1,6 +1,7 @@
 <!-- INDEX -->
 ## Table of Contents
 
+  - [2026 Process Aggregate Resources](#2026-process-aggregate-resources)
   - [Legislation on Comptroller General Appointment](#legislation-on-comptroller-general-appointment)
   - [Nomination hearings](#nomination-hearings)
   - [Official Vacancy Announcements](#official-vacancy-announcements)
@@ -12,6 +13,17 @@
   - [US Code](#us-code)
 
 <!-- END INDEX -->
+
+
+## 2026 Process Aggregate Resources
+* [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025) 
+* [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics
+* "[Choice of comptroller general should belong to Congress](https://americalabs.org/2026/09/21/choice-of-comptroller-general-should-belong-to-congress-agi-urges-lawmakers/)" Bipartisan letter (Sept. 21, 2026)
+* "[Peters, Schumer, Jeffries and Garcia Statement on Sham Nomination Process for Next GAO Leader](https://www.hsgac.senate.gov/media/dems/peters-schumer-jeffries-and-garcia-statement-on-sham-nomination-process-for-next-gao-leader/)," House & Senate Democrats (Nov. 11, 2026)
+* "[STATEMENT: AGI OPPOSES EFFORT TO RUSH THROUGH GAO COMPTROLLER GENERAL NOMINATION](https://americalabs.org/2026/11/11/statement-agi-opposes-effort-to-rush-through-gao-comptroller-general-nomination/)," American Governance Institute (Nov. 11, 2026)
+* "[Hearing Announcement on Nominations for Nov. 19, 2026 (for "a nominee to be CG")](https://www.hsgac.senate.gov/hearings/nominsations/)," HSGAC (Nov. 12, 2026)
+* "[Partnership for Public Service statement on the GAO comptroller general selection process](https://ourpublicservice.org/know-the-facts/resource-library/press-room/partnership-for-public-service-statement-on-the-gao-comptroller-general-selection-process)," Partnership for Public Service (Nov. 13, 2026)
+* "[Rush to Confirm a Top Watchdog Could Be an Attempt to Curtail Oversight into the Trump Administration](https://www.pogo.org/press-center/release/rush-to-confirm-a-top-watchdog-could-be-an-attempt-to-curtail-oversight-into-the-trump-administration)," Project on Government Oversight (Nov. 13, 2026)
 
 
 ## Legislation on Comptroller General Appointment
@@ -48,6 +60,7 @@
 
 
 ## Explainers/ Background/ Commentary
+* "[Choice of comptroller general should belong to Congress](https://americalabs.org/2026/09/21/choice-of-comptroller-general-should-belong-to-congress-agi-urges-lawmakers/)" Bipartisan letter (Sept. 21, 2026)
 * [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025)
 * [It’s Time to Reform the Appointment Process](https://www.rstreet.org/commentary/its-time-to-reform-the-appointment-proces/) -- Jeremy Dalrymple, R Street Institute
