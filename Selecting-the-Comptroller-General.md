@@ -16,6 +16,7 @@
 
 
 ## 2026 Process Aggregate Resources
+* [Statement by former Comptroller General Walker](https://lnkd.in/p/eCM6DeDU), (Dec. 13, 2026)
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025) 
 * [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics
 * "[Choice of comptroller general should belong to Congress](https://americalabs.org/2026/09/21/choice-of-comptroller-general-should-belong-to-congress-agi-urges-lawmakers/)" Bipartisan letter (Sept. 21, 2026)
