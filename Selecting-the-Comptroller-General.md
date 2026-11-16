@@ -16,9 +16,8 @@
 
 
 ## 2026 Process Aggregate Resources
-* [Statement by former Comptroller General Walker](https://lnkd.in/p/eCM6DeDU), (Dec. 13, 2026)
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025) 
-* [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics
+* [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics (March 3, 2026)
 * "[Choice of comptroller general should belong to Congress](https://americalabs.org/2026/09/21/choice-of-comptroller-general-should-belong-to-congress-agi-urges-lawmakers/)" Bipartisan letter (Sept. 21, 2026)
 * "[Peters, Schumer, Jeffries and Garcia Statement on Sham Nomination Process for Next GAO Leader](https://www.hsgac.senate.gov/media/dems/peters-schumer-jeffries-and-garcia-statement-on-sham-nomination-process-for-next-gao-leader/)," House & Senate Democrats (Nov. 11, 2026)
 * "[STATEMENT: AGI OPPOSES EFFORT TO RUSH THROUGH GAO COMPTROLLER GENERAL NOMINATION](https://americalabs.org/2026/11/11/statement-agi-opposes-effort-to-rush-through-gao-comptroller-general-nomination/)," American Governance Institute (Nov. 11, 2026)
@@ -27,12 +26,15 @@
 * "[R Street Statement on the Appointment Process for the Comptroller General](https://www.rstreet.org/commentary/statement-on-the-appointment-process-for-the-comptroller-general/)," R Street (Nov. 13, 2026)
 * "[Rush to Confirm a Top Watchdog Could Be an Attempt to Curtail Oversight into the Trump Administration](https://www.pogo.org/press-center/release/rush-to-confirm-a-top-watchdog-could-be-an-attempt-to-curtail-oversight-into-the-trump-administration)," Project on Government Oversight (Nov. 13, 2026)
 * "[IFPTE Calls on Congress to Halt Comptroller General Nomination Process and Defend a Non-Partisan GAO](https://www.ifpte.org/news/ifpte-calls-on-congress-to-halt-comptroller-general-nomination-process-and-defend-a-non-partisan-gao)," International Federation of Professional and Technical Engineers (Nov. 13, 2026)
+* [Statement by former Comptroller General Walker](https://lnkd.in/p/eCM6DeDU), (Nov. 13, 2026)
 * "[Advocating for a Non-Partisan Comptroller General](https://www.gaoemployees.org/comptroller-general.html)," GAO Employees Organization (Nov. 13, 2026)
+* "[Coalition Letter Expressing Strong Opposition to Rushing through GAO Nominee](https://americalabs.org/wp-content/uploads/2026/11/Coalition-LTR-on-GAO-Nomination-2026-11-16.pdf)," (Nov. 16, 2026)
+* "[Henry Wray, former GAO Counsel who negotiated the 1980 appointment law and served in HSGAC and House Oversight, says current nomination process is flawed and would undermines GAO's ability to function](https://americalabs.org/wp-content/uploads/2026/11/Wray-LTR-to-HSGAC-on-CG-2026-11-16.pdf)," (Nov. 16, 2026) 
 
-## Law Governing Comptroller General Selection, Nomination, and Confirmation
+## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
 
-## Legislation on Comptroller General Appointment
+## Legislative Efforts to Change Comptroller General Appointment Process
 * [H.R.6517, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6517) - To modify the appointment process for the Librarian of Congress, the Comptroller General, and the Director of the Government Publishing Office, and for other purposes. Introduced by Rep. Ed Case.
 * [H.R.6028, 119th Congress](https://www.congress.gov/bill/119th-congress/house-bill/6028) - Legislative Branch Agencies Clarification Act (Morgan Griffith). Note this bill does not address the GAO CG appointment issue; see also [H.R. 10204, 119th Congress](https://www.govtrack.us/congress/bills/119/hr10204) - Legislative Branch AGencies Clarification Act (Morgan Griffith). This is virtually identical to H.R. 6028, but fixes two typographical errors.
 * [H.R. 4446, 109th Congress](https://www.govtrack.us/congress/bills/109/hr4446)-- Legislative Branch Officer Appointment Act of 2005. Introduced December 6, 2005, by Representative Ray LaHood with Representatives Bob Ney and Jerry Lewis, proposed congressional appointment of the Comptroller General and other legislative branch officers. 
@@ -53,6 +55,8 @@
 
 
 ## Statements Concerning Nominations
+#### **For 2026 nomination** see above
+
 #### **For 2010 nomination**
 * Republican list of nominees -- [REPUBLICANS SEND ADMINISTRATION RECOMMENDATIONS FOR POST OF COMPTROLLER GENERAL](https://www.hsgac.senate.gov/media/reps/republicans-send-administration-recommendations-for-post-of-comptroller-general/) HSGAC - Republican statement (March 25, 2010)
 * Democratic list of nominees -- [List of GAO Finalists Goes to White House](https://rollcall.com/2010/03/23/list-of-gao-finalists-goes-to-white-house/) Roll Call (March 23, 2010)
@@ -76,5 +80,3 @@
 * [Comptroller General Dodaro’s Final Testimony Underscores Why Congress Needs a Strong Watchdog](https://www.ntu.org/foundation/detail/comptroller-general-dodaros-final-testimony-underscores-why-congress-needs-a-strong-watchdog) National Tax Payers Union (Dec. 18, 2025)
 * [Reforming GAO for the Twenty-First Century: Achieving Fiscal Savings and Increasing Government Efficiency](https://www.thefai.org/posts/reforming-gao-for-the-twenty-first-century-achieving-fiscal-savings-and-increasing-government) Foundation for American Innovation (Jan. 13, 2026)
 * [Is the GAO the Next Battlefield in the Fight for Separation of Powers?](https://www.lawfaremedia.org/article/is-the-gao-the-next-battlefield-in-the-fight-for-separation-of-powers) Matt Lawrence, Lawfare (Jan 22, 2026)
-
-
