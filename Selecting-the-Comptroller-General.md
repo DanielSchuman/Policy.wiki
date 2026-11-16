@@ -1,21 +1,7 @@
-<!-- INDEX -->
-## Table of Contents
-
-  - [2026 Process Aggregate Resources](#2026-process-aggregate-resources)
-  - [Law Governing Comptroller General Selection, Nomination, and Confirmation](#law-governing-comptroller-general-selection-nomination-and-confirmation)
-  - [Legislation on Comptroller General Appointment](#legislation-on-comptroller-general-appointment)
-  - [Nomination hearings](#nomination-hearings)
-  - [Official Vacancy Announcements](#official-vacancy-announcements)
-  - [Statements Concerning Nominations](#statements-concerning-nominations)
-      - [**For 2010 nomination**](#for-2010-nomination)
-      - [**For 1998 nomination**](#for-1998-nomination)
-      - [**For 1981 nomination**](#for-1981-nomination)
-  - [Explainers/ Background/ Commentary](#explainers-background-commentary)
-
-<!-- END INDEX -->
 
 
-## 2026 Process Aggregate Resources
+
+## Resources for 2026 CG Nomination Process (Chronological)
 * [Selecting the Next Comptroller General: A Guide to the Statutory Process](https://www.ntu.org/publications/detail/selecting-the-next-comptroller-general-a-guide-to-the-statutory-process) -- an explainer from the National Taxpayers Union and the Project on Government Oversight (Dec. 11. 2025) 
 * [Principles for Evaluating Nominees for Comptroller General of the United States](https://americalabs.org/wp-content/uploads/2026/02/Principles-for-Evaluating-Nominees-for-Comptroller-General-of-the-United-States.pdf) -- a joint statement from a bipartisan group of organizations concerning the next Comptroller General characteristics (March 3, 2026)
 * "[Choice of comptroller general should belong to Congress](https://americalabs.org/2026/09/21/choice-of-comptroller-general-should-belong-to-congress-agi-urges-lawmakers/)" Bipartisan letter (Sept. 21, 2026)
@@ -30,6 +16,7 @@
 * "[Advocating for a Non-Partisan Comptroller General](https://www.gaoemployees.org/comptroller-general.html)," GAO Employees Organization (Nov. 13, 2026)
 * "[Coalition Letter Expressing Strong Opposition to Rushing through GAO Nominee](https://americalabs.org/wp-content/uploads/2026/11/Coalition-LTR-on-GAO-Nomination-2026-11-16.pdf)," (Nov. 16, 2026)
 * "[Henry Wray, former GAO Counsel who negotiated the 1980 appointment law and served in HSGAC and House Oversight, says current nomination process is flawed and would undermines GAO's ability to function](https://americalabs.org/wp-content/uploads/2026/11/Wray-LTR-to-HSGAC-on-CG-2026-11-16.pdf)," (Nov. 16, 2026) 
+* "[Jason Pye statement in opposition to Eric Ueland](https://americalabs.org/wp-content/uploads/2026/11/Exiled-Policy-LTR-Ueland-Opposition-2026-11-16.pdf)," (Nov. 16, 2026) 
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
