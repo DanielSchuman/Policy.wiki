@@ -24,7 +24,10 @@
 * "[STATEMENT: AGI OPPOSES EFFORT TO RUSH THROUGH GAO COMPTROLLER GENERAL NOMINATION](https://americalabs.org/2026/11/11/statement-agi-opposes-effort-to-rush-through-gao-comptroller-general-nomination/)," American Governance Institute (Nov. 11, 2026)
 * "[Hearing Announcement on Nominations for Nov. 19, 2026 (for "a nominee to be CG")](https://www.hsgac.senate.gov/hearings/nominsations/)," HSGAC (Nov. 12, 2026)
 * "[Partnership for Public Service statement on the GAO comptroller general selection process](https://ourpublicservice.org/know-the-facts/resource-library/press-room/partnership-for-public-service-statement-on-the-gao-comptroller-general-selection-process)," Partnership for Public Service (Nov. 13, 2026)
+* "[R Street Statement on the Appointment Process for the Comptroller General](https://www.rstreet.org/commentary/statement-on-the-appointment-process-for-the-comptroller-general/)," R Street (Nov. 13, 2026)
 * "[Rush to Confirm a Top Watchdog Could Be an Attempt to Curtail Oversight into the Trump Administration](https://www.pogo.org/press-center/release/rush-to-confirm-a-top-watchdog-could-be-an-attempt-to-curtail-oversight-into-the-trump-administration)," Project on Government Oversight (Nov. 13, 2026)
+* "[IFPTE Calls on Congress to Halt Comptroller General Nomination Process and Defend a Non-Partisan GAO](https://www.ifpte.org/news/ifpte-calls-on-congress-to-halt-comptroller-general-nomination-process-and-defend-a-non-partisan-gao)," International Federation of Professional and Technical Engineers (Nov. 13, 2026)
+* "[Advocating for a Non-Partisan Comptroller General](https://www.gaoemployees.org/comptroller-general.html)," GAO Employees Organization (Nov. 13, 2026)
 
 ## Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
