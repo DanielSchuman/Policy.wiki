@@ -1,3 +1,19 @@
+<!-- INDEX -->
+## Table of Contents
+
+  - [Resources for 2026 CG Nomination Process (Chronological)](#resources-for-2026-cg-nomination-process-chronological)
+  - [Current Law Governing Comptroller General Selection, Nomination, and Confirmation](#current-law-governing-comptroller-general-selection-nomination-and-confirmation)
+  - [Legislative Efforts to Change Comptroller General Appointment Process](#legislative-efforts-to-change-comptroller-general-appointment-process)
+  - [Nomination hearings](#nomination-hearings)
+  - [Official Vacancy Announcements](#official-vacancy-announcements)
+  - [Statements Concerning Nominations](#statements-concerning-nominations)
+      - [**For 2026 nomination** see above](#for-2026-nomination-see-above)
+      - [**For 2010 nomination**](#for-2010-nomination)
+      - [**For 1998 nomination**](#for-1998-nomination)
+      - [**For 1981 nomination**](#for-1981-nomination)
+  - [Explainers/ Background/ Commentary](#explainers-background-commentary)
+
+<!-- END INDEX -->
 
 
 
@@ -16,10 +32,12 @@
 * "[Advocating for a Non-Partisan Comptroller General](https://www.gaoemployees.org/comptroller-general.html)," GAO Employees Organization (Nov. 13, 2026)
 * "[Bipartisan Coalition Letter Expressing Strong Opposition to Rushing through GAO Nominee](https://americalabs.org/wp-content/uploads/2026/11/Coalition-LTR-on-GAO-Nomination-2026-11-16.pdf)," (Nov. 16, 2026)
 * "[Henry Wray, former GAO Counsel who negotiated the 1980 appointment law and served in HSGAC and House Oversight, says current nomination process is flawed and would undermines GAO's ability to function](https://americalabs.org/wp-content/uploads/2026/11/Wray-LTR-to-HSGAC-on-CG-2026-11-16.pdf)," (Nov. 16, 2026) 
+* "[DeLauro Statement on Nomination of Eric Ueland to Lead Government Accountability Office](https://democrats-appropriations.house.gov/news/press-releases/delauro-statement-nomination-eric-ueland-lead-government-accountability-office)," Office of Rosa DeLauro (Nov. 16, 2026)
 * "[Jason Pye statement in opposition to Eric Ueland](https://americalabs.org/wp-content/uploads/2026/11/Exiled-Policy-LTR-Ueland-Opposition-2026-11-16.pdf)," (Nov. 16, 2026) 
 * [Jack Goldsmith raises concerns about Ueland](https://www.execfunctions.org/p/is-the-eric-ueland-nomination-for) (Nov. 17, 2026)
 * "[Former Inspector General Mark Greenblatt Warns Sen. Rand Paul Is Putting GAO Independence at Risk With Rushed Hearing](https://substack.com/home/post/p-225225693)," (Nov. 16, 2026)
 * "[Twenty Former Inspectors General Urge Congress to Reject Eric Ueland for CG](https://www.pogo.org/commentaries/former-watchdogs-oppose-comptroller-general-nominee-eric-ueland)," (Nov. 18, 2026)
+* "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington 
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
