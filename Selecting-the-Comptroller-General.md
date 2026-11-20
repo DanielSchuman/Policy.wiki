@@ -14,11 +14,12 @@
 * "[IFPTE Calls on Congress to Halt Comptroller General Nomination Process and Defend a Non-Partisan GAO](https://www.ifpte.org/news/ifpte-calls-on-congress-to-halt-comptroller-general-nomination-process-and-defend-a-non-partisan-gao)," International Federation of Professional and Technical Engineers (Nov. 13, 2026)
 * [Statement by former Comptroller General Walker](https://lnkd.in/p/eCM6DeDU), (Nov. 13, 2026)
 * "[Advocating for a Non-Partisan Comptroller General](https://www.gaoemployees.org/comptroller-general.html)," GAO Employees Organization (Nov. 13, 2026)
-* "[Coalition Letter Expressing Strong Opposition to Rushing through GAO Nominee](https://americalabs.org/wp-content/uploads/2026/11/Coalition-LTR-on-GAO-Nomination-2026-11-16.pdf)," (Nov. 16, 2026)
+* "[Bipartisan Coalition Letter Expressing Strong Opposition to Rushing through GAO Nominee](https://americalabs.org/wp-content/uploads/2026/11/Coalition-LTR-on-GAO-Nomination-2026-11-16.pdf)," (Nov. 16, 2026)
 * "[Henry Wray, former GAO Counsel who negotiated the 1980 appointment law and served in HSGAC and House Oversight, says current nomination process is flawed and would undermines GAO's ability to function](https://americalabs.org/wp-content/uploads/2026/11/Wray-LTR-to-HSGAC-on-CG-2026-11-16.pdf)," (Nov. 16, 2026) 
 * "[Jason Pye statement in opposition to Eric Ueland](https://americalabs.org/wp-content/uploads/2026/11/Exiled-Policy-LTR-Ueland-Opposition-2026-11-16.pdf)," (Nov. 16, 2026) 
 * [Jack Goldsmith raises concerns about Ueland](https://www.execfunctions.org/p/is-the-eric-ueland-nomination-for) (Nov. 17, 2026)
 * "[Former Inspector General Mark Greenblatt Warns Sen. Rand Paul Is Putting GAO Independence at Risk With Rushed Hearing](https://substack.com/home/post/p-225225693)," (Nov. 16, 2026)
+* "[Twenty Former Inspectors General Urge Congress to Reject Eric Ueland for CG](https://www.pogo.org/commentaries/former-watchdogs-oppose-comptroller-general-nominee-eric-ueland)," (Nov. 18, 2026)
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
