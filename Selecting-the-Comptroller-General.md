@@ -38,6 +38,7 @@
 * "[Former Inspector General Mark Greenblatt Warns Sen. Rand Paul Is Putting GAO Independence at Risk With Rushed Hearing](https://substack.com/home/post/p-225225693)," (Nov. 16, 2026)
 * "[Twenty Former Inspectors General Urge Congress to Reject Eric Ueland for CG](https://www.pogo.org/commentaries/former-watchdogs-oppose-comptroller-general-nominee-eric-ueland)," (Nov. 18, 2026)
 * "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington
+* "[Peters Criticizes Chairman Paul for Limiting Scrutiny of 13 Trump Nominees at Rushed Hearing](https://www.hsgac.senate.gov/media/dems/peters-criticizes-chairman-paul-for-limiting-scrutiny-of-13-trump-nominees-at-rushed-hearing/)," HSGAC Minority (Nov. 23, 2026)
 * "[Congress Needs a Watchdog Both Parties Can Trust: The rushed selection of a new Government Accountability Office chief could undermine a critical check on presidential power.](https://cityjournal.substack.com/p/congress-needs-a-watchdog-both-parties)," Brittany Montgomery, senior fellow, Manhattan Institute (Nov. 24, 2026)
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
