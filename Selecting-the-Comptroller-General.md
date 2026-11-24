@@ -37,7 +37,8 @@
 * [Jack Goldsmith raises concerns about Ueland](https://www.execfunctions.org/p/is-the-eric-ueland-nomination-for) (Nov. 17, 2026)
 * "[Former Inspector General Mark Greenblatt Warns Sen. Rand Paul Is Putting GAO Independence at Risk With Rushed Hearing](https://substack.com/home/post/p-225225693)," (Nov. 16, 2026)
 * "[Twenty Former Inspectors General Urge Congress to Reject Eric Ueland for CG](https://www.pogo.org/commentaries/former-watchdogs-oppose-comptroller-general-nominee-eric-ueland)," (Nov. 18, 2026)
-* "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington 
+* "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington
+* "[Congress Needs a Watchdog Both Parties Can Trust: The rushed selection of a new Government Accountability Office chief could undermine a critical check on presidential power.](https://cityjournal.substack.com/p/congress-needs-a-watchdog-both-parties)," Brittany Montgomery, senior fellow, Manhattan Institute (Nov. 24, 2026)
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
