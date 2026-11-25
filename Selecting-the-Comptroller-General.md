@@ -40,7 +40,10 @@
 * "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington
 * "[Peters Criticizes Chairman Paul for Limiting Scrutiny of 13 Trump Nominees at Rushed Hearing](https://www.hsgac.senate.gov/media/dems/peters-criticizes-chairman-paul-for-limiting-scrutiny-of-13-trump-nominees-at-rushed-hearing/)," HSGAC Minority (Nov. 23, 2026)
 * "[Congress Needs a Watchdog Both Parties Can Trust: The rushed selection of a new Government Accountability Office chief could undermine a critical check on presidential power.](https://cityjournal.substack.com/p/congress-needs-a-watchdog-both-parties)," Brittany Montgomery, senior fellow, Manhattan Institute (Nov. 24, 2026)
-* "[HSGAC Business Meeting for Dec. 1, 2026](https://www.hsgac.senate.gov/hearings/business-meeting-48/)," Ueland vote noticed [here](https://www.hsgac.senate.gov/wp-content/uploads/2026-12-01-BUSINESS-MEETING.pdf)
+* "[HSGAC Business Meeting for Dec. 1, 2026](https://www.hsgac.senate.gov/hearings/business-meeting-48/)," Ueland vote noticed [here](https://'
+www.hsgac.senate.gov/wp-content/uploads/2026-12-01-BUSINESS-MEETING.pdf)
+* "[Leader Schumer Statement On The GAO Comptroller General Nomination Process: "Democrats are committed to honoring the longstanding bipartisan process ](for selecting an independent Comptroller General"](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-gao-comptroller-general-nomination-process)," (Nov. 24, 2026)
+
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
 * [31 USC 703](https://uscode.house.gov/view.xhtml?req=(title:31%20section:703%20edition:prelim)) On appointment of the Comptroller General and Deputy Comptroller General
