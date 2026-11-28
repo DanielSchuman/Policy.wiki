@@ -11,12 +11,8 @@
 ## 2026
 
 
-## 2025
 
 ## 2025
-
-## 2025
-
 * **"The Future of Constituent Engagement with Congress"** -- Modernization and Innovation Subcommittee (December 17, 2025): [Docs.House.gov](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118781) | [Committee Webpage](https://web.archive.org/web/2/https://cha.house.gov/2025/12/subcommittee-on-modernization-and-innovation-hearing-the-future-of-constituent-engagement-with-congress) | [Video](https://www.youtube.com/watch?v=OhYkjmq40QA) | [Transcript](https://www.congress.gov/119/chrg/CHRG-119hhrg62407/CHRG-119hhrg62407.pdf) ([GovInfo](https://www.govinfo.gov/content/pkg/CHRG-119hhrg62407/pdf/CHRG-119hhrg62407.pdf)) | [Congress.gov](https://www.congress.gov/event/119th-congress/house-event/118781)
 
 * **"House Communications Standards Commission Meeting"** -- Communications Standards Commission (December 12, 2025; announced, occurrence unconfirmed): Docs.House.gov | [Committee Webpage](https://web.archive.org/web/2/https://cha.house.gov/commission-public-notices) | Video | Transcript | Congress.gov
