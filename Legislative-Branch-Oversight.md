@@ -1,11 +1,20 @@
-# Index
-119th Congress
-* House Administration Committee for [2025](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2025)
-* Senate Rules Committee for [2025](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2025-1)
+<!-- INDEX -->
+## Table of Contents
 
-118th Congress
-* House Administration Committee for [2023](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#20230 and [2024](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2024)
-* Senate Rules Committee for [2023](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2023-1) and [2024](https://github.com/DanielSchuman/Policy/wiki/Legislative-Branch-Oversight#2024-1)
+- [119th Congress: House Administration Committee](#119th-congress-house-administration-committee)
+  - [2026](#2026)
+  - [2025](#2025)
+- [119th Congress: Senate Rules Committee](#119th-congress-senate-rules-committee)
+  - [2025](#2025)
+- [118th Congress: House Administration Committee](#118th-congress-house-administration-committee)
+  - [2024](#2024)
+  - [2023](#2023)
+- [118th Congress: Senate Rules Committee](#118th-congress-senate-rules-committee)
+  - [2024](#2024)
+  - [2023](#2023)
+
+<!-- END INDEX -->
+
 
 # 119th Congress: House Administration Committee
 ## 2026
