@@ -5,18 +5,16 @@
   - [2026](#2026)
   - [2025](#2025)
 - [119th Congress: Senate Rules Committee](#119th-congress-senate-rules-committee)
-  - [2026](#2026)
-  - [2025](#2025)
+  - [2026](#2026-1)
+  - [2025](#2025-1)
 - [118th Congress: House Administration Committee](#118th-congress-house-administration-committee)
   - [2024](#2024)
   - [2023](#2023)
 - [118th Congress: Senate Rules Committee](#118th-congress-senate-rules-committee)
-  - [2024](#2024)
-  - [2023](#2023)
+  - [2024](#2024-1)
+  - [2023](#2023-1)
 
 <!-- END INDEX -->
-
-
 
 # 119th Congress: House Administration Committee
 ## 2026
