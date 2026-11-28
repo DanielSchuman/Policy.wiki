@@ -50,7 +50,7 @@
 # 119th Congress: Senate Rules Committee
 
 ## 2026
-
+None available as of 11/28/2026
 
 ## 2025
 
