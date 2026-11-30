@@ -38,11 +38,14 @@
 * "[Former Inspector General Mark Greenblatt Warns Sen. Rand Paul Is Putting GAO Independence at Risk With Rushed Hearing](https://substack.com/home/post/p-225225693)," (Nov. 16, 2026)
 * "[Twenty Former Inspectors General Urge Congress to Reject Eric Ueland for CG](https://www.pogo.org/commentaries/former-watchdogs-oppose-comptroller-general-nominee-eric-ueland)," (Nov. 18, 2026)
 * "[Statement: Congress should oppose the rushed confirmation of Eric Ueland as Comptroller General](https://www.citizensforethics.org/news/analysis/congress-should-oppose-confirming-eric-ueland-as-comptroller-general/)," Citizens for Ethics in Washington
+* "[Niskanen Center letter in opposition to the pending nomination of Eric Ueland as Comptroller General](https://www.niskanencenter.org/wp-content/uploads/2026/11/Niskanen-Comptroller-General-Nomination-letter.pdf)," (Nov. 20, 2026)
 * "[Peters Criticizes Chairman Paul for Limiting Scrutiny of 13 Trump Nominees at Rushed Hearing](https://www.hsgac.senate.gov/media/dems/peters-criticizes-chairman-paul-for-limiting-scrutiny-of-13-trump-nominees-at-rushed-hearing/)," HSGAC Minority (Nov. 23, 2026)
 * "[Congress Needs a Watchdog Both Parties Can Trust: The rushed selection of a new Government Accountability Office chief could undermine a critical check on presidential power.](https://cityjournal.substack.com/p/congress-needs-a-watchdog-both-parties)," Brittany Montgomery, senior fellow, Manhattan Institute (Nov. 24, 2026)
 * "[HSGAC Business Meeting for Dec. 1, 2026](https://www.hsgac.senate.gov/hearings/business-meeting-48/)," Ueland vote noticed [here](https://'
 www.hsgac.senate.gov/wp-content/uploads/2026-12-01-BUSINESS-MEETING.pdf)
 * "[Leader Schumer Statement On The GAO Comptroller General Nomination Process: "Democrats are committed to honoring the longstanding bipartisan process ](for selecting an independent Comptroller General"](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-gao-comptroller-general-nomination-process)," (Nov. 24, 2026)
+* "[Bipartisan Coalition letter requesting the Senate to not advance the Ueland nomination](https://americalabs.org/wp-content/uploads/2026/11/2026-11-30-LTR-Do-Not-Advance-CG-Nominee.pdf)," (Nov. 30, 2026)
+* "[Memo to Interested Parties on risks of Ueland as CG: (1) Exposing Sensitive Senate Communications & (2) Endangering the Oversight Agency of Republican Members of Congress](https://americalabs.org/wp-content/uploads/2026/11/Memo-to-Interested-Parties_-Nomination-of-Eric-Ueland-for-Comptroller-General-GAO-2026.pdf)," (Nov. 30, 2026)
 
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
