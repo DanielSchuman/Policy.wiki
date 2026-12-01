@@ -46,6 +46,7 @@ www.hsgac.senate.gov/wp-content/uploads/2026-12-01-BUSINESS-MEETING.pdf)
 * "[Leader Schumer Statement On The GAO Comptroller General Nomination Process: "Democrats are committed to honoring the longstanding bipartisan process ](for selecting an independent Comptroller General"](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-gao-comptroller-general-nomination-process)," (Nov. 24, 2026)
 * "[Bipartisan Coalition letter requesting the Senate to not advance the Ueland nomination](https://americalabs.org/wp-content/uploads/2026/11/2026-11-30-LTR-Do-Not-Advance-CG-Nominee.pdf)," (Nov. 30, 2026)
 * "[Memo to Interested Parties on risks of Ueland as CG: (1) Exposing Sensitive Senate Communications & (2) Endangering the Oversight Agency of Republican Members of Congress](https://americalabs.org/wp-content/uploads/2026/11/Memo-to-Interested-Parties_-Nomination-of-Eric-Ueland-for-Comptroller-General-GAO-2026.pdf)," (Nov. 30, 2026)
+* "[540 retired and former GAO employees urge a halt to confirmation process until meaningful bipartisan selection and vetting has occurred](https://drive.google.com/file/d/17Mb8ayfc5bUd4mZN8VNDDiJNK6EPNHXY/view)," (Nov. 30, 2026)
 
 
 ## Current Law Governing Comptroller General Selection, Nomination, and Confirmation
