@@ -22,6 +22,14 @@
 * [94th Congress](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#94th-congress)
 * [Letter & Blogs on Availability of Conference and Caucus Rules](https://github.com/DanielSchuman/Policy/wiki/Caucus-and-Conference-Rules#letters--blogs-on-availability-of-conference-and-caucus-rules)
 
+## 120th Congress
+### Official Documents
+
+#### House Republican Proposed Conference Rules
+House Republicans passed three amendments to their conference rules Wednesday. An amendment from Rep. Mary Miller (R-Ill.) bans foreign lobbyists or agents from Republican Conference meetings. An amendment from Rep. Pete Sessions (R-Texas) on funding offsets for suspension bills also passed.
+
+Notably, an amendment from Rep. Mike Rogers (R-Ala.) that specified the House Republican Steering Committee is the sole authority to reprimand members passed. A slew of more stringent measures that attempted to enforce party unity failed.
+
 ## 119th Congress
 ### Official documents
 * [Final Republican House Conference Rules](https://www.gop.gov/uploadedfiles/conference_rules_of_the_119th_congress.pdf) [Draft House Republican Conference Rules](https://punchbowl.news/rules-red-line/) and [Section-by-Section](https://punchbowl.news/rules-explanations/)
