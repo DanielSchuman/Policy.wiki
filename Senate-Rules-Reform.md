@@ -1,6 +1,7 @@
 ## Official recommendations
 
 * "[To Save the Senate](https://www.merkley.senate.gov/wp-content/uploads/FINAL-Daines-Merkley-Save-the-Senate-Proposal.pdf)," Reform Proposals from Sens. Daines and Merkley (October 2026); [Joint Announcement and Summary](https://www.merkley.senate.gov/daines-merkley-announce-sweeping-bipartisan-proposal-to-save-the-senate/)
+* "[Democratic Caucus Recommendations from Sen. Van Hollen](https://punchbowl.news/wp-content/uploads/Caucus-Memo-Organizing-to-Deliver-11-30-26.pdf)," (Nov. 2026)
 
 ## Reports
 
